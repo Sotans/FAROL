@@ -133,6 +133,19 @@ describe('conferirQuestao: certo ou errado com correção', () => {
     expect(conferirQuestao(q, ref, 'q')).toEqual([expect.stringContaining('correção')]);
   });
 
+  it('com literal, correção errada que também reproduz a lei é problema', () => {
+    const q = {
+      tipo: 'certoErradoCorrige',
+      literal: true,
+      base: ['art5.XI'],
+      trechos: ['ninguém nela podendo penetrar sem consentimento do morador,', 'salvo em caso de incêndio'],
+      errado: 1,
+      correcoes: ['salvo em caso de flagrante delito', 'salvo em caso de flagrante delito ou desastre'],
+      correcao: 0,
+    };
+    expect(conferirQuestao(q, ref, 'q')).toEqual([expect.stringContaining('também reproduz a lei')]);
+  });
+
   it('sem literal, não confere a frase montada', () => {
     const q = {
       tipo: 'certoErradoCorrige',

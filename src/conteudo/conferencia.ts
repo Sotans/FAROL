@@ -67,8 +67,16 @@ export function conferirQuestao(q: Record<string, unknown>, ref: Referencia, ond
 
   if (q.tipo === 'certoErradoCorrige' && q.literal === true && Array.isArray(q.trechos)) {
     const trechos = [...(q.trechos as string[])];
+    const montar = (correcao: unknown) => {
+      const t = [...trechos];
+      t[q.errado as number] = String(correcao);
+      return t.join(' ');
+    };
     if (typeof q.errado === 'number' && Array.isArray(q.correcoes) && typeof q.correcao === 'number') {
       trechos[q.errado] = String(q.correcoes[q.correcao]);
+      q.correcoes.forEach((c, i) => {
+        if (i !== q.correcao && estaNaLei(montar(c))) diga(`a correção errada "${c}" também reproduz a lei`);
+      });
     }
     const frase = trechos.join(' ');
     if (!estaNaLei(frase)) diga(`a frase com a correção aplicada não reproduz a lei: "${frase}"`);
