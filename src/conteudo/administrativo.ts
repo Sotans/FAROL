@@ -1,4 +1,5 @@
 import { carregarRascunho } from './rascunho';
+import moduloImprobidadeRascunho from './rascunhos/da-improbidade.json';
 import moduloLei8112Rascunho from './rascunhos/da-lei-8112.json';
 import type { Modulo } from './tipos';
 
@@ -9,4 +10,6 @@ import type { Modulo } from './tipos';
  */
 export const moduloLei8112 = carregarRascunho(moduloLei8112Rascunho);
 
-export const trilhaDeAdministrativo: readonly Modulo[] = [moduloLei8112];
+export const moduloImprobidade = carregarRascunho(moduloImprobidadeRascunho);
+
+export const trilhaDeAdministrativo: readonly Modulo[] = [moduloLei8112, moduloImprobidade];

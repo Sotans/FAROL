@@ -20,4 +20,5 @@ export const modulosEmRevisao: ReadonlySet<string> = new Set([
   'dc-direitos-individuais',
   'dc-administracao-publica',
   'da-lei-8112',
+  'da-improbidade',
 ]);
