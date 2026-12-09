@@ -1,4 +1,5 @@
 import { moduloCrase } from '@/conteudo/portugues/crase';
+import { questoesDeDemonstracao } from '@/conteudo/demonstracao';
 import { lerRascunho } from '@/conteudo/rascunho';
 import { validarModulo } from '@/conteudo/validar';
 
@@ -103,5 +104,71 @@ describe('validarModulo', () => {
   it('aponta módulo com partes demais', () => {
     const grande = { ...valido, partes: Array.from({ length: 9 }, (_, i) => parte(`P${i}`)) };
     expect(validarModulo(lerRascunho(grande).modulo!)).toContain('o módulo deve ter de 3 a 8 partes (tem 9)');
+  });
+});
+
+describe('tipos novos', () => {
+  /** A questão da demonstração, como a IA a escreveria no rascunho: sem id e sem modo. */
+  function doDemo(tipo: string): Record<string, unknown> {
+    const q = questoesDeDemonstracao.find((x) => x.tipo === tipo);
+    if (!q) throw new Error(`sem demonstração de ${tipo}`);
+    const { id: _id, modo: _modo, ...resto } = structuredClone(q) as unknown as Record<string, unknown>;
+    return resto;
+  }
+
+  function comAQuestao(q: Record<string, unknown>) {
+    const r = structuredClone(valido) as { materia: string; partes: { questoes: unknown[] }[] };
+    r.partes[0].questoes[0] = q;
+    return r;
+  }
+
+  const TIPOS_NOVOS = [
+    'regua',
+    'proporcao',
+    'combinatoria',
+    'tabelaVerdade',
+    'venn',
+    'montarFrase',
+    'associacao',
+    'certoErradoCorrige',
+    'classificar',
+    'casoConcreto',
+    'lacunaLei',
+    'passoAPasso',
+  ];
+
+  it.each(TIPOS_NOVOS)('aceita %s', (tipo) => {
+    const { modulo, problemas } = lerRascunho(comAQuestao(doDemo(tipo)));
+    expect(problemas).toEqual([]);
+    const q = modulo!.partes[0].questoes[0];
+    expect(q.tipo).toBe(tipo);
+    expect(q.modo).toBe('confirmar');
+    expect(q.id).toBe('pt-teste-p1-01');
+  });
+
+  it('confere a régua: a resposta precisa cair num ponto', () => {
+    const { problemas } = lerRascunho(comAQuestao({ ...doDemo('regua'), correta: 62 }));
+    expect(problemas.join()).toContain('partes[0].questoes[0]');
+    expect(problemas.join()).toContain('passo');
+  });
+
+  it('caso concreto sem contexto', () => {
+    const { contexto: _c, ...q } = doDemo('casoConcreto');
+    expect(lerRascunho(comAQuestao(q)).problemas.join()).toContain('falta "contexto"');
+  });
+
+  it('lacuna na lei sem ___ no texto', () => {
+    const q = { ...doDemo('lacunaLei'), texto: 'Texto sem lacuna.' };
+    expect(lerRascunho(comAQuestao(q)).problemas.join()).toContain('___');
+  });
+
+  it('passo a passo sem passos', () => {
+    const { passos: _p, ...q } = doDemo('passoAPasso');
+    expect(lerRascunho(comAQuestao(q)).problemas.join()).toContain('falta "passos"');
+  });
+
+  it('aceita raciocinioLogico e recusa matéria desconhecida', () => {
+    expect(lerRascunho({ ...valido, materia: 'raciocinioLogico' }).problemas).toEqual([]);
+    expect(lerRascunho({ ...valido, materia: 'matematica' }).problemas.join()).toContain('"materia"');
   });
 });

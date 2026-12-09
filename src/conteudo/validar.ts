@@ -21,7 +21,7 @@ export const REGRAS = {
 } as const;
 
 /** Regras próprias das questões interativas (arrastar, montar, ajustar). */
-function problemasDaInterativa(q: QuestaoInterativa, diga: (texto: string) => void) {
+export function problemasDaInterativa(q: QuestaoInterativa, diga: (texto: string) => void) {
   switch (q.tipo) {
     case 'regua':
       if (q.min >= q.max || q.passo <= 0) diga('a régua precisa de min < max e passo positivo');

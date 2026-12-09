@@ -1,6 +1,7 @@
-import type { Questao } from '@/licao/tipos';
+import type { Questao, QuestaoInterativa } from '@/licao/tipos';
 import { certoErrado, completar, escolha, identificar, ordenar, pares, type Comum } from './criar';
 import type { Modulo, Parte } from './tipos';
+import { problemasDaInterativa, validarModulo } from './validar';
 
 /**
  * Rascunho de módulo em JSON: o formato que a IA devolve (docs/14-rascunho-de-conteudo.md).
@@ -21,14 +22,67 @@ export type Rascunho = {
   farol: unknown[];
 };
 
-const MATERIAS: Modulo['materia'][] = ['portugues', 'constitucional'];
-const TIPOS = ['multipla', 'certoErrado', 'completar', 'identificarErro', 'ordenar', 'ligarPares'] as const;
+const MATERIAS: Modulo['materia'][] = ['portugues', 'raciocinioLogico', 'constitucional', 'administrativo'];
+const ESCOLHA_COM_APOIO = ['casoConcreto', 'lacunaLei', 'passoAPasso'] as const;
+
+type Formato = 'numero' | 'numeros' | 'textos' | 'texto' | 'booleano' | 'lista';
+/** Campos obrigatórios de cada tipo interativo; as regras de conteúdo ficam em validar.ts. */
+const CAMPOS_INTERATIVOS: Record<QuestaoInterativa['tipo'], Record<string, Formato>> = {
+  regua: { min: 'numero', max: 'numero', passo: 'numero', correta: 'numero' },
+  proporcao: { fichas: 'numeros', relacao: 'texto', montagens: 'lista' },
+  combinatoria: { n: 'numero', p: 'numero', ordemImporta: 'booleano' },
+  tabelaVerdade: { colunas: 'textos', linhas: 'lista', resultado: 'textos' },
+  venn: { conjuntos: 'textos', correta: 'texto' },
+  montarFrase: { pecas: 'textos', correta: 'textos' },
+  associacao: { linhas: 'textos', colunas: 'textos', pistas: 'textos', correta: 'numeros' },
+  certoErradoCorrige: { trechos: 'textos', correcoes: 'textos', correcao: 'numero' },
+  classificar: { colunas: 'textos', itens: 'lista' },
+};
+const TIPOS_INTERATIVOS = Object.keys(CAMPOS_INTERATIVOS) as QuestaoInterativa['tipo'][];
+
+const TIPOS = [
+  'multipla',
+  'certoErrado',
+  'completar',
+  'identificarErro',
+  'ordenar',
+  'ligarPares',
+  ...ESCOLHA_COM_APOIO,
+  ...TIPOS_INTERATIVOS,
+] as const;
 
 type Objeto = Record<string, unknown>;
 const ehObjeto = (v: unknown): v is Objeto => typeof v === 'object' && v !== null && !Array.isArray(v);
 const ehTexto = (v: unknown): v is string => typeof v === 'string' && v.trim().length > 0;
 const ehListaDeTextos = (v: unknown): v is string[] => Array.isArray(v) && v.every((x) => typeof x === 'string');
 const doisDigitos = (n: number) => String(n).padStart(2, '0');
+const ehNumero = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
+
+function temFormato(v: unknown, f: Formato): boolean {
+  switch (f) {
+    case 'numero':
+      return ehNumero(v);
+    case 'numeros':
+      return Array.isArray(v) && v.length > 0 && v.every(ehNumero);
+    case 'textos':
+      return ehListaDeTextos(v) && v.length > 0;
+    case 'texto':
+      return ehTexto(v);
+    case 'booleano':
+      return typeof v === 'boolean';
+    case 'lista':
+      return Array.isArray(v) && v.length > 0;
+  }
+}
+
+const COMO: Record<Formato, string> = {
+  numero: 'número',
+  numeros: 'lista de números',
+  textos: 'lista de textos',
+  texto: 'texto',
+  booleano: 'true ou false',
+  lista: 'lista',
+};
 
 function lerQuestao(bruta: unknown, id: string, onde: string, problemas: string[]): Questao | null {
   const falta = (campo: string, como: string) => problemas.push(`${onde}: falta "${campo}" (${como})`);
@@ -54,6 +108,34 @@ function lerQuestao(bruta: unknown, id: string, onde: string, problemas: string[
 
   const enunciadoObrigatorio = tipo !== 'certoErrado' && tipo !== 'identificarErro';
   if (enunciadoObrigatorio && !ehTexto(bruta.enunciado)) falta('enunciado', 'texto');
+
+  if ((TIPOS_INTERATIVOS as readonly string[]).includes(tipo)) {
+    const campos = CAMPOS_INTERATIVOS[tipo as QuestaoInterativa['tipo']];
+    for (const [campo, formato] of Object.entries(campos))
+      if (!temFormato(bruta[campo], formato)) falta(campo, COMO[formato]);
+    if (tipo === 'certoErradoCorrige' && !(bruta.errado === null || ehNumero(bruta.errado)))
+      falta('errado', 'posição do trecho errado, ou null se a frase está certa');
+    if (problemas.length > antes) return null;
+    const q = { ...bruta, id, modo: 'confirmar' } as unknown as QuestaoInterativa;
+    problemasDaInterativa(q, (texto) => problemas.push(`${onde}: ${texto}`));
+    return problemas.length > antes ? null : q;
+  }
+
+  if ((ESCOLHA_COM_APOIO as readonly string[]).includes(tipo)) {
+    if (!ehListaDeTextos(bruta.opcoes)) falta('opcoes', 'lista de textos');
+    if (typeof bruta.correta !== 'number') falta('correta', 'posição da opção certa, começando em 0');
+    if (tipo === 'casoConcreto' && !ehTexto(bruta.contexto)) falta('contexto', 'a situação, em 2 ou 3 linhas');
+    if (tipo === 'lacunaLei' && !(ehTexto(bruta.texto) && bruta.texto.includes('___')))
+      falta('texto', 'o texto da lei, com "___" na lacuna');
+    if (tipo === 'passoAPasso') {
+      if (!(ehListaDeTextos(bruta.passos) && bruta.passos.length > 0)) falta('passos', 'lista de textos');
+      if (bruta.resultados !== undefined && !ehListaDeTextos(bruta.resultados))
+        problemas.push(`${onde}: "resultados" deve ser uma lista de textos`);
+    }
+    if (problemas.length > antes) return null;
+    const { tipo: _t, ...resto } = bruta;
+    return { ...resto, id, tipo, modo: 'confirmar' } as unknown as Questao;
+  }
 
   if (tipo === 'certoErrado') {
     if (!ehTexto(bruta.afirmacao)) falta('afirmacao', 'a frase a julgar');
@@ -102,6 +184,7 @@ function lerQuestao(bruta: unknown, id: string, onde: string, problemas: string[
     case 'ligarPares':
       return pares(id, { ...comum, pares: bruta.pares as [string, string][] });
   }
+  return null;
 }
 
 export function lerRascunho(json: unknown): { modulo: Modulo | null; problemas: string[] } {
@@ -112,7 +195,7 @@ export function lerRascunho(json: unknown): { modulo: Modulo | null; problemas: 
     problemas.push('"id" deve ser texto em minúsculas, números e hífens, como "pt-pontuacao"');
   if (!ehTexto(json.nome)) problemas.push('falta "nome" do módulo');
   if (!MATERIAS.includes(json.materia as Modulo['materia']))
-    problemas.push(`"materia" deve ser ${MATERIAS.map((m) => `"${m}"`).join(' ou ')}`);
+    problemas.push(`"materia" deve ser ${MATERIAS.map((m) => `"${m}"`).join(', ')}`);
   if (typeof json.incidencia !== 'number') problemas.push('"incidencia" deve ser um número de 0 a 1');
   if (!Array.isArray(json.partes)) problemas.push('"partes" deve ser uma lista');
   if (!Array.isArray(json.farol)) problemas.push('"farol" deve ser uma lista');
@@ -148,4 +231,12 @@ export function lerRascunho(json: unknown): { modulo: Modulo | null; problemas: 
     },
     problemas,
   };
+}
+
+/** Lê, valida e devolve o módulo pronto para a trilha; um rascunho com problemas impede o app de abrir. */
+export function carregarRascunho(json: unknown): Modulo {
+  const { modulo, problemas } = lerRascunho(json);
+  const todos = modulo ? validarModulo(modulo) : problemas;
+  if (!modulo || todos.length) throw new Error(`Módulo inválido: ${todos.join('; ')}`);
+  return modulo;
 }
