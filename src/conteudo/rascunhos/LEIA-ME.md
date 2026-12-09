@@ -27,6 +27,15 @@ Além dos 6 tipos clássicos, os rascunhos aceitam os 12 tipos novos. Todos usam
 | `lacunaLei`          | `texto` (com `___`), `opcoes`, `correta`                                                                         |
 | `passoAPasso`        | `passos` (um deles com `___`), `opcoes`, `correta`; opcional `resultados`                                        |
 
+## Letra de lei (Direito Constitucional)
+
+Os rascunhos `dc-*` são conferidos contra o texto oficial em `src/conteudo/referencias/constituicao.json`, extraído da API do Senado com `node scripts/extrair-constituicao.mts <chaves>` (chaves como `art5.XI`, `art37.p6`, `art41.p1.II`). O teste `constitucional.test.ts` roda a conferência (`src/conteudo/conferencia.ts`) em todas as questões.
+
+- **`base`** (obrigatório em `dc-*`): lista das chaves dos dispositivos em que a questão se apoia. Cada chave tem de existir na referência e estar vigente; dispositivo com decisão do STF ou revogado não serve de base.
+- **`literal: true`** (em `certoErradoCorrige`): diz que a frase, com a correção no lugar do trecho errado, reproduz a Constituição. A conferência confere isso.
+- **Aspas são só para letra de lei.** Trecho entre aspas com 4 palavras ou mais, em qualquer campo de texto, tem de estar no dispositivo citado. Fala de personagem usa travessão, não aspas.
+- Em `lacunaLei`, a opção certa tem de reproduzir a lei e nenhuma errada pode reproduzi-la.
+
 Exemplo mínimo (régua):
 
 ```json
