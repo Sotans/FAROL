@@ -1,0 +1,327 @@
+{
+  "fonte": "https://www2.camara.leg.br/legin/fed/lei/1992/lei-8429-2-junho-1992-357452-normaatualizada-pl.html",
+  "extraidoEm": "2026-12-09",
+  "atualizadoAte": "Lei nº 15.269, de 24/11/2025",
+  "dispositivos": {
+    "art1.caput": {
+      "texto": "O sistema de responsabilização por atos de improbidade administrativa tutelará a probidade na organização do Estado e no exercício de suas funções, como forma de assegurar a integridade do patrimônio público e social, nos termos desta Lei.",
+      "situacao": "vigente"
+    },
+    "art1.p1": {
+      "texto": "Consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos arts. 9º, 10 e 11 desta Lei, ressalvados tipos previstos em leis especiais.",
+      "situacao": "vigente"
+    },
+    "art1.p2": {
+      "texto": "Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11 desta Lei, não bastando a voluntariedade do agente.",
+      "situacao": "vigente"
+    },
+    "art1.p3": {
+      "texto": "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa.",
+      "situacao": "vigente"
+    },
+    "art1.p8": {
+      "texto": "Não configura improbidade a ação ou omissão decorrente de divergência interpretativa da lei, baseada em jurisprudência, ainda que não pacificada, mesmo que não venha a ser posteriormente prevalecente nas decisões dos órgãos de controle ou dos tribunais do Poder Judiciário.",
+      "situacao": "decisaoJudicial"
+    },
+    "art2.caput": {
+      "texto": "Para os efeitos desta Lei, consideram-se agente público o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades referidas no art. 1º desta Lei.",
+      "situacao": "vigente"
+    },
+    "art3.caput": {
+      "texto": "As disposições desta Lei são aplicáveis, no que couber, àquele que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato de improbidade.",
+      "situacao": "vigente"
+    },
+    "art9.caput": {
+      "texto": "Constitui ato de improbidade administrativa importando em enriquecimento ilícito auferir, mediante a prática de ato doloso, qualquer tipo de vantagem patrimonial indevida em razão do exercício de cargo, de mandato, de função, de emprego ou de atividade nas entidades referidas no art. 1º desta Lei, e notadamente:",
+      "situacao": "vigente"
+    },
+    "art9.I": {
+      "texto": "receber, para si ou para outrem, dinheiro, bem móvel ou imóvel, ou qualquer outra vantagem econômica, direta ou indireta, a título de comissão, percentagem, gratificação ou presente de quem tenha interesse, direto ou indireto, que possa ser atingido ou amparado por ação ou omissão decorrente das atribuições do agente público;",
+      "situacao": "vigente"
+    },
+    "art9.II": {
+      "texto": "perceber vantagem econômica, direta ou indireta, para facilitar a aquisição, permuta ou locação de bem móvel ou imóvel, ou a contratação de serviços pelas entidades referidas no art. 1º por preço superior ao valor de mercado;",
+      "situacao": "vigente"
+    },
+    "art9.III": {
+      "texto": "perceber vantagem econômica, direta ou indireta, para facilitar a alienação, permuta ou locação de bem público ou o fornecimento de serviço por ente estatal por preço inferior ao valor de mercado;",
+      "situacao": "vigente"
+    },
+    "art9.IV": {
+      "texto": "utilizar, em obra ou serviço particular, qualquer bem móvel, de propriedade ou à disposição de qualquer das entidades referidas no art. 1º desta Lei, bem como o trabalho de servidores, de empregados ou de terceiros contratados por essas entidades;",
+      "situacao": "vigente"
+    },
+    "art9.IX": {
+      "texto": "perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza;",
+      "situacao": "vigente"
+    },
+    "art9.V": {
+      "texto": "receber vantagem econômica de qualquer natureza, direta ou indireta, para tolerar a exploração ou a prática de jogos de azar, de lenocínio, de narcotráfico, de contrabando, de usura ou de qualquer outra atividade ilícita, ou aceitar promessa de tal vantagem;",
+      "situacao": "vigente"
+    },
+    "art9.VI": {
+      "texto": "receber vantagem econômica de qualquer natureza, direta ou indireta, para fazer declaração falsa sobre qualquer dado técnico que envolva obras públicas ou qualquer outro serviço ou sobre quantidade, peso, medida, qualidade ou característica de mercadorias ou bens fornecidos a qualquer das entidades referidas no art. 1º desta Lei;",
+      "situacao": "vigente"
+    },
+    "art9.VII": {
+      "texto": "adquirir, para si ou para outrem, no exercício de mandato, de cargo, de emprego ou de função pública, e em razão deles, bens de qualquer natureza, decorrentes dos atos descritos no caput deste artigo, cujo valor seja desproporcional à evolução do patrimônio ou à renda do agente público, assegurada a demonstração pelo agente da licitude da origem dessa evolução;",
+      "situacao": "vigente"
+    },
+    "art9.VIII": {
+      "texto": "aceitar emprego, comissão ou exercer atividade de consultoria ou assessoramento para pessoa física ou jurídica que tenha interesse suscetível de ser atingido ou amparado por ação ou omissão decorrente das atribuições do agente público, durante a atividade;",
+      "situacao": "vigente"
+    },
+    "art9.X": {
+      "texto": "receber vantagem econômica de qualquer natureza, direta ou indiretamente, para omitir ato de ofício, providência ou declaração a que esteja obrigado;",
+      "situacao": "vigente"
+    },
+    "art9.XI": {
+      "texto": "incorporar, por qualquer forma, ao seu patrimônio bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no art. 1º desta Lei;",
+      "situacao": "vigente"
+    },
+    "art9.XII": {
+      "texto": "usar, em proveito próprio, bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no art. 1º desta Lei.",
+      "situacao": "vigente"
+    },
+    "art10.caput": {
+      "texto": "Constitui ato de improbidade administrativa que causa lesão ao erário qualquer ação ou omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades referidas no art. 1º desta Lei, e notadamente:",
+      "situacao": "vigente"
+    },
+    "art10.I": {
+      "texto": "facilitar ou concorrer, por qualquer forma, para a indevida incorporação ao patrimônio particular, de pessoa física ou jurídica, de bens, de rendas, de verbas ou de valores integrantes do acervo patrimonial das entidades referidas no art. 1º desta Lei;",
+      "situacao": "vigente"
+    },
+    "art10.II": {
+      "texto": "permitir ou concorrer para que pessoa física ou jurídica privada utilize bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no art. 1º desta Lei, sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;",
+      "situacao": "vigente"
+    },
+    "art10.III": {
+      "texto": "doar à pessoa física ou jurídica bem como ao ente despersonalizado, ainda que de fins educativos ou assistências, bens, rendas, verbas ou valores do patrimônio de qualquer das entidades mencionadas no art. 1º desta Lei, sem observância das formalidades legais e regulamentares aplicáveis à espécie;",
+      "situacao": "vigente"
+    },
+    "art10.IV": {
+      "texto": "permitir ou facilitar a alienação, permuta ou locação de bem integrante do patrimônio de qualquer das entidades referidas no art. 1º desta Lei, ou ainda a prestação de serviço por parte delas, por preço inferior ao de mercado;",
+      "situacao": "vigente"
+    },
+    "art10.IX": {
+      "texto": "ordenar ou permitir a realização de despesas não autorizadas em lei ou regulamento;",
+      "situacao": "vigente"
+    },
+    "art10.p1": {
+      "texto": "Nos casos em que a inobservância de formalidades legais ou regulamentares não implicar perda patrimonial efetiva, não ocorrerá imposição de ressarcimento, vedado o enriquecimento sem causa das entidades referidas no art. 1º desta Lei.",
+      "situacao": "vigente"
+    },
+    "art10.p2": {
+      "texto": "A mera perda patrimonial decorrente da atividade econômica não acarretará improbidade administrativa, salvo se comprovado ato doloso praticado com essa finalidade.",
+      "situacao": "vigente"
+    },
+    "art10.V": {
+      "texto": "permitir ou facilitar a aquisição, permuta ou locação de bem ou serviço por preço superior ao de mercado;",
+      "situacao": "vigente"
+    },
+    "art10.VI": {
+      "texto": "realizar operação financeira sem observância das normas legais e regulamentares ou aceitar garantia insuficiente ou inidônea;",
+      "situacao": "vigente"
+    },
+    "art10.VII": {
+      "texto": "conceder benefício administrativo ou fiscal sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;",
+      "situacao": "vigente"
+    },
+    "art10.VIII": {
+      "texto": "frustrar a licitude de processo licitatório ou de processo seletivo para celebração de parcerias com entidades sem fins lucrativos, ou dispensá-los indevidamente, acarretando perda patrimonial efetiva;",
+      "situacao": "vigente"
+    },
+    "art10.X": {
+      "texto": "agir ilicitamente na arrecadação de tributo ou de renda, bem como no que diz respeito à conservação do patrimônio público;",
+      "situacao": "vigente"
+    },
+    "art10.XI": {
+      "texto": "liberar verba pública sem a estrita observância das normas pertinentes ou influir de qualquer forma para a sua aplicação irregular;",
+      "situacao": "vigente"
+    },
+    "art10.XII": {
+      "texto": "permitir, facilitar ou concorrer para que terceiro se enriqueça ilicitamente;",
+      "situacao": "vigente"
+    },
+    "art10.XIII": {
+      "texto": "permitir que se utilize, em obra ou serviço particular, veículos, máquinas, equipamentos ou material de qualquer natureza, de propriedade ou à disposição de qualquer das entidades mencionadas no art. 1º desta Lei, bem como o trabalho de servidor público, empregados ou terceiros contratados por essas entidades.",
+      "situacao": "vigente"
+    },
+    "art10.XIV": {
+      "texto": "celebrar contrato ou outro instrumento que tenha por objeto a prestação de serviços públicos por meio da gestão associada sem observar as formalidades previstas na lei;",
+      "situacao": "vigente"
+    },
+    "art10.XIX": {
+      "texto": "agir para a configuração de ilícito na celebração, na fiscalização e na análise das prestações de contas de parcerias firmadas pela administração pública com entidades privadas;",
+      "situacao": "vigente"
+    },
+    "art10.XV": {
+      "texto": "celebrar contrato de rateio de consórcio público sem suficiente e prévia dotação orçamentária, ou sem observar as formalidades previstas na lei.",
+      "situacao": "vigente"
+    },
+    "art10.XVI": {
+      "texto": "facilitar ou concorrer, por qualquer forma, para a incorporação, ao patrimônio particular de pessoa física ou jurídica, de bens, rendas, verbas ou valores públicos transferidos pela administração pública a entidades privadas mediante celebração de parcerias, sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;",
+      "situacao": "vigente"
+    },
+    "art10.XVII": {
+      "texto": "permitir ou concorrer para que pessoa física ou jurídica privada utilize bens, rendas, verbas ou valores públicos transferidos pela administração pública a entidade privada mediante celebração de parcerias, sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;",
+      "situacao": "vigente"
+    },
+    "art10.XVIII": {
+      "texto": "celebrar parcerias da administração pública com entidades privadas sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;",
+      "situacao": "vigente"
+    },
+    "art10.XX": {
+      "texto": "liberar recursos de parcerias firmadas pela administração pública com entidades privadas sem a estrita observância das normas pertinentes ou influir de qualquer forma para a sua aplicação irregular.",
+      "situacao": "vigente"
+    },
+    "art11.caput": {
+      "texto": "Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das seguintes condutas:",
+      "situacao": "vigente"
+    },
+    "art11.III": {
+      "texto": "revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada ou colocando em risco a segurança da sociedade e do Estado;",
+      "situacao": "vigente"
+    },
+    "art11.IV": {
+      "texto": "negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei;",
+      "situacao": "vigente"
+    },
+    "art11.p4": {
+      "texto": "Os atos de improbidade de que trata este artigo exigem lesividade relevante ao bem jurídico tutelado para serem passíveis de sancionamento e independem do reconhecimento da produção de danos ao erário e de enriquecimento ilícito dos agentes públicos.",
+      "situacao": "vigente"
+    },
+    "art11.p5": {
+      "texto": "Não se configurará improbidade a mera nomeação ou indicação política por parte dos detentores de mandatos eletivos, sendo necessária a aferição de dolo com finalidade ilícita por parte do agente.",
+      "situacao": "vigente"
+    },
+    "art11.V": {
+      "texto": "frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de procedimento licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de terceiros;",
+      "situacao": "vigente"
+    },
+    "art11.VI": {
+      "texto": "deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades;",
+      "situacao": "vigente"
+    },
+    "art11.VII": {
+      "texto": "revelar ou permitir que chegue ao conhecimento de terceiro, antes da respectiva divulgação oficial, teor de medida política ou econômica capaz de afetar o preço de mercadoria, bem ou serviço;",
+      "situacao": "vigente"
+    },
+    "art11.VIII": {
+      "texto": "descumprir as normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela administração pública com entidades privadas;",
+      "situacao": "vigente"
+    },
+    "art11.XI": {
+      "texto": "nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta em qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas;",
+      "situacao": "vigente"
+    },
+    "art11.XII": {
+      "texto": "praticar, no âmbito da administração pública e com recursos do erário, ato de publicidade que contrarie o disposto no § 1º do art. 37 da Constituição Federal, de forma a promover inequívoco enaltecimento do agente público e personalização de atos, de programas, de obras, de serviços ou de campanhas dos órgãos públicos.",
+      "situacao": "vigente"
+    },
+    "art12.caput": {
+      "texto": "Independentemente do ressarcimento integral do dano patrimonial, se efetivo, e das sanções penais comuns e de responsabilidade, civis e administrativas previstas na legislação específica, está o responsável pelo ato de improbidade sujeito às seguintes cominações, que podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato:",
+      "situacao": "vigente"
+    },
+    "art12.I": {
+      "texto": "na hipótese do art. 9º desta Lei, perda dos bens ou valores acrescidos ilicitamente ao patrimônio, perda da função pública, suspensão dos direitos políticos até 14 (catorze) anos, pagamento de multa civil equivalente ao valor do acréscimo patrimonial e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a 14 (catorze) anos;",
+      "situacao": "vigente"
+    },
+    "art12.II": {
+      "texto": "na hipótese do art. 10 desta Lei, perda dos bens ou valores acrescidos ilicitamente ao patrimônio, se concorrer esta circunstância, perda da função pública, suspensão dos direitos políticos até 12 (doze) anos, pagamento de multa civil equivalente ao valor do dano e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a 12 (doze) anos;",
+      "situacao": "vigente"
+    },
+    "art12.III": {
+      "texto": "na hipótese do art. 11 desta Lei, pagamento de multa civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a 4 (quatro) anos;",
+      "situacao": "vigente"
+    },
+    "art12.p1": {
+      "texto": "A sanção de perda da função pública, nas hipóteses dos incisos I e II do caput deste artigo, atinge apenas o vínculo de mesma qualidade e natureza que o agente público ou político detinha com o poder público na época do cometimento da infração, podendo o magistrado, na hipótese do inciso I do caput deste artigo, e em caráter excepcional, estendê-la aos demais vínculos, consideradas as circunstâncias do caso e a gravidade da infração.",
+      "situacao": "decisaoJudicial"
+    },
+    "art12.p2": {
+      "texto": "A multa pode ser aumentada até o dobro, se o juiz considerar que, em virtude da situação econômica do réu, o valor calculado na forma dos incisos I, II e III do caput deste artigo é ineficaz para reprovação e prevenção do ato de improbidade.",
+      "situacao": "vigente"
+    },
+    "art12.p5": {
+      "texto": "No caso de atos de menor ofensa aos bens jurídicos tutelados por esta Lei, a sanção limitar-se-á à aplicação de multa, sem prejuízo do ressarcimento do dano e da perda dos valores obtidos, quando for o caso, nos termos do caput deste artigo.",
+      "situacao": "vigente"
+    },
+    "art12.p9": {
+      "texto": "As sanções previstas neste artigo somente poderão ser executadas após o trânsito em julgado da sentença condenatória.",
+      "situacao": "vigente"
+    },
+    "art12.p10": {
+      "texto": "Para efeitos de contagem do prazo da sanção de suspensão dos direitos políticos, computar-se-á retroativamente o intervalo de tempo entre a decisão colegiada e o trânsito em julgado da sentença condenatória.",
+      "situacao": "decisaoJudicial"
+    },
+    "art17B.caput": {
+      "texto": "O Ministério Público poderá, conforme as circunstâncias do caso concreto, celebrar acordo de não persecução civil, desde que dele advenham, ao menos, os seguintes resultados:",
+      "situacao": "decisaoJudicial"
+    },
+    "art17B.p3": {
+      "texto": "Para fins de apuração do valor do dano a ser ressarcido, deverá ser realizada a oitiva do Tribunal de Contas competente, que se manifestará, com indicação dos parâmetros utilizados, no prazo de 90 (noventa) dias.",
+      "situacao": "decisaoJudicial"
+    },
+    "art21.caput": {
+      "texto": "A aplicação das sanções previstas nesta Lei independe:",
+      "situacao": "vigente"
+    },
+    "art21.I": {
+      "texto": "da efetiva ocorrência de dano ao patrimônio público, salvo quanto à pena de ressarcimento e às condutas previstas no art. 10 desta Lei;",
+      "situacao": "vigente"
+    },
+    "art21.II": {
+      "texto": "da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal ou Conselho de Contas.",
+      "situacao": "vigente"
+    },
+    "art21.p3": {
+      "texto": "As sentenças civis e penais produzirão efeitos em relação à ação de improbidade quando concluírem pela inexistência da conduta ou pela negativa da autoria.",
+      "situacao": "vigente"
+    },
+    "art21.p4": {
+      "texto": "A absolvição criminal em ação que discuta os mesmos fatos, confirmada por decisão colegiada, impede o trâmite da ação da qual trata esta Lei, havendo comunicação com todos os fundamentos de absolvição previstos no art. 386 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal).",
+      "situacao": "decisaoJudicial"
+    },
+    "art23.caput": {
+      "texto": "A ação para a aplicação das sanções previstas nesta Lei prescreve em 8 (oito) anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência.",
+      "situacao": "vigente"
+    },
+    "art23.p1": {
+      "texto": "A instauração de inquérito civil ou de processo administrativo para apuração dos ilícitos referidos nesta Lei suspende o curso do prazo prescricional por, no máximo, 180 (cento e oitenta) dias corridos, recomeçando a correr após a sua conclusão ou, caso não concluído o processo, esgotado o prazo de suspensão.",
+      "situacao": "vigente"
+    },
+    "art23.p4": {
+      "texto": "O prazo da prescrição referido no caput deste artigo interrompe-se:",
+      "situacao": "vigente"
+    },
+    "art23.p4.I": {
+      "texto": "pelo ajuizamento da ação de improbidade administrativa;",
+      "situacao": "vigente"
+    },
+    "art23.p4.II": {
+      "texto": "pela publicação da sentença condenatória;",
+      "situacao": "vigente"
+    },
+    "art23.p4.III": {
+      "texto": "pela publicação de decisão ou acórdão de Tribunal de Justiça ou Tribunal Regional Federal que confirma sentença condenatória ou que reforma sentença de improcedência;",
+      "situacao": "vigente"
+    },
+    "art23.p4.IV": {
+      "texto": "pela publicação de decisão ou acórdão do Superior Tribunal de Justiça que confirma acórdão condenatório ou que reforma acórdão de improcedência;",
+      "situacao": "vigente"
+    },
+    "art23.p4.V": {
+      "texto": "pela publicação de decisão ou acórdão do Supremo Tribunal Federal que confirma acórdão condenatório ou que reforma acórdão de improcedência.",
+      "situacao": "vigente"
+    },
+    "art23.p5": {
+      "texto": "Interrompida a prescrição, o prazo recomeça a correr do dia da interrupção, pela metade do prazo previsto no caput deste artigo.",
+      "situacao": "vigente"
+    },
+    "art23C.caput": {
+      "texto": "Atos que ensejem enriquecimento ilícito, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação de recursos públicos dos partidos políticos, ou de suas fundações, serão responsabilizados nos termos da Lei nº 9.096, de 19 de setembro de 1995.",
+      "situacao": "decisaoJudicial"
+    }
+  }
+}

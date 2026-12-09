@@ -1,0 +1,1006 @@
+{
+  "id": "da-improbidade",
+  "materia": "administrativo",
+  "nome": "Improbidade administrativa",
+  "incidencia": 0.12,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/20-mapa-direito-administrativo.md, seções 1 e 4",
+    "Lei 8.429/1992 com a redação da Lei 14.230/2021, texto atualizado da Câmara dos Deputados (até a Lei nº 15.269/2025)",
+    "CF/88, art. 37, §§ 1º e 4º, texto oficial da API do Senado"
+  ],
+  "duvidas": [
+    "Incidência 0,12 é hipótese (doc 20, seção 2).",
+    "Dispositivos suspensos pela ADI 7236 (art. 1º, § 8º; art. 12, §§ 1º e 10; art. 17-B, § 3º; art. 21, § 4º; art. 23-C) e o acordo de não persecução (art. 17-B, que a Câmara liga às ADIs 7.042 e 7.043) ficaram fora. A lista de decisões precisa da conferência do fundador.",
+    "Retroatividade da Lei 14.230 (STF, Tema 1199) não é tratada: o módulo segue o texto atual.",
+    "\"Rol taxativo\" do art. 11 é leitura da doutrina e das bancas a partir do caput (\"caracterizada por uma das seguintes condutas\"); a explicação usa o termo entre aspas só para a letra da lei.",
+    "Farol: a questão das multas das três espécies é nível 5; conferir se não ficou difícil demais."
+  ],
+  "partes": [
+    {
+      "nome": "O que é improbidade e o dolo",
+      "nuance": "Só condutas dolosas, o que a lei chama de dolo, quem é agente público e o terceiro que concorre para o ato.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "Consideram-se atos de improbidade administrativa as condutas ___ tipificadas nos arts. 9º, 10 e 11 desta Lei",
+          "opcoes": ["culposas", "dolosas", "dolosas ou culposas"],
+          "correta": 1,
+          "explicacao": "Desde a Lei 14.230/2021, só há improbidade com dolo. A modalidade culposa, que existia no art. 10, acabou.",
+          "dica": "A reforma de 2021 tirou uma das modalidades.",
+          "base": ["8429:art1.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Desde a reforma de 2021, a Lei 8.429 pune como improbidade a lesão ao erário causada por culpa grave.",
+          "certo": false,
+          "explicacao": "O § 1º diz que atos de improbidade são \"as condutas dolosas tipificadas nos arts. 9º, 10 e 11\". Culpa, mesmo grave, não basta.",
+          "dica": "Ainda existe improbidade culposa?",
+          "base": ["8429:art1.p1"],
+          "armadilha": "Usar o texto anterior a 2021, que admitia culpa no art. 10."
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "Considera-se dolo a vontade livre e consciente",
+            "de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11 desta Lei,",
+            "bastando a voluntariedade do agente"
+          ],
+          "errado": 2,
+          "correcoes": ["não bastando a voluntariedade do agente", "bastando a negligência do agente"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O § 2º termina com \"não bastando a voluntariedade do agente\": agir de propósito não é o mesmo que querer o resultado ilícito.",
+          "dica": "Querer agir é o mesmo que querer o resultado?",
+          "base": ["8429:art1.p2"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O mero exercício da função, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade.",
+          "certo": true,
+          "explicacao": "É o § 3º do art. 1º. Decidir algo no exercício do cargo, sem dolo com fim ilícito, não é improbidade.",
+          "dica": "Errar ao decidir é improbidade?",
+          "base": ["8429:art1.p3"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Para a Lei 8.429, é agente público:",
+          "opcoes": [
+            "Só o servidor concursado",
+            "Só quem recebe remuneração dos cofres públicos",
+            "Só o agente político eleito",
+            "Todo aquele que exerce, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego ou função nas entidades do art. 1º"
+          ],
+          "correta": 3,
+          "explicacao": "O conceito é amplo: agente político, servidor e qualquer pessoa com vínculo, mesmo transitório ou sem remuneração.",
+          "dica": "Quem trabalha de graça para o Estado entra?",
+          "base": ["8429:art2.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "A Lei 8.429 se aplica ao empresário?",
+          "contexto": "Um empresário, que não é agente público, combina com um servidor uma fraude e a ajuda a acontecer, de propósito.",
+          "opcoes": [
+            "Sim, no que couber, porque ele concorreu dolosamente para o ato",
+            "Não, porque só agente público responde por improbidade",
+            "Sim, mesmo que não soubesse da fraude",
+            "Só se ele tiver contrato com o governo"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 3º estende a lei, no que couber, a quem não é agente público mas \"induza ou concorra dolosamente\" para o ato.",
+          "dica": "Ele sabia e quis ajudar.",
+          "base": ["8429:art3.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Em qual artigo está cada espécie de improbidade? Arraste.",
+          "colunas": ["Art. 9º ou 10", "Art. 11"],
+          "itens": [
+            {
+              "texto": "Enriquecimento ilícito",
+              "coluna": 0
+            },
+            {
+              "texto": "Lesão ao erário",
+              "coluna": 0
+            },
+            {
+              "texto": "Atentado aos princípios da administração",
+              "coluna": 1
+            },
+            {
+              "texto": "Violação dos deveres de honestidade e imparcialidade",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 9º trata do enriquecimento ilícito, o art. 10 da lesão ao erário e o art. 11 do atentado aos princípios.",
+          "dica": "Princípios ficam no último dos três artigos.",
+          "base": ["8429:art9.caput", "8429:art10.caput", "8429:art11.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "tutelará a ___ na organização do Estado e no exercício de suas funções",
+          "opcoes": ["eficiência", "publicidade", "probidade"],
+          "correta": 2,
+          "explicacao": "O sistema da Lei 8.429 protege a probidade na organização do Estado e o patrimônio público e social.",
+          "dica": "O nome da lei já diz.",
+          "base": ["8429:art1.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Quem não é agente público, mas induz dolosamente a prática do ato, não responde pela Lei 8.429.",
+          "certo": false,
+          "explicacao": "Responde, no que couber: o art. 3º alcança quem \"induza ou concorra dolosamente para a prática do ato de improbidade\".",
+          "dica": "Induzir também conta?",
+          "base": ["8429:art3.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Enriquecimento ilícito (art. 9º)",
+      "nuance": "Vantagem patrimonial indevida em razão do cargo e as condutas típicas do art. 9º.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "auferir, mediante a prática de ato doloso, qualquer tipo de ___ em razão do exercício de cargo",
+          "opcoes": ["vantagem patrimonial indevida", "prejuízo ao erário", "ofensa aos princípios"],
+          "correta": 0,
+          "explicacao": "O enriquecimento ilícito é a vantagem patrimonial indevida obtida em razão do cargo, mandato, função, emprego ou atividade.",
+          "dica": "Quem enriquece é o agente.",
+          "base": ["8429:art9.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 1,
+          "enunciado": "Que espécie de improbidade é essa?",
+          "contexto": "Um fiscal recebe dinheiro de uma empresa que ele fiscaliza, como \"presente\" pelo fim do ano.",
+          "opcoes": [
+            "Lesão ao erário (art. 10)",
+            "Atentado aos princípios (art. 11)",
+            "Não é improbidade, porque foi um presente",
+            "Enriquecimento ilícito (art. 9º)"
+          ],
+          "correta": 3,
+          "explicacao": "Receber dinheiro ou presente de quem tem interesse que possa ser atingido pelas atribuições está no art. 9º, I.",
+          "dica": "Quem ganhou dinheiro com isso?",
+          "base": ["8429:art9.caput", "8429:art9.I"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Usar, em obra particular, máquinas do órgão público ou o trabalho de servidores é enriquecimento ilícito.",
+          "certo": true,
+          "explicacao": "O art. 9º, IV, tipifica usar em obra ou serviço particular bens do órgão ou o trabalho de servidores, empregados ou terceiros contratados.",
+          "dica": "Quem economizou com isso foi o agente.",
+          "base": ["8429:art9.IV"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "É conduta do art. 9º? Arraste.",
+          "colunas": ["Está no art. 9º", "Não está no art. 9º"],
+          "itens": [
+            {
+              "texto": "Perceber vantagem para intermediar liberação de verba pública",
+              "coluna": 0
+            },
+            {
+              "texto": "Receber vantagem para omitir ato de ofício",
+              "coluna": 0
+            },
+            {
+              "texto": "Incorporar ao patrimônio bens do órgão público",
+              "coluna": 0
+            },
+            {
+              "texto": "Negar publicidade aos atos oficiais",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Nas condutas do art. 9º, o agente recebe ou incorpora vantagem. Negar publicidade está no art. 11.",
+          "dica": "Em qual delas o agente ganha algo?",
+          "base": ["8429:art9.caput", "8429:art9.V", "8429:art9.IX", "8429:art9.X", "8429:art9.XI"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "perceber vantagem econômica",
+            "para dificultar a liberação",
+            "ou aplicação de verba pública de qualquer natureza"
+          ],
+          "errado": 1,
+          "correcoes": ["para intermediar a liberação", "para fiscalizar a liberação"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O inciso IX fala em vantagem \"para intermediar a liberação ou aplicação de verba pública\". É o agente que cobra para destravar dinheiro.",
+          "dica": "O agente cobra para fazer o quê?",
+          "base": ["8429:art9.IX"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 4,
+          "enunciado": "Como a Lei 8.429 trata a situação?",
+          "contexto": "Um servidor que ganha R$ 8 mil por mês compra, em dois anos, três apartamentos à vista, sem herança nem outra renda.",
+          "opcoes": [
+            "Não é improbidade, porque a compra foi com dinheiro dele",
+            "É enriquecimento ilícito se o valor for desproporcional à renda, assegurado ao agente demonstrar a origem lícita",
+            "É lesão ao erário, mesmo sem perda para o órgão",
+            "É improbidade sem direito de explicar a origem"
+          ],
+          "correta": 1,
+          "explicacao": "O art. 9º, VII, alcança bens desproporcionais à renda, \"assegurada a demonstração pelo agente da licitude da origem dessa evolução\".",
+          "dica": "Ele pode explicar de onde veio o dinheiro?",
+          "base": ["8429:art9.VII"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Pelo art. 9º, VIII, é enriquecimento ilícito:",
+          "opcoes": [
+            "Dar aula em universidade pública fora do horário",
+            "Receber o salário do cargo",
+            "Aceitar consultoria para quem tenha interesse que possa ser atingido pelas atribuições do agente",
+            "Ter cotas de uma empresa sem gerenciá-la"
+          ],
+          "correta": 2,
+          "explicacao": "O inciso VIII pune aceitar emprego, comissão ou consultoria de quem tem interesse que pode ser atingido pelas atribuições do agente.",
+          "dica": "O ponto é o conflito de interesses.",
+          "base": ["8429:art9.VIII"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "usar, ___, bens, rendas, verbas ou valores integrantes do acervo patrimonial",
+          "opcoes": ["no interesse público", "por ordem superior", "em proveito próprio"],
+          "correta": 2,
+          "explicacao": "O inciso XII pune usar em proveito próprio bens ou valores do patrimônio das entidades do art. 1º.",
+          "dica": "Quem se beneficia com o uso?",
+          "base": ["8429:art9.XII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O enriquecimento ilícito do art. 9º exige ato doloso.",
+          "certo": true,
+          "explicacao": "O caput fala em vantagem obtida \"mediante a prática de ato doloso\". Sem dolo, não há improbidade.",
+          "dica": "O art. 9º admite culpa?",
+          "base": ["8429:art9.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Lesão ao erário (art. 10)",
+      "nuance": "Perda patrimonial efetiva e comprovada, as condutas do art. 10 e a formalidade sem perda.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "qualquer ação ou omissão dolosa, que enseje, ___, perda patrimonial",
+          "opcoes": ["efetiva e comprovadamente", "presumida ou potencialmente", "direta ou indiretamente"],
+          "correta": 0,
+          "explicacao": "Desde 2021, o art. 10 exige perda patrimonial efetiva e comprovada. Dano presumido não basta.",
+          "dica": "Basta o risco de prejuízo?",
+          "base": ["8429:art10.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Que espécie de improbidade é essa?",
+          "contexto": "Um gestor, de propósito, compra computadores por preço bem acima do de mercado, e o órgão paga a mais.",
+          "opcoes": [
+            "Enriquecimento ilícito (art. 9º), mesmo sem vantagem para ele",
+            "Lesão ao erário (art. 10)",
+            "Atentado aos princípios (art. 11)",
+            "Nenhuma, se a compra foi necessária"
+          ],
+          "correta": 1,
+          "explicacao": "Permitir ou facilitar aquisição por preço superior ao de mercado está no art. 10, V. Quem perde é o erário.",
+          "dica": "Quem saiu perdendo?",
+          "base": ["8429:art10.caput", "8429:art10.V"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Se a inobservância de formalidades legais não implicar perda patrimonial efetiva, não haverá imposição de ressarcimento.",
+          "certo": true,
+          "explicacao": "O § 1º do art. 10 afasta o ressarcimento quando a falha de formalidade não causa perda patrimonial efetiva.",
+          "dica": "Ressarcir o quê, se não houve perda?",
+          "base": ["8429:art10.p1"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Lesão ao erário ou enriquecimento ilícito? Arraste.",
+          "colunas": ["Lesão ao erário (art. 10)", "Enriquecimento ilícito (art. 9º)"],
+          "itens": [
+            {
+              "texto": "Ordenar despesas não autorizadas em lei",
+              "coluna": 0
+            },
+            {
+              "texto": "Permitir que terceiro se enriqueça ilicitamente",
+              "coluna": 0
+            },
+            {
+              "texto": "Frustrar a licitude de licitação, com perda patrimonial efetiva",
+              "coluna": 0
+            },
+            {
+              "texto": "Receber comissão de quem tem interesse na decisão",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "No art. 10 o prejuízo é do erário, mesmo quando outra pessoa enriquece. No art. 9º quem enriquece é o próprio agente.",
+          "dica": "Quem ficou com o dinheiro?",
+          "base": [
+            "8429:art10.caput",
+            "8429:art10.IX",
+            "8429:art10.XII",
+            "8429:art10.VIII",
+            "8429:art9.caput",
+            "8429:art9.I"
+          ]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A mera perda patrimonial decorrente da atividade econômica já configura improbidade, mesmo sem dolo.",
+          "certo": false,
+          "explicacao": "O § 2º diz o contrário: a mera perda da atividade econômica não é improbidade, \"salvo se comprovado ato doloso praticado com essa finalidade\".",
+          "dica": "Prejuízo de negócio é improbidade?",
+          "base": ["8429:art10.p2"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["ordenar ou permitir a realização de despesas", "autorizadas em lei ou regulamento"],
+          "errado": 1,
+          "correcoes": ["não autorizadas em lei ou regulamento", "previstas em lei ou regulamento"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O inciso IX pune \"ordenar ou permitir a realização de despesas não autorizadas em lei ou regulamento\".",
+          "dica": "Gastar o que a lei autoriza é ilícito?",
+          "base": ["8429:art10.IX"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Qual destas condutas está no art. 10 da Lei 8.429?",
+          "opcoes": [
+            "Receber vantagem para fazer declaração falsa",
+            "Revelar fato que deva permanecer em segredo",
+            "Deixar de prestar contas quando obrigado",
+            "Realizar operação financeira sem observância das normas legais"
+          ],
+          "correta": 3,
+          "explicacao": "Operação financeira irregular está no art. 10, VI. Declaração falsa paga é art. 9º; segredo e prestação de contas, art. 11.",
+          "dica": "Qual delas causa perda ao erário?",
+          "base": ["8429:art10.VI"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "liberar verba pública sem a ___ das normas pertinentes",
+          "opcoes": ["prévia publicidade", "estrita observância", "autorização do Tribunal de Contas"],
+          "correta": 1,
+          "explicacao": "Liberar verba sem a estrita observância das normas, ou influir para a sua aplicação irregular, é lesão ao erário.",
+          "dica": "O problema é desrespeitar as normas.",
+          "base": ["8429:art10.XI"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A lesão ao erário do art. 10 pode ser causada por ação ou por omissão dolosa.",
+          "certo": true,
+          "explicacao": "O caput fala em \"qualquer ação ou omissão dolosa\". Deixar de agir de propósito também pode causar a perda.",
+          "dica": "Omissão conta?",
+          "base": ["8429:art10.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Princípios (art. 11)",
+      "nuance": "O rol de condutas do art. 11, nepotismo, publicidade com promoção pessoal e a lesividade relevante.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 3,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, ___",
+          "opcoes": [
+            "entre outras condutas",
+            "em especial pelas seguintes condutas",
+            "caracterizada por uma das seguintes condutas"
+          ],
+          "correta": 2,
+          "explicacao": "Desde 2021, o art. 11 só se configura por uma das condutas listadas. As bancas chamam isso de rol taxativo.",
+          "dica": "A lista é exemplo ou é fechada?",
+          "base": ["8429:art11.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "É conduta do art. 11? Arraste.",
+          "colunas": ["Art. 11", "Não é do art. 11"],
+          "itens": [
+            {
+              "texto": "Negar publicidade aos atos oficiais",
+              "coluna": 0
+            },
+            {
+              "texto": "Deixar de prestar contas para ocultar irregularidades",
+              "coluna": 0
+            },
+            {
+              "texto": "Nomear parente da autoridade para cargo em comissão",
+              "coluna": 0
+            },
+            {
+              "texto": "Receber dinheiro de quem tem interesse na decisão",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 11 reúne condutas que ferem os princípios sem exigir dano ou enriquecimento. Receber dinheiro é art. 9º.",
+          "dica": "Em qual delas o agente ganha dinheiro?",
+          "base": [
+            "8429:art11.caput",
+            "8429:art11.IV",
+            "8429:art11.VI",
+            "8429:art11.XI",
+            "8429:art9.caput",
+            "8429:art9.I"
+          ]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Como a Lei 8.429 trata a nomeação?",
+          "contexto": "Um prefeito nomeia a sobrinha, parente de terceiro grau, para um cargo em comissão na prefeitura.",
+          "opcoes": [
+            "É permitida, porque o cargo é de livre nomeação",
+            "Só seria improbidade até o segundo grau",
+            "É improbidade do art. 11: nepotismo, até o terceiro grau",
+            "É enriquecimento ilícito do art. 9º"
+          ],
+          "correta": 2,
+          "explicacao": "O art. 11, XI, alcança cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive.",
+          "dica": "Sobrinho é parente até que grau?",
+          "base": ["8429:art11.XI"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A mera nomeação ou indicação política por detentores de mandatos eletivos não configura improbidade, sendo necessário dolo com finalidade ilícita.",
+          "certo": true,
+          "explicacao": "É o § 5º do art. 11. Indicar aliados não é, por si, improbidade; é preciso provar dolo com fim ilícito.",
+          "dica": "Indicação política é sempre ilícita?",
+          "base": ["8429:art11.p5"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que conduta da Lei 8.429 é essa?",
+          "contexto": "Com dinheiro público, uma secretaria publica anúncios centrados na foto e no nome do secretário, exaltando-o.",
+          "opcoes": [
+            "Lesão ao erário, sempre que houver gasto",
+            "Não é improbidade, porque informa a população",
+            "Enriquecimento ilícito do secretário",
+            "Ato de publicidade que promove inequívoco enaltecimento do agente público (art. 11, XII)"
+          ],
+          "correta": 3,
+          "explicacao": "O art. 11, XII, pune a publicidade com recursos do erário que contrarie o art. 37, § 1º, da Constituição e promova o agente.",
+          "dica": "Quem a publicidade promove?",
+          "base": ["8429:art11.XII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Os atos do art. 11 só são punidos se houver dano ao erário ou enriquecimento ilícito.",
+          "certo": false,
+          "explicacao": "O § 4º exige lesividade relevante ao bem jurídico, mas diz que os atos do art. 11 \"independem do reconhecimento da produção de danos ao erário e de enriquecimento ilícito\".",
+          "dica": "Precisa de prejuízo em dinheiro?",
+          "base": ["8429:art11.p4"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "frustrar, em ofensa à imparcialidade,",
+            "o caráter sigiloso de concurso público,",
+            "de chamamento ou de procedimento licitatório"
+          ],
+          "errado": 1,
+          "correcoes": ["o caráter concorrencial de concurso público,", "o caráter eliminatório de concurso público,"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O inciso V pune frustrar \"o caráter concorrencial\" de concurso, chamamento ou licitação, para benefício próprio ou de terceiros.",
+          "dica": "O que se frustra é a competição.",
+          "base": ["8429:art11.V"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva ___",
+          "opcoes": ["permanecer em segredo", "ser publicado", "ser arquivado"],
+          "correta": 0,
+          "explicacao": "Revelar segredo conhecido em razão das atribuições, com benefício por informação privilegiada ou risco à segurança, está no art. 11.",
+          "dica": "O que o agente deveria guardar?",
+          "base": ["8429:art11.III"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "O art. 11, XII, da Lei 8.429 remete a que norma da Constituição?",
+          "opcoes": [
+            "O art. 5º, XXXIII, sobre o direito à informação",
+            "O art. 41, sobre a estabilidade",
+            "O art. 37, § 1º, sobre a publicidade sem promoção pessoal",
+            "O art. 37, § 6º, sobre a responsabilidade civil"
+          ],
+          "correta": 2,
+          "explicacao": "O inciso XII pune a publicidade que contrarie o § 1º do art. 37, que proíbe nomes, símbolos ou imagens de promoção pessoal.",
+          "dica": "É a regra da publicidade oficial.",
+          "base": ["8429:art11.XII", "cf:art37.p1"]
+        }
+      ]
+    },
+    {
+      "nome": "Sanções (art. 12)",
+      "nuance": "As sanções de cada espécie, os prazos de suspensão de direitos políticos, a multa e a execução só depois do trânsito em julgado.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "perda da função pública, suspensão dos direitos políticos até ___ anos",
+          "opcoes": ["10 (dez)", "8 (oito)", "14 (catorze)"],
+          "correta": 2,
+          "explicacao": "No enriquecimento ilícito (art. 9º), a suspensão dos direitos políticos vai até 14 anos.",
+          "dica": "É a espécie mais grave.",
+          "base": ["8429:art12.I"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "perda da função pública, suspensão dos direitos políticos até ___ anos",
+          "opcoes": ["12 (doze)", "14 (catorze)", "5 (cinco)"],
+          "correta": 0,
+          "explicacao": "Na lesão ao erário (art. 10), a suspensão dos direitos políticos vai até 12 anos.",
+          "dica": "Fica abaixo do enriquecimento ilícito.",
+          "base": ["8429:art12.II"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Está entre as sanções do art. 12, III (atos do art. 11)? Arraste.",
+          "colunas": ["Está no inciso III", "Não está no inciso III"],
+          "itens": [
+            {
+              "texto": "Multa civil de até 24 vezes a remuneração",
+              "coluna": 0
+            },
+            {
+              "texto": "Proibição de contratar com o poder público",
+              "coluna": 0
+            },
+            {
+              "texto": "Perda da função pública",
+              "coluna": 1
+            },
+            {
+              "texto": "Suspensão dos direitos políticos",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Desde 2021, os atos do art. 11 não levam à perda da função nem à suspensão dos direitos políticos: só multa e proibição de contratar.",
+          "dica": "O inciso III ficou mais leve em 2021.",
+          "base": ["8429:art12.I", "8429:art12.III"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "As sanções do art. 12 podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato.",
+          "certo": true,
+          "explicacao": "O caput permite aplicar as sanções sozinhas ou juntas, conforme a gravidade.",
+          "dica": "O juiz precisa aplicar todas?",
+          "base": ["8429:art12.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "As sanções da Lei 8.429 podem ser executadas logo após a sentença de primeiro grau.",
+          "certo": false,
+          "explicacao": "O § 9º diz que as sanções \"somente poderão ser executadas após o trânsito em julgado da sentença condenatória\".",
+          "dica": "Precisa esperar os recursos?",
+          "base": ["8429:art12.p9"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que o juiz pode fazer?",
+          "contexto": "O réu é muito rico, e a multa calculada pelo art. 12 seria irrisória para ele.",
+          "opcoes": [
+            "Aumentar a multa até o triplo",
+            "Aumentar a multa até o dobro",
+            "Trocar a multa por prisão",
+            "Nada: o valor da lei é fixo"
+          ],
+          "correta": 1,
+          "explicacao": "O § 2º permite aumentar a multa até o dobro se, pela situação econômica do réu, o valor for ineficaz.",
+          "dica": "Qual é o limite do aumento?",
+          "base": ["8429:art12.p2"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Nos atos de menor ofensa aos bens jurídicos tutelados, a sanção:",
+          "opcoes": [
+            "É sempre a perda da função",
+            "Fica dispensada",
+            "Limita-se à multa, sem prejuízo do ressarcimento do dano e da perda dos valores obtidos",
+            "É a suspensão dos direitos políticos por um ano"
+          ],
+          "correta": 2,
+          "explicacao": "O § 5º reduz a sanção à multa nos casos de menor ofensa, mas mantém o ressarcimento e a perda do que foi obtido.",
+          "dica": "Menos grave, sanção menor.",
+          "base": ["8429:art12.p5"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Por que a lei fala em suspensão, e não em cassação?",
+          "contexto": "Um agente é condenado por improbidade com suspensão dos direitos políticos.",
+          "opcoes": [
+            "Porque a cassação depende do Senado",
+            "Porque a cassação só vale para crimes",
+            "Porque a lei pode escolher qualquer uma das duas",
+            "Porque a Constituição prevê a suspensão dos direitos políticos para a improbidade"
+          ],
+          "correta": 3,
+          "explicacao": "O art. 37, § 4º, da Constituição diz que a improbidade importa \"a suspensão dos direitos políticos\". É temporária, por prazo da lei.",
+          "dica": "A Constituição fala em suspensão ou cassação?",
+          "base": ["cf:art37.p4", "8429:art12.I"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 4,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["pagamento de multa civil de até 24 (vinte e quatro) vezes", "o valor do dano causado ao erário"],
+          "errado": 1,
+          "correcoes": ["o valor da remuneração percebida pelo agente", "o valor do acréscimo patrimonial"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "No art. 11 nem sempre há dano ou acréscimo; por isso a multa é medida pela remuneração: até 24 vezes.",
+          "dica": "Nos atos do art. 11 pode não haver dano.",
+          "base": ["8429:art12.III"]
+        }
+      ]
+    },
+    {
+      "nome": "Independência e prescrição",
+      "nuance": "Sanção sem dano, contas aprovadas, prescrição de oito anos, suspensão e interrupção do prazo.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "A ação para a aplicação das sanções previstas nesta Lei prescreve em ___ anos",
+          "opcoes": ["5 (cinco)", "10 (dez)", "8 (oito)"],
+          "correta": 2,
+          "explicacao": "A ação de improbidade prescreve em 8 anos, contados da ocorrência do fato ou, se a infração for permanente, de quando ela cessou.",
+          "dica": "A reforma de 2021 unificou o prazo.",
+          "base": ["8429:art23.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O prazo de prescrição conta da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
+          "certo": true,
+          "explicacao": "É o caput do art. 23. Antes de 2021, o prazo contava em regra do fim do mandato ou do cargo.",
+          "dica": "De quando começa a contar?",
+          "base": ["8429:art23.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "A aplicação das sanções depende disto? Arraste.",
+          "colunas": ["Não depende", "Depende"],
+          "itens": [
+            {
+              "texto": "Aprovação das contas pelo Tribunal de Contas",
+              "coluna": 0
+            },
+            {
+              "texto": "Rejeição das contas pelo controle interno",
+              "coluna": 0
+            },
+            {
+              "texto": "Dano ao patrimônio, para a pena de ressarcimento",
+              "coluna": 1
+            },
+            {
+              "texto": "Dano ao patrimônio, nas condutas do art. 10",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "As sanções independem da aprovação ou rejeição das contas e, em regra, do dano. O dano importa para o ressarcimento e para o art. 10.",
+          "dica": "Ressarcir exige ter havido dano.",
+          "base": ["8429:art21.caput", "8429:art21.I", "8429:art21.II"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "suspende o curso do prazo prescricional por, no máximo, ___ dias corridos",
+          "opcoes": ["180 (cento e oitenta)", "90 (noventa)", "365 (trezentos e sessenta e cinco)"],
+          "correta": 0,
+          "explicacao": "Abrir inquérito civil ou processo administrativo suspende a prescrição por no máximo 180 dias corridos.",
+          "dica": "Meio ano.",
+          "base": ["8429:art23.p1"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Interrompe a prescrição pelo § 4º? Arraste.",
+          "colunas": ["Interrompe", "Não está no § 4º"],
+          "itens": [
+            {
+              "texto": "Ajuizamento da ação de improbidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Publicação da sentença condenatória",
+              "coluna": 0
+            },
+            {
+              "texto": "Acórdão do TJ ou TRF que confirma a condenação",
+              "coluna": 0
+            },
+            {
+              "texto": "Instauração de sindicância",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O § 4º lista o ajuizamento da ação e as decisões condenatórias de cada instância. Sindicância não está na lista.",
+          "dica": "São marcos do processo judicial.",
+          "base": ["8429:art23.p4", "8429:art23.p4.I", "8429:art23.p4.II", "8429:art23.p4.III"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 4,
+          "enunciado": "Como o prazo volta a correr?",
+          "contexto": "A prescrição foi interrompida pela publicação da sentença condenatória.",
+          "opcoes": [
+            "Do zero, com os 8 anos inteiros",
+            "Do ponto em que parou",
+            "Não corre mais depois da sentença",
+            "Do dia da interrupção, pela metade do prazo do caput: 4 anos"
+          ],
+          "correta": 3,
+          "explicacao": "O § 5º manda o prazo recomeçar do dia da interrupção, pela metade do previsto no caput. Metade de 8 anos são 4.",
+          "dica": "Metade de quanto?",
+          "base": ["8429:art23.caput", "8429:art23.p5"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A sentença penal que conclui pela inexistência da conduta ou pela negativa da autoria produz efeitos na ação de improbidade.",
+          "certo": true,
+          "explicacao": "O § 3º do art. 21 dá efeito às sentenças civis e penais que concluem pela inexistência da conduta ou pela negativa de autoria.",
+          "dica": "Se o fato não existiu, há o que punir?",
+          "base": ["8429:art21.p3"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "Interrompida a prescrição,",
+            "o prazo recomeça a correr do dia da interrupção,",
+            "pelo dobro do prazo previsto no caput deste artigo"
+          ],
+          "errado": 2,
+          "correcoes": [
+            "pela metade do prazo previsto no caput deste artigo",
+            "pelo mesmo prazo previsto no caput deste artigo"
+          ],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "Depois da interrupção, o prazo recomeça \"pela metade do prazo previsto no caput\": 4 anos.",
+          "dica": "O prazo cresce ou encolhe?",
+          "base": ["8429:art23.p5"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A aprovação das contas pelo Tribunal de Contas impede a aplicação das sanções de improbidade.",
+          "certo": false,
+          "explicacao": "O art. 21, II, diz que as sanções independem \"da aprovação ou rejeição das contas\".",
+          "dica": "O Tribunal de Contas decide pelo juiz?",
+          "base": ["8429:art21.II"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "classificar",
+      "nivel": 4,
+      "enunciado": "Até quantos anos de suspensão dos direitos políticos? Arraste.",
+      "colunas": ["Até 14 anos", "Até 12 anos"],
+      "itens": [
+        {
+          "texto": "Enriquecimento ilícito (art. 9º)",
+          "coluna": 0
+        },
+        {
+          "texto": "Receber propina para omitir ato de ofício",
+          "coluna": 0
+        },
+        {
+          "texto": "Lesão ao erário (art. 10)",
+          "coluna": 1
+        },
+        {
+          "texto": "Liberar verba sem observar as normas",
+          "coluna": 1
+        }
+      ],
+      "explicacao": "Art. 9º: até 14 anos. Art. 10: até 12 anos. Art. 11: não há suspensão dos direitos políticos.",
+      "dica": "Primeiro descubra o artigo de cada conduta.",
+      "base": ["8429:art12.I", "8429:art12.II", "8429:art12.III"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Há improbidade pela Lei 8.429 atual?",
+      "contexto": "Por descuido, sem intenção, um servidor deixa de conferir uma nota fiscal, e o órgão paga um valor indevido.",
+      "opcoes": [
+        "Sim: lesão ao erário por culpa",
+        "Não: improbidade exige conduta dolosa",
+        "Sim: basta o prejuízo",
+        "Sim, se o valor for alto"
+      ],
+      "correta": 1,
+      "explicacao": "Desde 2021, só condutas dolosas são improbidade. O descuido pode ser falta disciplinar ou gerar ressarcimento por outra via.",
+      "dica": "Houve vontade de causar o resultado?",
+      "base": ["8429:art1.p1", "8429:art10.caput"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Depois da Lei 14.230/2021, o juiz pode enquadrar no art. 11 uma conduta que fira a moralidade, mesmo fora da lista de incisos.",
+      "certo": false,
+      "explicacao": "O caput exige que a conduta seja \"caracterizada por uma das seguintes condutas\". Fora da lista, não há art. 11.",
+      "dica": "A lista é aberta ou fechada?",
+      "base": ["8429:art11.caput"]
+    },
+    {
+      "tipo": "lacunaLei",
+      "nivel": 4,
+      "enunciado": "Complete com a palavra da Constituição.",
+      "texto": "pelo prazo não superior a ___ anos",
+      "opcoes": ["12 (doze)", "4 (quatro)", "14 (catorze)"],
+      "correta": 1,
+      "explicacao": "Nos atos do art. 11, a proibição de contratar com o poder público vai até 4 anos. Nos arts. 9º e 10, até 14 e 12.",
+      "dica": "É o menor dos três prazos.",
+      "base": ["8429:art12.III"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Quem responde pela Lei 8.429?",
+      "contexto": "Um lobista entrega dinheiro a um servidor para que ele favoreça uma empresa, e o servidor aceita.",
+      "opcoes": [
+        "Só o servidor, porque é o agente público",
+        "Só o lobista, porque deu o dinheiro",
+        "Nenhum, se a empresa não foi favorecida",
+        "Os dois: o servidor pelo art. 9º e o lobista, no que couber, por concorrer dolosamente"
+      ],
+      "correta": 3,
+      "explicacao": "O servidor enriqueceu ilicitamente. O lobista não é agente público, mas induziu e concorreu dolosamente (art. 3º).",
+      "dica": "O art. 3º alcança quem não é agente público.",
+      "base": ["8429:art3.caput", "8429:art9.caput", "8429:art9.I"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "O ajuizamento da ação de improbidade interrompe a prescrição.",
+      "certo": true,
+      "explicacao": "É o primeiro marco do § 4º do art. 23. Depois dele, o prazo recomeça pela metade.",
+      "dica": "É o primeiro marco da lista.",
+      "base": ["8429:art23.p4", "8429:art23.p4.I"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 5,
+      "enunciado": "Qual multa civil corresponde a cada espécie, na ordem arts. 9º, 10 e 11?",
+      "opcoes": [
+        "Valor do acréscimo patrimonial; valor do dano; até 24 vezes a remuneração",
+        "Até 24 vezes a remuneração nos três casos",
+        "Valor do dano; valor do acréscimo; até 12 vezes a remuneração",
+        "Dobro do acréscimo; dobro do dano; 10 vezes a remuneração"
+      ],
+      "correta": 0,
+      "explicacao": "A multa acompanha a espécie: no art. 9º, o acréscimo patrimonial; no art. 10, o dano; no art. 11, até 24 vezes a remuneração.",
+      "dica": "A multa mede o que a conduta causou.",
+      "base": ["8429:art12.I", "8429:art12.II", "8429:art12.III"]
+    },
+    {
+      "tipo": "certoErradoCorrige",
+      "nivel": 4,
+      "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+      "trechos": [
+        "Para os efeitos desta Lei, consideram-se agente público o agente político,",
+        "o servidor público e todo aquele que exerce,",
+        "desde que de forma permanente e remunerada,"
+      ],
+      "errado": 2,
+      "correcoes": ["desde que aprovado em concurso público,", "ainda que transitoriamente ou sem remuneração,"],
+      "correcao": 1,
+      "literal": true,
+      "explicacao": "O conceito de agente público da Lei 8.429 alcança quem exerce a função \"ainda que transitoriamente ou sem remuneração\".",
+      "dica": "Mesário e jurado entram?",
+      "base": ["8429:art2.caput"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Cabe impor ressarcimento pelo art. 10?",
+      "contexto": "Um contrato foi assinado sem uma formalidade exigida, mas o serviço foi prestado pelo preço de mercado e não houve perda.",
+      "opcoes": [
+        "Sim: toda irregularidade gera ressarcimento",
+        "Sim: o valor inteiro do contrato",
+        "Não: sem perda patrimonial efetiva, não há ressarcimento",
+        "Só se o contrato for anulado"
+      ],
+      "correta": 2,
+      "explicacao": "O § 1º do art. 10 afasta o ressarcimento quando a falha de formalidade não implica perda patrimonial efetiva.",
+      "dica": "Ressarcir supõe perda.",
+      "base": ["8429:art10.p1", "8429:art10.caput"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "As sanções podem ser aplicadas isolada ou cumulativamente, mas só são executadas após o trânsito em julgado.",
+      "certo": true,
+      "explicacao": "O caput do art. 12 permite aplicar as sanções isolada ou cumulativamente; o § 9º exige o trânsito em julgado para executá-las.",
+      "dica": "Aplicar e executar são momentos diferentes.",
+      "base": ["8429:art12.p9", "8429:art12.caput"]
+    },
+    {
+      "tipo": "lacunaLei",
+      "nivel": 3,
+      "enunciado": "Complete com a palavra da Constituição.",
+      "texto": "até o ___, inclusive, da autoridade nomeante",
+      "opcoes": ["terceiro grau", "segundo grau", "quarto grau"],
+      "correta": 0,
+      "explicacao": "O nepotismo do art. 11, XI, alcança parentes até o terceiro grau, inclusive, e também as designações recíprocas.",
+      "dica": "Sobrinho e tio estão dentro.",
+      "base": ["8429:art11.XI"]
+    }
+  ]
+}

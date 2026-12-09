@@ -1,4 +1,11 @@
-import { materiaDoModulo, materias, moduloAoTrocarDeMateria, moduloPorId, todosOsModulos } from '@/conteudo/materias';
+import {
+  type IdMateria,
+  materiaDoModulo,
+  materias,
+  moduloAoTrocarDeMateria,
+  moduloPorId,
+  todosOsModulos,
+} from '@/conteudo/materias';
 import { proximoModulo } from '@/estado/modulos';
 
 describe('catálogo de matérias', () => {
@@ -26,7 +33,8 @@ describe('catálogo de matérias', () => {
   });
 
   it('matéria sem módulos não muda o módulo atual', () => {
-    expect(moduloAoTrocarDeMateria('pt-crase', 'administrativo', {})).toBe('pt-crase');
+    // As quatro matérias do tipo já têm módulos; 'penal' faz o papel de uma matéria futura.
+    expect(moduloAoTrocarDeMateria('pt-crase', 'penal' as IdMateria, {})).toBe('pt-crase');
   });
 
   it('o último módulo de cada matéria não aponta para outra matéria', () => {
@@ -35,6 +43,32 @@ describe('catálogo de matérias', () => {
 
   it('trocar para Raciocínio Lógico abre o módulo em andamento dele', () => {
     expect(moduloAoTrocarDeMateria('pt-crase', 'raciocinioLogico', {})).toBe('rl-proposicoes');
+  });
+
+  it('as matérias com módulos, na ordem do catálogo', () => {
+    expect(materias.map((m) => m.id)).toEqual(['portugues', 'raciocinioLogico', 'constitucional', 'administrativo']);
+  });
+
+  it('trocar para Constitucional sem progresso abre Direitos e garantias individuais', () => {
+    expect(moduloAoTrocarDeMateria('pt-crase', 'constitucional', {})).toBe('dc-direitos-individuais');
+  });
+
+  it('Constitucional tem os dois módulos do mapa, na ordem', () => {
+    expect(materias.find((m) => m.id === 'constitucional')!.modulos.map((m) => m.id)).toEqual([
+      'dc-direitos-individuais',
+      'dc-administracao-publica',
+    ]);
+  });
+
+  it('trocar para Administrativo sem progresso abre Servidor público (Lei 8.112)', () => {
+    expect(moduloAoTrocarDeMateria('pt-crase', 'administrativo', {})).toBe('da-lei-8112');
+  });
+
+  it('Administrativo tem os dois módulos do mapa, na ordem', () => {
+    expect(materias.find((m) => m.id === 'administrativo')!.modulos.map((m) => m.id)).toEqual([
+      'da-lei-8112',
+      'da-improbidade',
+    ]);
   });
 
   it('módulo atual desconhecido, trocando para Português, cai no 1º módulo', () => {

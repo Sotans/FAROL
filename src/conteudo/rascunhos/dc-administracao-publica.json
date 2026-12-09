@@ -1,0 +1,1030 @@
+{
+  "id": "dc-administracao-publica",
+  "materia": "constitucional",
+  "nome": "Administração Pública",
+  "incidencia": 0.15,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/19-mapa-direito-constitucional.md, seções 1 e 4",
+    "CF/88, arts. 37, 38 e 41, texto oficial da API do Senado (normas.leg.br), até a EC 142"
+  ],
+  "duvidas": [
+    "Incidência 0,15 é hipótese (doc 19, seção 2).",
+    "Art. 37, XI (teto remuneratório) ficou fora: a API marca decisão do STF. É tema muito cobrado; entra se o fundador quiser, com a decisão explicada.",
+    "Art. 39, caput ficou fora: a API marca decisão do STF (ADI 2135, regime jurídico único).",
+    "Art. 37, XVI, b mudou com a EC 138/2025 (professor com outro cargo de qualquer natureza). Provas antigas usam a redação anterior; conferir se o fundador quer uma questão sobre a mudança.",
+    "Art. 37, XX: a questão segue a letra (autorização em cada caso). O STF aceita autorização genérica na lei que cria a estatal (ADI 1649); conferir se vale citar.",
+    "Art. 37, § 5º: a questão segue a letra. O STF limitou a imprescritibilidade do ressarcimento aos atos dolosos de improbidade (Tema 897); conferir se vale citar.",
+    "Art. 40 (previdência do servidor) ficou fora do módulo, como diz o doc 19."
+  ],
+  "partes": [
+    {
+      "nome": "Princípios e acesso",
+      "nuance": "Os cinco princípios do caput, acesso a cargos, concurso, validade e prioridade do aprovado.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e ___",
+          "opcoes": ["economicidade", "eficiência", "razoabilidade"],
+          "correta": 1,
+          "explicacao": "São cinco princípios expressos: legalidade, impessoalidade, moralidade, publicidade e eficiência. A eficiência entrou com a EC 19, em 1998.",
+          "dica": "Pense na sigla LIMPE.",
+          "base": ["art37.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Os princípios do caput do art. 37 valem para a administração direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios.",
+          "certo": true,
+          "explicacao": "O caput alcança a \"administração pública direta e indireta de qualquer dos Poderes\" em todos os entes. Não é regra só do Executivo federal.",
+          "dica": "O caput limita a algum Poder ou ente?",
+          "base": ["art37.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Está entre os princípios escritos no caput do art. 37? Arraste cada um.",
+          "colunas": ["Está no caput", "Não está no caput"],
+          "itens": [
+            {
+              "texto": "Impessoalidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Eficiência",
+              "coluna": 0
+            },
+            {
+              "texto": "Razoabilidade",
+              "coluna": 1
+            },
+            {
+              "texto": "Supremacia do interesse público",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O caput lista só cinco: legalidade, impessoalidade, moralidade, publicidade e eficiência. Razoabilidade e supremacia do interesse público vêm da doutrina.",
+          "dica": "São só cinco, os da sigla LIMPE.",
+          "base": ["art37.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Os cargos, empregos e funções públicas são acessíveis apenas a brasileiros natos.",
+          "certo": false,
+          "explicacao": "O inciso I abre o acesso aos brasileiros que preencham os requisitos da lei \"assim como aos estrangeiros, na forma da lei\".",
+          "dica": "E os estrangeiros?",
+          "base": ["art37.I"],
+          "armadilha": "Restringir a brasileiros natos ou excluir estrangeiros."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pelo art. 37, II, qual investidura dispensa concurso público?",
+          "opcoes": [
+            "Cargo efetivo de nível superior",
+            "Emprego público em empresa estatal",
+            "Cargo em comissão declarado em lei de livre nomeação e exoneração",
+            "Cargo efetivo ocupado por servidor de outro ente"
+          ],
+          "correta": 2,
+          "explicacao": "A regra é o concurso para cargo ou emprego. A ressalva do inciso II é a nomeação para cargo em comissão declarado em lei de livre nomeação e exoneração.",
+          "dica": "Qual cargo é de confiança de quem nomeia?",
+          "base": ["art37.II"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "o prazo de validade do concurso público será de até ___, prorrogável uma vez, por igual período",
+          "opcoes": ["dois anos", "quatro anos", "um ano"],
+          "correta": 0,
+          "explicacao": "A validade é de até dois anos, com uma prorrogação por igual período. O edital pode fixar menos que dois anos.",
+          "dica": "É o prazo máximo da validade inicial.",
+          "base": ["art37.III"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Como pode ser a prorrogação?",
+          "contexto": "Um edital fixou validade de um ano para o concurso. Perto do fim, o órgão decide prorrogá-la.",
+          "opcoes": [
+            "Uma vez, por mais um ano",
+            "Uma vez, por até dois anos",
+            "Duas vezes, por um ano cada",
+            "Não pode: só concursos de dois anos são prorrogáveis"
+          ],
+          "correta": 0,
+          "explicacao": "A prorrogação é \"uma vez, por igual período\": se a validade foi de um ano, prorroga-se por mais um ano, e não por dois.",
+          "dica": "Igual a quê?",
+          "base": ["art37.III"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "a investidura em cargo ou emprego público depende de aprovação prévia",
+            "em concurso público de títulos",
+            "ou de provas e títulos"
+          ],
+          "errado": 1,
+          "correcoes": ["em processo seletivo simplificado", "em concurso público de provas"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O inciso II diz: \"concurso público de provas ou de provas e títulos\". Concurso só de títulos não existe na Constituição.",
+          "dica": "Título sozinho basta?",
+          "base": ["art37.II"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Durante o prazo improrrogável do edital, o aprovado em concurso será convocado com prioridade sobre novos concursados.",
+          "certo": true,
+          "explicacao": "O inciso IV garante a prioridade ao aprovado durante o prazo improrrogável previsto no edital. Abrir novo concurso não passa ninguém à frente.",
+          "dica": "Quem chegou antes tem preferência?",
+          "base": ["art37.IV"]
+        }
+      ]
+    },
+    {
+      "nome": "Servidor: funções, sindicato e greve",
+      "nuance": "Funções de confiança e cargos em comissão, associação sindical, greve, vagas para pessoas com deficiência, contratação temporária.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "É garantido ao servidor público civil o direito à livre associação sindical.",
+          "certo": true,
+          "explicacao": "É o texto do inciso VI. O servidor civil pode se sindicalizar livremente.",
+          "dica": "O inciso fala em servidor civil.",
+          "base": ["art37.VI"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "o direito de greve será exercido nos termos e nos limites definidos em ___",
+          "opcoes": ["lei específica", "lei complementar", "decreto"],
+          "correta": 0,
+          "explicacao": "Até 1998 o texto falava em lei complementar. A EC 19 trocou para lei específica, que é lei ordinária tratando só do tema.",
+          "dica": "A EC 19 mudou a espécie de lei exigida.",
+          "base": ["art37.VII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Funções de confiança e cargos em comissão destinam-se apenas às atribuições de direção, chefia e assessoramento.",
+          "certo": true,
+          "explicacao": "O inciso V limita os dois às atribuições de direção, chefia e assessoramento. Cargo em comissão para tarefa técnica comum desvia a regra.",
+          "dica": "São três atribuições.",
+          "base": ["art37.V"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pelo art. 37, V, as funções de confiança são exercidas:",
+          "opcoes": [
+            "Por qualquer pessoa, mesmo sem vínculo",
+            "Preferencialmente por servidores de carreira",
+            "Apenas por aprovados em concurso de títulos",
+            "Exclusivamente por servidores ocupantes de cargo efetivo"
+          ],
+          "correta": 3,
+          "explicacao": "Função de confiança é só para quem já ocupa cargo efetivo. Para os cargos em comissão, a lei fixa percentuais mínimos de servidores de carreira.",
+          "dica": "Função de confiança exige vínculo prévio?",
+          "base": ["art37.V"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "a lei reservará ___ dos cargos e empregos públicos para as pessoas portadoras de deficiência",
+          "opcoes": ["metade", "a totalidade", "percentual"],
+          "correta": 2,
+          "explicacao": "A Constituição manda a lei reservar um percentual das vagas e definir os critérios de admissão. O número fica para a lei.",
+          "dica": "A Constituição fixou o número?",
+          "base": ["art37.VIII"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Função de confiança ou cargo em comissão? Arraste cada característica.",
+          "colunas": ["Função de confiança", "Cargo em comissão"],
+          "itens": [
+            {
+              "texto": "Exercida exclusivamente por ocupante de cargo efetivo",
+              "coluna": 0
+            },
+            {
+              "texto": "Só quem já tem cargo efetivo pode assumir",
+              "coluna": 0
+            },
+            {
+              "texto": "A lei fixa percentuais mínimos para servidores de carreira",
+              "coluna": 1
+            },
+            {
+              "texto": "Pode ser ocupado por alguém de fora, além do percentual mínimo",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Função de confiança: só servidor efetivo. Cargo em comissão: a lei reserva percentuais mínimos a servidores de carreira, e o resto pode vir de fora.",
+          "dica": "Em qual dos dois cabe quem não é servidor?",
+          "base": ["art37.V"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que regra da Constituição ampara essa contratação?",
+          "contexto": "Durante uma epidemia, um município contrata agentes de saúde por seis meses, sem concurso, com base em lei local que prevê o caso.",
+          "opcoes": [
+            "Nomeação para cargo em comissão",
+            "Contratação por tempo determinado para necessidade temporária de excepcional interesse público",
+            "Designação para função de confiança",
+            "Nenhuma: toda admissão exige concurso"
+          ],
+          "correta": 1,
+          "explicacao": "O inciso IX permite, nos casos da lei, contratar por tempo determinado para atender a necessidade temporária de excepcional interesse público.",
+          "dica": "A necessidade é passageira.",
+          "base": ["art37.IX"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "as funções de confiança, exercidas",
+            "preferencialmente",
+            "por servidores ocupantes de cargo efetivo"
+          ],
+          "errado": 1,
+          "correcoes": ["exclusivamente", "majoritariamente"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O inciso V diz: \"funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo\". A banca troca por preferencialmente.",
+          "dica": "Há exceção para quem não é efetivo?",
+          "base": ["art37.V"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O servidor público civil exerce o direito de greve nos termos e nos limites definidos em lei complementar.",
+          "certo": false,
+          "explicacao": "Desde a EC 19 a exigência é de lei específica, não de lei complementar.",
+          "dica": "A EC 19 mexeu nesse inciso.",
+          "base": ["art37.VII"],
+          "armadilha": "Usar a redação original, de 1988, que falava em lei complementar."
+        }
+      ]
+    },
+    {
+      "nome": "Remuneração e acumulação",
+      "nuance": "Fixação por lei, revisão anual, vinculação, irredutibilidade e as acumulações permitidas.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "assegurada revisão geral ___, sempre na mesma data e sem distinção de índices",
+          "opcoes": ["bienal", "semestral", "anual"],
+          "correta": 2,
+          "explicacao": "A revisão geral é anual, sempre na mesma data e com o mesmo índice para todos.",
+          "dica": "De quanto em quanto tempo?",
+          "base": ["art37.X"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A remuneração dos servidores públicos só pode ser fixada ou alterada por lei específica, observada a iniciativa privativa em cada caso.",
+          "certo": true,
+          "explicacao": "É a regra do inciso X. Decreto ou portaria não fixam remuneração.",
+          "dica": "Que norma o inciso X exige?",
+          "base": ["art37.X"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Com horários compatíveis, a acumulação é permitida? Arraste cada caso.",
+          "colunas": ["Permitida", "Vedada"],
+          "itens": [
+            {
+              "texto": "Dois cargos de professor",
+              "coluna": 0
+            },
+            {
+              "texto": "Um cargo de professor com outro de qualquer natureza",
+              "coluna": 0
+            },
+            {
+              "texto": "Dois cargos privativos de profissionais de saúde, com profissões regulamentadas",
+              "coluna": 0
+            },
+            {
+              "texto": "Dois cargos de técnico administrativo",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Fora das três alíneas, a acumulação é vedada. Dois cargos administrativos não estão em nenhuma delas.",
+          "dica": "Professor e saúde são as exceções.",
+          "base": ["art37.XVI", "art37.XVI.a", "art37.XVI.b", "art37.XVI.c"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 3,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "a de um cargo de professor com outro ___",
+          "opcoes": ["de qualquer natureza", "técnico ou científico", "da mesma área"],
+          "correta": 0,
+          "explicacao": "Até dezembro de 2025 a alínea exigia outro cargo técnico ou científico. A EC 138 passou a admitir professor com outro cargo de qualquer natureza.",
+          "dica": "A EC 138, de 2025, mudou essa alínea.",
+          "base": ["art37.XVI.b"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A proibição de acumular alcança apenas cargos da administração direta.",
+          "certo": false,
+          "explicacao": "O inciso XVII estende a proibição a empregos e funções, e a autarquias, fundações, empresas públicas, sociedades de economia mista, subsidiárias e controladas.",
+          "dica": "E as estatais?",
+          "base": ["art37.XVII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, ressalvadas as exceções da própria Constituição.",
+          "certo": true,
+          "explicacao": "O inciso XV garante a irredutibilidade, com ressalvas como o teto e os impostos. Não é uma garantia absoluta.",
+          "dica": "O inciso tem ressalvas?",
+          "base": ["art37.XV"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Ela pode acumular os dois cargos?",
+          "contexto": "Ana é enfermeira concursada num hospital estadual. Passa em concurso para enfermeira de um hospital municipal, em horários que não se chocam.",
+          "opcoes": [
+            "Não: acumular cargos de entes diferentes é sempre vedado",
+            "Sim: são dois cargos privativos de profissionais de saúde, com profissão regulamentada",
+            "Sim, mas só se um dos cargos for de professor",
+            "Não: só professores podem acumular"
+          ],
+          "correta": 1,
+          "explicacao": "A alínea c permite dois cargos privativos de profissionais de saúde com profissões regulamentadas, desde que haja compatibilidade de horários.",
+          "dica": "Enfermagem é profissão regulamentada da saúde.",
+          "base": ["art37.XVI", "art37.XVI.c"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "O que o art. 37, XIII, veda?",
+          "opcoes": [
+            "A revisão geral anual",
+            "A fixação da remuneração por lei específica",
+            "A vinculação ou equiparação de espécies remuneratórias para efeito de remuneração de pessoal",
+            "O reajuste de servidores em anos eleitorais"
+          ],
+          "correta": 2,
+          "explicacao": "A remuneração de uma carreira não pode ficar atrelada à de outra. Cada uma é fixada por sua própria lei.",
+          "dica": "Uma carreira pode ganhar automaticamente o aumento de outra?",
+          "base": ["art37.XIII"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "é vedada a acumulação remunerada de cargos públicos,",
+            "exceto,",
+            "quando houver autorização do chefe do órgão"
+          ],
+          "errado": 2,
+          "correcoes": ["quando os cargos forem do mesmo ente", "quando houver compatibilidade de horários"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "A condição do inciso XVI é a \"compatibilidade de horários\". Sem ela, nem as acumulações das alíneas valem.",
+          "dica": "Qual é a condição para todas as exceções?",
+          "base": ["art37.XVI"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Havendo compatibilidade de horários, é permitido acumular três cargos de professor.",
+          "certo": false,
+          "explicacao": "A alínea a permite dois cargos de professor. Um terceiro cargo já não cabe em nenhuma exceção.",
+          "dica": "Quantos cargos a alínea a cita?",
+          "base": ["art37.XVI.a"]
+        }
+      ]
+    },
+    {
+      "nome": "Indireta, licitação e publicidade",
+      "nuance": "Criação de autarquias e empresas, subsidiárias, licitação, publicidade sem promoção pessoal e nulidade sem concurso.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "somente por lei específica poderá ser ___ autarquia",
+          "opcoes": ["autorizada", "criada", "extinta"],
+          "correta": 1,
+          "explicacao": "A lei específica cria a autarquia. Para empresa pública, sociedade de economia mista e fundação, ela só autoriza a instituição.",
+          "dica": "A autarquia nasce da própria lei?",
+          "base": ["art37.XIX"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "O que a lei específica faz com cada entidade? Arraste.",
+          "colunas": ["Cria", "Autoriza a instituição"],
+          "itens": [
+            {
+              "texto": "Autarquia",
+              "coluna": 0
+            },
+            {
+              "texto": "Empresa pública",
+              "coluna": 1
+            },
+            {
+              "texto": "Sociedade de economia mista",
+              "coluna": 1
+            },
+            {
+              "texto": "Fundação",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Só a autarquia é criada diretamente pela lei. As demais têm a instituição autorizada por lei e nascem com o registro dos atos constitutivos.",
+          "dica": "Só uma é criada pela própria lei.",
+          "base": ["art37.XIX"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Pela letra do art. 37, XX, a criação de subsidiárias de empresa pública depende de autorização legislativa, em cada caso.",
+          "certo": true,
+          "explicacao": "O inciso XX exige autorização legislativa \"em cada caso\" para criar subsidiárias e para participar de empresa privada.",
+          "dica": "O inciso fala em autorização legislativa.",
+          "base": ["art37.XX"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Pelo § 1º do art. 37, a publicidade dos órgãos públicos deve ter caráter:",
+          "opcoes": [
+            "Promocional e institucional",
+            "Educativo, informativo ou de orientação social",
+            "Exclusivamente informativo",
+            "Educativo, desde que traga o nome do gestor"
+          ],
+          "correta": 1,
+          "explicacao": "A publicidade oficial serve para educar, informar ou orientar. Não pode trazer nomes, símbolos ou imagens de promoção pessoal.",
+          "dica": "São três finalidades.",
+          "base": ["art37.p1"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "O que diz a Constituição?",
+          "contexto": "Um prefeito manda pôr seu nome e sua foto nas placas das obras da prefeitura.",
+          "opcoes": [
+            "É permitido, se a obra já estiver concluída",
+            "É permitido, se o nome vier junto ao brasão do município",
+            "É vedado: a publicidade não pode ter nomes, símbolos ou imagens que caracterizem promoção pessoal",
+            "É vedado só em ano eleitoral"
+          ],
+          "correta": 2,
+          "explicacao": "O § 1º proíbe nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores. Vale em qualquer ano.",
+          "dica": "A placa promove quem?",
+          "base": ["art37.p1"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "processo de licitação pública que assegure ___ a todos os concorrentes",
+          "opcoes": ["preferência a empresas locais", "igualdade de condições", "menor preço em qualquer caso"],
+          "correta": 1,
+          "explicacao": "A licitação tem de assegurar igualdade de condições a todos os concorrentes. É a impessoalidade aplicada às compras.",
+          "dica": "Que princípio a licitação protege?",
+          "base": ["art37.XXI"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Na licitação, a Constituição só permite as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações.",
+          "certo": true,
+          "explicacao": "O inciso XXI barra exigências que não sejam indispensáveis. Excesso de requisitos afasta concorrentes e fere a igualdade.",
+          "dica": "Pode exigir mais do que o necessário?",
+          "base": ["art37.XXI"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "A não-observância do disposto nos incisos II e III",
+            "implicará a anulabilidade do ato",
+            "e a punição da autoridade responsável, nos termos da lei"
+          ],
+          "errado": 1,
+          "correcoes": ["implicará a nulidade do ato", "implicará a revogação do ato"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O § 2º diz: \"implicará a nulidade do ato e a punição da autoridade responsável\". Ato nulo não se convalida.",
+          "dica": "O vício é grave ou sanável?",
+          "base": ["art37.p2"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Qual é a consequência prevista no art. 37, § 2º?",
+          "contexto": "Um órgão nomeia uma pessoa para cargo efetivo sem concurso público.",
+          "opcoes": [
+            "Convalidação após dois anos de exercício",
+            "Nulidade do ato e punição da autoridade responsável, nos termos da lei",
+            "Apenas multa à pessoa nomeada",
+            "Nenhuma, se a pessoa tiver bom desempenho"
+          ],
+          "correta": 1,
+          "explicacao": "Desrespeitar o concurso (inciso II) ou o prazo de validade (inciso III) torna o ato nulo e leva à punição de quem nomeou.",
+          "dica": "Quem responde é quem nomeou.",
+          "base": ["art37.II", "art37.p2"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Cabe à lei ordinária definir as áreas de atuação das fundações públicas.",
+          "certo": false,
+          "explicacao": "O inciso XIX reserva à lei complementar a definição das áreas de atuação das fundações.",
+          "dica": "Que espécie de lei o inciso XIX pede para as fundações?",
+          "base": ["art37.XIX"],
+          "armadilha": "Trocar lei complementar por lei ordinária."
+        }
+      ]
+    },
+    {
+      "nome": "Improbidade e responsabilidade",
+      "nuance": "Sanções da improbidade, prescrição e responsabilidade do Estado pelos danos dos agentes.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Está entre as consequências da improbidade no § 4º? Arraste.",
+          "colunas": ["Está no § 4º", "Não está no § 4º"],
+          "itens": [
+            {
+              "texto": "Suspensão dos direitos políticos",
+              "coluna": 0
+            },
+            {
+              "texto": "Indisponibilidade dos bens",
+              "coluna": 0
+            },
+            {
+              "texto": "Ressarcimento ao erário",
+              "coluna": 0
+            },
+            {
+              "texto": "Cassação dos direitos políticos",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "São quatro: suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário. Cassação é vedada pelo art. 15.",
+          "dica": "Os direitos políticos são suspensos ou cassados?",
+          "base": ["art37.p4"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "Os atos de improbidade administrativa importarão a ___ dos direitos políticos",
+          "opcoes": ["cassação", "suspensão", "perda"],
+          "correta": 1,
+          "explicacao": "Improbidade suspende os direitos políticos, por prazo da lei. A banca troca por cassação ou perda.",
+          "dica": "É temporário ou definitivo?",
+          "base": ["art37.p4"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "As sanções por improbidade afastam a ação penal cabível.",
+          "certo": false,
+          "explicacao": "O § 4º diz que as sanções valem \"sem prejuízo da ação penal cabível\". As esferas são independentes.",
+          "dica": "Improbidade e crime se excluem?",
+          "base": ["art37.p4"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "As sanções por improbidade são aplicadas na forma e gradação previstas em lei.",
+          "certo": true,
+          "explicacao": "O § 4º remete à lei a forma e a gradação das sanções. Hoje, essa lei é a Lei 8.429/1992.",
+          "dica": "Quem gradua as sanções?",
+          "base": ["art37.p4"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "assegurado o direito de regresso contra o responsável nos casos de ___",
+          "opcoes": ["dolo apenas", "culpa grave", "dolo ou culpa"],
+          "correta": 2,
+          "explicacao": "O Estado paga a vítima e depois cobra do agente, mas só se ele agiu com dolo ou culpa.",
+          "dica": "Basta culpa, ou precisa de dolo?",
+          "base": ["art37.p6"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Pelo § 6º do art. 37, quem responde pelos danos que seus agentes, nessa qualidade, causarem a terceiros?",
+          "opcoes": [
+            "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos",
+            "Só as pessoas jurídicas de direito público",
+            "Só o agente que causou o dano",
+            "Qualquer empresa contratada pelo Estado, mesmo sem prestar serviço público"
+          ],
+          "correta": 0,
+          "explicacao": "O § 6º alcança as de direito público e também as de direito privado que prestam serviço público, como concessionárias.",
+          "dica": "Concessionária de ônibus entra?",
+          "base": ["art37.p6"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Pelo § 6º, quem responde pelo dano ao pedestre?",
+          "contexto": "Um ônibus de uma concessionária de transporte municipal atropela um pedestre durante a linha.",
+          "opcoes": [
+            "Só o motorista, pessoalmente",
+            "A concessionária, pessoa jurídica de direito privado prestadora de serviço público",
+            "Só o município que concedeu o serviço",
+            "Ninguém, se o motorista não agiu com culpa"
+          ],
+          "correta": 1,
+          "explicacao": "A concessionária presta serviço público e responde pelos danos dos seus agentes. Depois, pode cobrar do motorista se ele agiu com dolo ou culpa.",
+          "dica": "Quem presta o serviço?",
+          "base": ["art37.p6"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A lei estabelecerá os prazos de prescrição para ilícitos que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento.",
+          "certo": true,
+          "explicacao": "É o texto do § 5º. A ressalva das ações de ressarcimento é o ponto que as bancas mais cobram.",
+          "dica": "O § 5º tem uma ressalva no fim.",
+          "base": ["art37.p5"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["responderão pelos danos", "que seus agentes, a qualquer tempo,", "causarem a terceiros"],
+          "errado": 1,
+          "correcoes": ["que seus agentes, nessa qualidade,", "que seus agentes, fora do serviço,"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O § 6º fala em danos que os agentes, \"nessa qualidade\", causarem a terceiros. O agente precisa estar agindo como agente público.",
+          "dica": "O agente estava em serviço?",
+          "base": ["art37.p6"]
+        }
+      ]
+    },
+    {
+      "nome": "Mandato eletivo e estabilidade",
+      "nuance": "Servidor eleito, estabilidade, perda do cargo, reintegração, disponibilidade e avaliação especial.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "São estáveis após ___ de efetivo exercício",
+          "opcoes": ["três anos", "dois anos", "cinco anos"],
+          "correta": 0,
+          "explicacao": "A EC 19 aumentou o prazo de dois para três anos de efetivo exercício.",
+          "dica": "A EC 19 aumentou esse prazo.",
+          "base": ["art41.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "O servidor eleito para cada mandato fica afastado do cargo? Arraste.",
+          "colunas": ["Fica afastado", "Pode acumular, se o horário permitir"],
+          "itens": [
+            {
+              "texto": "Deputado federal",
+              "coluna": 0
+            },
+            {
+              "texto": "Prefeito",
+              "coluna": 0
+            },
+            {
+              "texto": "Senador",
+              "coluna": 0
+            },
+            {
+              "texto": "Vereador",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Mandato federal, estadual ou distrital e o de prefeito afastam do cargo. Só o vereador acumula, se houver compatibilidade de horários.",
+          "dica": "Só um mandato admite acumulação.",
+          "base": ["art38.I", "art38.II", "art38.III"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "O servidor eleito prefeito:",
+          "opcoes": [
+            "É afastado do cargo e pode optar pela sua remuneração",
+            "Acumula o cargo e o mandato",
+            "É exonerado do cargo",
+            "É afastado e recebe obrigatoriamente o subsídio de prefeito"
+          ],
+          "correta": 0,
+          "explicacao": "O inciso II afasta o servidor do cargo e faculta optar pela remuneração do cargo em vez do subsídio de prefeito.",
+          "dica": "Ele pode escolher o que receber?",
+          "base": ["art38.II"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que regra se aplica a Pedro?",
+          "contexto": "Pedro é servidor municipal e foi eleito vereador. As sessões da Câmara coincidem com o horário do seu cargo.",
+          "opcoes": [
+            "Acumula assim mesmo e recebe as duas remunerações",
+            "A do prefeito: fica afastado do cargo e pode optar pela remuneração",
+            "Perde o cargo efetivo",
+            "Fica sem remuneração até o fim do mandato"
+          ],
+          "correta": 1,
+          "explicacao": "Sem compatibilidade de horários, o inciso III manda aplicar a regra do inciso II: afastamento com opção pela remuneração.",
+          "dica": "O inciso III remete ao anterior.",
+          "base": ["art38.II", "art38.III"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O servidor estável só perde o cargo por sentença judicial transitada em julgado.",
+          "certo": false,
+          "explicacao": "São três hipóteses: sentença transitada em julgado, processo administrativo com ampla defesa e avaliação periódica de desempenho, na forma de lei complementar.",
+          "dica": "Só a via judicial?",
+          "base": ["art41.p1"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "É uma das formas de o servidor estável perder o cargo? Arraste.",
+          "colunas": ["Está no § 1º", "Não está no § 1º"],
+          "itens": [
+            {
+              "texto": "Sentença judicial transitada em julgado",
+              "coluna": 0
+            },
+            {
+              "texto": "Processo administrativo com ampla defesa",
+              "coluna": 0
+            },
+            {
+              "texto": "Avaliação periódica de desempenho, na forma de lei complementar",
+              "coluna": 0
+            },
+            {
+              "texto": "Decisão do chefe imediato, sem processo",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "As três hipóteses garantem defesa: processo judicial, processo administrativo ou avaliação de desempenho com ampla defesa.",
+          "dica": "Em todas há direito de defesa.",
+          "base": ["art41.p1", "art41.p1.I", "art41.p1.II", "art41.p1.III"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "é obrigatória a ___ por comissão instituída para essa finalidade",
+          "opcoes": ["avaliação especial de desempenho", "prova de títulos", "entrevista com a chefia"],
+          "correta": 0,
+          "explicacao": "Para ficar estável, além dos três anos, o servidor passa por avaliação especial de desempenho feita por comissão própria.",
+          "dica": "O que se avalia no estágio probatório?",
+          "base": ["art41.p4"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 4,
+          "enunciado": "O que acontece com os dois?",
+          "contexto": "A demissão de Carla, servidora estável, é anulada por sentença. A vaga dela foi ocupada por Rui, também estável.",
+          "opcoes": [
+            "Carla recebe indenização, mas não volta ao cargo",
+            "Rui é exonerado",
+            "Carla fica em disponibilidade até abrir vaga",
+            "Carla é reintegrada; Rui é reconduzido ao cargo de origem, sem indenização"
+          ],
+          "correta": 3,
+          "explicacao": "Carla volta por reintegração. Rui, se estável, é reconduzido à origem, aproveitado em outro cargo ou posto em disponibilidade, sem indenização.",
+          "dica": "Quem foi demitida ilegalmente volta ao cargo?",
+          "base": ["art41.p2"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "Extinto o cargo ou declarada a sua desnecessidade,",
+            "o servidor estável será exonerado,",
+            "até seu adequado aproveitamento em outro cargo"
+          ],
+          "errado": 1,
+          "correcoes": [
+            "o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço,",
+            "o servidor estável ficará em disponibilidade, com remuneração integral,"
+          ],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "Extinto o cargo, o estável fica em disponibilidade com remuneração proporcional ao tempo de serviço até ser aproveitado. Não há exoneração.",
+          "dica": "O estável perde o vínculo?",
+          "base": ["art41.p3"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "São estáveis após três anos de efetivo exercício",
+            "os servidores nomeados para cargo em comissão",
+            "em virtude de concurso público"
+          ],
+          "errado": 1,
+          "correcoes": [
+            "os servidores nomeados para emprego público",
+            "os servidores nomeados para cargo de provimento efetivo"
+          ],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "Estabilidade é de quem ocupa cargo de provimento efetivo, nomeado por concurso. Cargo em comissão é de livre exoneração.",
+          "dica": "Cargo em comissão dá estabilidade?",
+          "base": ["art41.caput"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "O que a Constituição garante aos aprovados no concurso A?",
+      "contexto": "O concurso A, válido por dois anos, ainda tem aprovados à espera. Antes de acabar a validade, o órgão abre o concurso B para o mesmo cargo.",
+      "opcoes": [
+        "Nenhuma: os novos aprovados têm prioridade",
+        "O concurso A perde a validade quando abre o B",
+        "Prioridade sobre os aprovados do concurso B, durante o prazo improrrogável do edital",
+        "Prioridade só se o concurso A não tiver sido prorrogado"
+      ],
+      "correta": 2,
+      "explicacao": "Abrir novo concurso durante a validade é possível, mas o inciso IV dá prioridade aos aprovados do anterior durante o prazo improrrogável do edital.",
+      "dica": "Quem chegou antes passa na frente?",
+      "base": ["art37.III", "art37.IV"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Desde a EC 138, de 2025, a Constituição permite acumular um cargo de professor com outro de qualquer natureza, havendo compatibilidade de horários.",
+      "certo": true,
+      "explicacao": "A alínea b agora fala em \"outro de qualquer natureza\". Antes exigia outro cargo técnico ou científico. Provas antigas ainda trazem a redação velha.",
+      "dica": "A alínea b mudou em 2025.",
+      "base": ["art37.XVI", "art37.XVI.b"]
+    },
+    {
+      "tipo": "lacunaLei",
+      "nivel": 3,
+      "enunciado": "Complete com a palavra da Constituição.",
+      "texto": "ressalvadas as nomeações para cargo em comissão declarado em lei de ___",
+      "opcoes": ["provimento efetivo", "nomeação por concurso interno", "livre nomeação e exoneração"],
+      "correta": 2,
+      "explicacao": "O cargo em comissão dispensa concurso porque é de livre nomeação e exoneração, declarado assim em lei.",
+      "dica": "Quem nomeia também pode exonerar quando quiser.",
+      "base": ["art37.II"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Como fica a responsabilidade pelo dano?",
+      "contexto": "Um servidor dirige um carro oficial em serviço e, por desatenção, bate num carro particular.",
+      "opcoes": [
+        "O ente público indeniza a vítima e pode cobrar do servidor em regresso, porque houve culpa",
+        "Só o servidor responde, porque agiu com culpa",
+        "O ente indeniza e não pode cobrar do servidor",
+        "A vítima precisa provar dolo do servidor para ser indenizada"
+      ],
+      "correta": 0,
+      "explicacao": "O ente responde perante a vítima. Como o servidor agiu com culpa (desatenção), o ente pode cobrar dele depois, em ação de regresso.",
+      "dica": "Separe a vítima do regresso.",
+      "base": ["art37.p6"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "A perda do cargo por avaliação periódica de desempenho depende de lei complementar e assegura ampla defesa ao servidor.",
+      "certo": true,
+      "explicacao": "O inciso III fala em avaliação periódica \"na forma de lei complementar, assegurada ampla defesa\".",
+      "dica": "Que lei o inciso III exige?",
+      "base": ["art41.p1.III"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Pelo art. 38, I, o servidor eleito deputado estadual:",
+      "opcoes": [
+        "Acumula o cargo e o mandato, se houver compatibilidade de horários",
+        "Fica afastado de seu cargo, emprego ou função",
+        "Perde o cargo efetivo",
+        "Continua no cargo e recebe só o subsídio"
+      ],
+      "correta": 1,
+      "explicacao": "Mandato federal, estadual ou distrital afasta o servidor do cargo. A acumulação com horários compatíveis é só para vereador.",
+      "dica": "Acumulação é regra de qual mandato?",
+      "base": ["art38.I"]
+    },
+    {
+      "tipo": "certoErradoCorrige",
+      "nivel": 4,
+      "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+      "trechos": [
+        "somente por lei específica poderá ser criada autarquia",
+        "e criada a instituição de empresa pública,",
+        "de sociedade de economia mista e de fundação"
+      ],
+      "errado": 1,
+      "correcoes": ["e autorizada a instituição de empresa pública,", "e dispensada a instituição de empresa pública,"],
+      "correcao": 0,
+      "literal": true,
+      "explicacao": "O inciso XIX diz que a lei cria a autarquia e autoriza a instituição de empresa pública, de sociedade de economia mista e de fundação.",
+      "dica": "Só a autarquia é criada pela lei.",
+      "base": ["art37.XIX"]
+    },
+    {
+      "tipo": "classificar",
+      "nivel": 3,
+      "enunciado": "Exige concurso público? Arraste cada forma de ingresso.",
+      "colunas": ["Exige concurso", "Não exige concurso"],
+      "itens": [
+        {
+          "texto": "Cargo efetivo de analista",
+          "coluna": 0
+        },
+        {
+          "texto": "Emprego público em empresa estatal",
+          "coluna": 0
+        },
+        {
+          "texto": "Cargo em comissão de livre nomeação e exoneração",
+          "coluna": 1
+        },
+        {
+          "texto": "Contratação temporária por excepcional interesse público",
+          "coluna": 1
+        }
+      ],
+      "explicacao": "Cargo e emprego exigem concurso, inclusive nas estatais. Ficam fora o cargo em comissão e a contratação temporária do inciso IX.",
+      "dica": "Emprego em estatal também está no inciso II.",
+      "base": ["art37.II", "art37.IX"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Pela letra do § 5º, os prazos de prescrição fixados em lei para ilícitos que causem prejuízo ao erário também alcançam as ações de ressarcimento.",
+      "certo": false,
+      "explicacao": "O § 5º faz a ressalva: \"ressalvadas as respectivas ações de ressarcimento\". A lei de prescrição não as alcança.",
+      "dica": "O § 5º termina com uma ressalva.",
+      "base": ["art37.p5"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "A lei respeita o art. 37, X?",
+      "contexto": "Uma lei concede revisão geral aos servidores: 5% para uma carreira e 3% para as demais.",
+      "opcoes": [
+        "Sim: cada carreira pode ter índice próprio na revisão geral",
+        "Sim, se a lei for de iniciativa do chefe do Executivo",
+        "Não, porque a revisão geral só pode ser feita por decreto",
+        "Não: a revisão geral anual é feita sem distinção de índices"
+      ],
+      "correta": 3,
+      "explicacao": "A revisão geral é \"sempre na mesma data e sem distinção de índices\". Aumentos diferenciados por carreira dependem de lei própria, fora da revisão geral.",
+      "dica": "Geral quer dizer igual para todos.",
+      "base": ["art37.X"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Invalidada por sentença judicial a demissão do servidor estável, ele será reintegrado.",
+      "certo": true,
+      "explicacao": "É o que diz o § 2º. Reintegração é a volta ao cargo de quem foi demitido ilegalmente.",
+      "dica": "Qual é o nome da volta ao cargo?",
+      "base": ["art41.p2"]
+    }
+  ]
+}

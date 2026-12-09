@@ -1,0 +1,953 @@
+{
+  "id": "dc-direitos-individuais",
+  "materia": "constitucional",
+  "nome": "Direitos e garantias individuais",
+  "incidencia": 0.2,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/19-mapa-direito-constitucional.md, seções 1 e 4",
+    "CF/88, art. 5º, texto oficial da API do Senado (normas.leg.br), até a EC 142"
+  ],
+  "duvidas": [
+    "Incidência 0,2 é hipótese (doc 19, seção 2).",
+    "Art. 5º, XLII (racismo) ficou fora: a API marca decisão do STF (ADO 26, homofobia e transfobia). Entra se o fundador quiser, com a decisão explicada.",
+    "Presunção de inocência (LVII) cobrada só pela letra; a jurisprudência do STF sobre prisão após segunda instância ficou fora.",
+    "Mandado de injunção: a explicação diz que a falta pode ser de lei ou de outro ato regulamentador. Conferir se o fundador quer citar a Lei 13.300/2016."
+  ],
+  "partes": [
+    {
+      "nome": "Igualdade e legalidade",
+      "nuance": "Iguais perante a lei, legalidade, tortura, manifestação do pensamento e direito de resposta.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O caput do art. 5º garante a inviolabilidade dos direitos à vida, à liberdade, à igualdade, à segurança e à propriedade a brasileiros e a estrangeiros residentes no País.",
+          "certo": true,
+          "explicacao": "O caput fala em \"aos brasileiros e aos estrangeiros residentes no País\". São cinco direitos: vida, liberdade, igualdade, segurança e propriedade.",
+          "dica": "Quem o caput cita: só brasileiros, ou também estrangeiros?",
+          "base": ["art5.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "Todos são iguais perante a lei, sem distinção de ___",
+          "opcoes": ["raça ou cor", "qualquer natureza", "origem ou sexo"],
+          "correta": 1,
+          "explicacao": "A igualdade do caput é ampla: \"sem distinção de qualquer natureza\". As bancas trocam por uma lista fechada para pegar quem não lembra.",
+          "dica": "A Constituição listou motivos ou foi genérica?",
+          "base": ["art5.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Pela Constituição, ninguém é obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de decreto do Poder Executivo.",
+          "certo": false,
+          "explicacao": "O princípio da legalidade exige lei: \"ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei\". Decreto não basta.",
+          "dica": "Que norma o inciso II exige?",
+          "base": ["art5.II"],
+          "armadilha": "Trocar \"lei\" por decreto, portaria ou ato do Executivo."
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "é livre a manifestação do pensamento, sendo vedado o ___",
+          "opcoes": ["uso de pseudônimo", "discurso político", "anonimato"],
+          "correta": 2,
+          "explicacao": "A manifestação é livre, mas quem fala precisa se identificar: o inciso IV veda o anonimato.",
+          "dica": "O que a liberdade de manifestação não protege?",
+          "base": ["art5.IV"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que o art. 5º, V, assegura a ele?",
+          "contexto": "Um jornal publica uma nota falsa dizendo que um servidor desviou dinheiro. O servidor quer reagir.",
+          "opcoes": [
+            "Apenas indenização por dano moral",
+            "Direito de resposta, mas sem indenização",
+            "A suspensão da próxima edição do jornal",
+            "Direito de resposta proporcional ao agravo, além de indenização por dano material, moral ou à imagem"
+          ],
+          "correta": 3,
+          "explicacao": "O inciso V junta as duas coisas: \"direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem\".",
+          "dica": "A resposta exclui a indenização?",
+          "base": ["art5.V"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "O que o art. 5º, III, proíbe expressamente?",
+          "opcoes": [
+            "Tortura e tratamento desumano ou degradante",
+            "Apenas a tortura praticada por agentes públicos",
+            "A prisão em flagrante",
+            "O trabalho do preso"
+          ],
+          "correta": 0,
+          "explicacao": "O inciso III diz: \"ninguém será submetido a tortura nem a tratamento desumano ou degradante\". Vale para todos, não só para agentes públicos.",
+          "dica": "São duas proibições no mesmo inciso.",
+          "base": ["art5.III"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["homens e mulheres são iguais", "em direitos e deveres,", "nos termos desta Constituição"],
+          "errado": 1,
+          "correcoes": ["em direitos e garantias,", "em direitos e obrigações,"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O inciso I diz: \"homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição\". A banca troca \"obrigações\" por palavras parecidas.",
+          "dica": "Direitos e o quê?",
+          "base": ["art5.I"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A vedação ao anonimato impede que alguém manifeste uma opinião sem se identificar.",
+          "certo": true,
+          "explicacao": "Quem se manifesta precisa ser identificável. É isso que permite o direito de resposta e a indenização se houver abuso.",
+          "dica": "Para que serve saber quem falou?",
+          "base": ["art5.IV"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "é assegurado o direito de resposta, ___ ao agravo",
+          "opcoes": ["proporcional", "superior", "idêntico"],
+          "correta": 0,
+          "explicacao": "A resposta tem de ser \"proporcional ao agravo\": nem maior, nem uma cópia exata da ofensa.",
+          "dica": "A resposta mede pelo tamanho da ofensa.",
+          "base": ["art5.V"]
+        }
+      ]
+    },
+    {
+      "nome": "Liberdades",
+      "nuance": "Crença, escusa de consciência, expressão, profissão, locomoção, reunião e associação.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Arraste cada situação para a sua coluna.",
+          "colunas": ["Exige decisão judicial", "Não exige decisão judicial"],
+          "itens": [
+            {
+              "texto": "Dissolver compulsoriamente uma associação",
+              "coluna": 0
+            },
+            {
+              "texto": "Suspender as atividades de uma associação",
+              "coluna": 0
+            },
+            {
+              "texto": "Criar uma associação",
+              "coluna": 1
+            },
+            {
+              "texto": "Reunir-se pacificamente em local aberto ao público",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Dissolver ou suspender associação só por decisão judicial, e a dissolução exige trânsito em julgado. Criar associação e se reunir independem de autorização.",
+          "dica": "O Estado pode interferir no funcionamento de uma associação?",
+          "base": ["art5.XVI", "art5.XVIII", "art5.XIX"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "é plena a liberdade de associação para fins lícitos, vedada a de caráter ___",
+          "opcoes": ["político", "paramilitar", "religioso"],
+          "correta": 1,
+          "explicacao": "A associação é livre para fins lícitos. A única vedada pelo inciso XVII é a de caráter paramilitar.",
+          "dica": "Que tipo de associação ameaça o Estado?",
+          "base": ["art5.XVII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Para uma reunião pacífica em local aberto ao público, a Constituição exige autorização prévia da autoridade competente.",
+          "certo": false,
+          "explicacao": "Não precisa de autorização. O inciso XVI exige só aviso prévio à autoridade e que a reunião não frustre outra já convocada para o mesmo local.",
+          "dica": "Autorização ou aviso?",
+          "base": ["art5.XVI"],
+          "armadilha": "Confundir aviso prévio com autorização."
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o ___",
+          "opcoes": ["parecer do Ministério Público", "aviso prévio", "trânsito em julgado"],
+          "correta": 2,
+          "explicacao": "Suspender exige decisão judicial. Dissolver exige mais: decisão judicial com trânsito em julgado.",
+          "dica": "O primeiro caso é a dissolução, o mais grave.",
+          "base": ["art5.XIX"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Lucas pode ser privado de direitos?",
+          "contexto": "Lucas invoca sua crença religiosa para não cumprir uma obrigação legal imposta a todos e também se recusa a cumprir a prestação alternativa fixada em lei.",
+          "opcoes": [
+            "Não, a crença religiosa nunca justifica perda de direitos",
+            "Sim, porque invocou a crença para se eximir da obrigação e recusou a prestação alternativa",
+            "Sim, só por invocar a crença, mesmo que cumpra a alternativa",
+            "Não, desde que pague uma multa"
+          ],
+          "correta": 1,
+          "explicacao": "A escusa de consciência protege quem cumpre a prestação alternativa. A perda de direitos só vem com as duas recusas juntas: a obrigação e a alternativa.",
+          "dica": "São duas condições somadas.",
+          "base": ["art5.VIII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "É livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença.",
+          "certo": true,
+          "explicacao": "É o texto do inciso IX. A Constituição afasta tanto a censura quanto a exigência de licença.",
+          "dica": "Precisa de licença para publicar?",
+          "base": ["art5.IX"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["ninguém poderá ser compelido", "a associar-se", "salvo por determinação legal"],
+          "errado": 2,
+          "correcoes": ["ou a permanecer associado", "salvo em sindicato"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O inciso XX diz: \"ninguém poderá ser compelido a associar-se ou a permanecer associado\". Não há exceção no texto.",
+          "dica": "A liberdade vale para entrar e para sair.",
+          "base": ["art5.XX"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Em tempo de paz, o art. 5º, XV, garante a qualquer pessoa, nos termos da lei:",
+          "opcoes": [
+            "Sair do país apenas com autorização judicial",
+            "Circular só no estado onde mora",
+            "Entrar no país, mas sem seus bens",
+            "Entrar, permanecer ou sair do território nacional com seus bens"
+          ],
+          "correta": 3,
+          "explicacao": "A locomoção é livre em tempo de paz: qualquer pessoa pode, nos termos da lei, entrar, permanecer ou sair do território nacional com seus bens.",
+          "dica": "Repare na expressão \"com seus bens\".",
+          "base": ["art5.XV"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as ___ que a lei estabelecer",
+          "opcoes": ["qualificações profissionais", "exigências sindicais", "condições do mercado"],
+          "correta": 0,
+          "explicacao": "A profissão é livre, mas a lei pode exigir qualificações, como o exame da OAB para advogar.",
+          "dica": "O que a lei pode exigir de um médico ou advogado?",
+          "base": ["art5.XIII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A Constituição garante, na forma da lei, a proteção aos locais de culto e a suas liturgias.",
+          "certo": true,
+          "explicacao": "O inciso VI protege a crença, o livre exercício dos cultos e, na forma da lei, os locais de culto e suas liturgias.",
+          "dica": "Além da crença, o que mais o inciso VI protege?",
+          "base": ["art5.VI"]
+        }
+      ]
+    },
+    {
+      "nome": "Privacidade e inviolabilidades",
+      "nuance": "Intimidade e imagem, a casa como asilo inviolável e o sigilo das comunicações.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "a casa é asilo ___ do indivíduo",
+          "opcoes": ["absoluto", "inviolável", "sagrado"],
+          "correta": 1,
+          "explicacao": "A casa é \"asilo inviolável do indivíduo\", com as exceções do próprio inciso XI.",
+          "dica": "A palavra é a mesma de \"sigilo inviolável\".",
+          "base": ["art5.XI"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Sem o consentimento do morador, quando se pode entrar na casa?",
+          "colunas": ["A qualquer hora", "Só durante o dia"],
+          "itens": [
+            {
+              "texto": "Em flagrante delito",
+              "coluna": 0
+            },
+            {
+              "texto": "Em caso de desastre",
+              "coluna": 0
+            },
+            {
+              "texto": "Para prestar socorro",
+              "coluna": 0
+            },
+            {
+              "texto": "Por determinação judicial",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Flagrante, desastre e socorro valem a qualquer hora. A ordem judicial só pode ser cumprida durante o dia.",
+          "dica": "Qual das quatro depende de um juiz?",
+          "base": ["art5.XI"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que os policiais podem fazer?",
+          "contexto": "Às 23h, policiais com mandado judicial de busca chegam a uma casa. O morador não consente e não há flagrante, desastre nem pedido de socorro.",
+          "opcoes": [
+            "Entrar, porque têm mandado",
+            "Entrar, se o delegado autorizar por escrito",
+            "Esperar o dia, porque a determinação judicial só autoriza a entrada durante o dia",
+            "Nunca entrar sem consentimento, nem de dia"
+          ],
+          "correta": 2,
+          "explicacao": "O inciso XI permite a entrada \"durante o dia, por determinação judicial\". À noite, sem consentimento, só em flagrante, desastre ou socorro.",
+          "dica": "Olhe a hora e a única exceção que exige juiz.",
+          "base": ["art5.XI"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O sigilo das comunicações telefônicas pode ser quebrado por ordem judicial para fins de investigação criminal ou instrução processual penal.",
+          "certo": true,
+          "explicacao": "É a exceção do inciso XII: \"por ordem judicial\", nas hipóteses e na forma da lei, e só para fins criminais.",
+          "dica": "Quem pode ordenar a quebra, e para quê?",
+          "base": ["art5.XII"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "salvo, no último caso,",
+            "por ordem da autoridade policial,",
+            "nas hipóteses e na forma que a lei estabelecer"
+          ],
+          "errado": 1,
+          "correcoes": ["por ordem do Ministério Público,", "por ordem judicial,"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "Só o juiz pode autorizar a interceptação telefônica: \"salvo, no último caso, por ordem judicial\". Polícia e Ministério Público pedem, o juiz decide.",
+          "dica": "Quem decide sobre o sigilo?",
+          "base": ["art5.XII"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "O que o art. 5º, X, declara inviolável?",
+          "opcoes": [
+            "A intimidade, a vida privada, a honra e a imagem das pessoas",
+            "Apenas a honra",
+            "O patrimônio e a renda",
+            "A intimidade, salvo diante de agentes públicos"
+          ],
+          "correta": 0,
+          "explicacao": "O inciso X protege quatro bens: intimidade, vida privada, honra e imagem, com direito a indenização pelo dano material ou moral.",
+          "dica": "São quatro bens, todos ligados à pessoa.",
+          "base": ["art5.X"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A Constituição permite quebrar o sigilo de comunicações telefônicas para instruir um processo civil de cobrança.",
+          "certo": false,
+          "explicacao": "A exceção do inciso XII é só para fins de investigação criminal ou instrução processual penal. Processo civil não entra.",
+          "dica": "Para que fins a quebra é permitida?",
+          "base": ["art5.XII"],
+          "armadilha": "Achar que qualquer ordem judicial basta, em qualquer processo."
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "assegurado o direito a indenização pelo dano ___ decorrente de sua violação",
+          "opcoes": ["moral, apenas", "estético", "material ou moral"],
+          "correta": 2,
+          "explicacao": "A violação da intimidade, vida privada, honra ou imagem gera indenização por dano material ou moral.",
+          "dica": "São dois tipos de dano.",
+          "base": ["art5.X"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Para prestar socorro, é possível entrar numa casa sem o consentimento do morador, mesmo à noite.",
+          "certo": true,
+          "explicacao": "Socorro, flagrante e desastre permitem entrar a qualquer hora. Só a ordem judicial fica limitada ao dia.",
+          "dica": "Qual exceção depende do horário?",
+          "base": ["art5.XI"]
+        }
+      ]
+    },
+    {
+      "nome": "Propriedade e acesso à Justiça",
+      "nuance": "Função social, desapropriação, requisição, informação, petição, Judiciário e direito adquirido.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "a propriedade atenderá a sua ___",
+          "opcoes": ["função social", "finalidade econômica", "destinação pública"],
+          "correta": 0,
+          "explicacao": "A propriedade é garantida (inciso XXII), mas \"atenderá a sua função social\" (inciso XXIII).",
+          "dica": "A propriedade serve só ao dono?",
+          "base": ["art5.XXIII"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "mediante justa e prévia indenização em ___",
+          "opcoes": ["títulos da dívida pública", "dinheiro", "bens equivalentes"],
+          "correta": 1,
+          "explicacao": "A regra da desapropriação é indenização justa, prévia e em dinheiro, ressalvados os casos previstos na própria Constituição.",
+          "dica": "Qual a regra, antes das exceções?",
+          "base": ["art5.XXIV"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que a Constituição prevê?",
+          "contexto": "Durante uma enchente, a prefeitura usa um galpão particular como abrigo para desalojados.",
+          "opcoes": [
+            "A prefeitura pode usar o galpão e indenizar depois, se houver dano",
+            "Só pode usar depois de indenizar o dono",
+            "Precisa de ordem judicial antes",
+            "Não pode usar propriedade particular"
+          ],
+          "correta": 0,
+          "explicacao": "É a requisição: diante de iminente perigo público, a autoridade usa o bem e o dono recebe \"indenização ulterior, se houver dano\".",
+          "dica": "Há tempo para indenizar antes?",
+          "base": ["art5.XXV"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Desapropriação ou requisição? Arraste cada característica.",
+          "colunas": ["Desapropriação", "Requisição"],
+          "itens": [
+            {
+              "texto": "Indenização justa e prévia",
+              "coluna": 0
+            },
+            {
+              "texto": "Indenização ulterior, se houver dano",
+              "coluna": 1
+            },
+            {
+              "texto": "Iminente perigo público",
+              "coluna": 1
+            },
+            {
+              "texto": "Necessidade ou utilidade pública, ou interesse social",
+              "coluna": 0
+            }
+          ],
+          "explicacao": "Na desapropriação o Estado toma o bem e paga antes. Na requisição só usa o bem no perigo e paga depois, se houver dano.",
+          "dica": "Em qual o Estado fica com o bem?",
+          "base": ["art5.XXIV", "art5.XXV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O direito de petição aos poderes públicos e a obtenção de certidões para defesa de direitos dependem do pagamento de taxas.",
+          "certo": false,
+          "explicacao": "São assegurados \"independentemente do pagamento de taxas\" (inciso XXXIV).",
+          "dica": "Paga-se para pedir uma certidão em defesa de direitos?",
+          "base": ["art5.XXXIV", "art5.XXXIV.a", "art5.XXXIV.b"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "a lei não excluirá da apreciação do Poder Judiciário lesão ou ___ a direito",
+          "opcoes": ["ameaça", "violação", "ofensa grave"],
+          "correta": 0,
+          "explicacao": "O Judiciário aprecia a lesão e também a ameaça: não é preciso esperar o dano acontecer.",
+          "dica": "É preciso esperar o dano?",
+          "base": ["art5.XXXV"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "a lei não prejudicará",
+            "o direito adquirido,",
+            "o ato jurídico perfeito e a expectativa de direito"
+          ],
+          "errado": 2,
+          "correcoes": ["o ato jurídico perfeito e a coisa julgada", "o ato administrativo e a coisa julgada"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "São três: \"o direito adquirido, o ato jurídico perfeito e a coisa julgada\". Expectativa de direito não está protegida.",
+          "dica": "Qual dos três é uma decisão judicial definitiva?",
+          "base": ["art5.XXXVI"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Todos têm direito a receber dos órgãos públicos informações de seu interesse, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado.",
+          "certo": true,
+          "explicacao": "A regra é a informação; a exceção é o sigilo imprescindível à segurança da sociedade e do Estado.",
+          "dica": "Qual a exceção ao direito de informação?",
+          "base": ["art5.XXXIII"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Em que prazo os órgãos públicos devem prestar as informações pedidas?",
+          "opcoes": [
+            "Em 24 horas",
+            "No prazo que o próprio órgão definir",
+            "Em 30 dias, sem exceção",
+            "No prazo da lei, sob pena de responsabilidade"
+          ],
+          "correta": 3,
+          "explicacao": "O inciso XXXIII remete à lei: as informações \"serão prestadas no prazo da lei, sob pena de responsabilidade\".",
+          "dica": "A Constituição fixou um número?",
+          "base": ["art5.XXXIII"]
+        }
+      ]
+    },
+    {
+      "nome": "Garantias penais e processuais",
+      "nuance": "Anterioridade, retroatividade benéfica, crimes inafiançáveis, penas proibidas, devido processo, provas e prisão.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "não há crime sem lei anterior que o defina, nem pena sem prévia ___",
+          "opcoes": ["cominação legal", "decisão judicial", "denúncia"],
+          "correta": 0,
+          "explicacao": "É a anterioridade penal: o crime e a pena precisam estar em lei anterior ao fato.",
+          "dica": "Quem define a pena antes do fato?",
+          "base": ["art5.XXXIX"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A lei penal não retroage, salvo para beneficiar o réu.",
+          "certo": true,
+          "explicacao": "É o inciso XL: \"a lei penal não retroagirá, salvo para beneficiar o réu\".",
+          "dica": "Lei mais branda volta no tempo?",
+          "base": ["art5.XL"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Arraste cada pena para a sua coluna.",
+          "colunas": ["Proibida", "Admitida"],
+          "itens": [
+            {
+              "texto": "Pena de caráter perpétuo",
+              "coluna": 0
+            },
+            {
+              "texto": "Pena de trabalhos forçados",
+              "coluna": 0
+            },
+            {
+              "texto": "Pena de banimento",
+              "coluna": 0
+            },
+            {
+              "texto": "Pena de morte em caso de guerra declarada",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O inciso XLVII proíbe pena de morte, perpétua, de trabalhos forçados, de banimento e cruéis. A única exceção é a morte em guerra declarada.",
+          "dica": "Qual delas tem exceção?",
+          "base": ["art5.XLVII", "art5.XLVII.a", "art5.XLVII.b", "art5.XLVII.c", "art5.XLVII.d"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "constitui crime inafiançável e imprescritível a ação de grupos ___, civis ou militares, contra a ordem constitucional e o Estado democrático",
+          "opcoes": ["organizados", "armados", "paramilitares"],
+          "correta": 1,
+          "explicacao": "Ação de grupos armados contra a ordem constitucional e o Estado democrático é crime inafiançável e imprescritível.",
+          "dica": "O que torna o grupo uma ameaça direta?",
+          "base": ["art5.XLIV"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "a lei considerará crimes inafiançáveis",
+            "e suscetíveis de graça ou anistia",
+            "a prática da tortura"
+          ],
+          "errado": 1,
+          "correcoes": ["e insuscetíveis de graça ou anistia", "e imprescritíveis"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "Tortura, tráfico, terrorismo e hediondos são inafiançáveis e insuscetíveis de graça ou anistia. Imprescritíveis são o racismo e a ação de grupos armados.",
+          "dica": "Esses crimes podem ser perdoados?",
+          "base": ["art5.XLIII"],
+          "armadilha": "Trocar \"insuscetíveis de graça ou anistia\" por \"imprescritíveis\"."
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Como fica essa prova?",
+          "contexto": "Para obter uma confissão, policiais torturam o suspeito. A confissão é levada ao processo.",
+          "opcoes": [
+            "Vale, se o juiz a considerar verdadeira",
+            "Vale como indício",
+            "Vale, se o réu tiver antecedentes",
+            "É inadmissível, porque foi obtida por meio ilícito"
+          ],
+          "correta": 3,
+          "explicacao": "O inciso LVI diz: \"são inadmissíveis, no processo, as provas obtidas por meios ilícitos\". E a tortura é proibida pelo inciso III.",
+          "dica": "A forma de obter a prova importa?",
+          "base": ["art5.LVI", "art5.III"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Até quando ninguém será considerado culpado?",
+          "opcoes": [
+            "Até o trânsito em julgado de sentença penal condenatória",
+            "Até a sentença de primeiro grau",
+            "Até o recebimento da denúncia",
+            "Até o julgamento em segunda instância"
+          ],
+          "correta": 0,
+          "explicacao": "É a presunção de inocência: \"ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória\".",
+          "dica": "Quando a condenação deixa de poder ser mudada?",
+          "base": ["art5.LVII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Fora do flagrante, a prisão exige ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar.",
+          "certo": true,
+          "explicacao": "É o inciso LXI. A exceção militar está no próprio texto.",
+          "dica": "Quem pode mandar prender fora do flagrante?",
+          "base": ["art5.LXI"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "o preso será informado de seus direitos, entre os quais o de permanecer ___",
+          "opcoes": ["incomunicável", "em silêncio absoluto", "calado"],
+          "correta": 2,
+          "explicacao": "O preso tem direito de permanecer calado, além da assistência da família e de advogado.",
+          "dica": "O preso pode se recusar a falar?",
+          "base": ["art5.LXIII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O contraditório e a ampla defesa valem só no processo judicial, não no administrativo.",
+          "certo": false,
+          "explicacao": "O inciso LV vale \"em processo judicial ou administrativo\" e para os acusados em geral.",
+          "dica": "Um servidor processado administrativamente tem direito de defesa?",
+          "base": ["art5.LV"]
+        }
+      ]
+    },
+    {
+      "nome": "Remédios constitucionais",
+      "nuance": "Habeas corpus, mandado de segurança, mandado de injunção, habeas data, ação popular, aplicação imediata e tratados.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "sofrer violência ou coação em sua liberdade de ___",
+          "opcoes": ["locomoção", "expressão", "associação"],
+          "correta": 0,
+          "explicacao": "O habeas corpus protege a liberdade de locomoção contra ilegalidade ou abuso de poder.",
+          "dica": "Habeas corpus cuida do direito de ir e vir.",
+          "base": ["art5.LXVIII"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Qual ação constitucional serve a Ana?",
+          "contexto": "Ana pede a um órgão público as informações sobre ela que estão num banco de dados oficial. O pedido é negado.",
+          "opcoes": ["Habeas corpus", "Ação popular", "Mandado de injunção", "Habeas data"],
+          "correta": 3,
+          "explicacao": "O habeas data serve para conhecer e retificar informações sobre a própria pessoa em registros de entidades governamentais ou de caráter público.",
+          "dica": "O dado é sobre a própria Ana.",
+          "base": ["art5.LXXII", "art5.LXXII.a"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Qual ação constitucional cabe?",
+          "contexto": "Um direito previsto na Constituição não pode ser exercido porque, até hoje, nenhuma lei o regulamentou.",
+          "opcoes": ["Mandado de injunção", "Mandado de segurança", "Habeas data", "Ação popular"],
+          "correta": 0,
+          "explicacao": "O mandado de injunção cabe quando \"a falta de norma regulamentadora\" torna inviável o exercício de direitos e liberdades constitucionais.",
+          "dica": "O problema é a falta de uma norma.",
+          "base": ["art5.LXXI"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "conceder-se-á mandado de segurança",
+            "para proteger direito líquido e certo,",
+            "amparado por habeas corpus ou habeas data"
+          ],
+          "errado": 2,
+          "correcoes": ["amparado apenas por habeas data", "não amparado por habeas corpus ou habeas data"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O mandado de segurança é residual: protege direito líquido e certo \"não amparado por habeas corpus ou habeas data\".",
+          "dica": "O mandado de segurança cobre o que os outros já cobrem?",
+          "base": ["art5.LXIX"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "qualquer ___ é parte legítima para propor ação popular",
+          "opcoes": ["pessoa", "cidadão", "associação"],
+          "correta": 1,
+          "explicacao": "Só o cidadão propõe ação popular. Empresa, associação ou estrangeiro não.",
+          "dica": "Quem pode votar é quem pode propor.",
+          "base": ["art5.LXXIII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Na ação popular, o autor fica isento de custas judiciais e do ônus da sucumbência, salvo comprovada má-fé.",
+          "certo": true,
+          "explicacao": "A isenção incentiva o cidadão a defender o patrimônio público. Só a má-fé comprovada afasta a isenção.",
+          "dica": "O cidadão corre o risco de pagar se perder?",
+          "base": ["art5.LXXIII"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Quem pode impetrar mandado de segurança coletivo?",
+          "colunas": ["Pode", "Não está na lista"],
+          "itens": [
+            {
+              "texto": "Partido político com representação no Congresso Nacional",
+              "coluna": 0
+            },
+            {
+              "texto": "Associação legalmente constituída e em funcionamento há pelo menos um ano",
+              "coluna": 0
+            },
+            {
+              "texto": "Associação criada há seis meses",
+              "coluna": 1
+            },
+            {
+              "texto": "Partido político sem representação no Congresso Nacional",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O inciso LXX lista partido com representação no Congresso e sindicato, entidade de classe ou associação em funcionamento há pelo menos um ano.",
+          "dica": "Repare nos dois requisitos: representação e um ano.",
+          "base": ["art5.LXX", "art5.LXX.a", "art5.LXX.b"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "As normas definidoras dos direitos e garantias fundamentais têm aplicação ___",
+          "opcoes": ["diferida", "condicionada à lei", "imediata"],
+          "correta": 2,
+          "explicacao": "O § 1º diz que essas normas \"têm aplicação imediata\": não esperam lei para valer.",
+          "dica": "Precisa esperar uma lei?",
+          "base": ["art5.p1"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Para equivaler a emenda constitucional, um tratado de direitos humanos precisa ser aprovado, em cada Casa do Congresso:",
+          "opcoes": [
+            "Em dois turnos, por três quintos dos votos dos respectivos membros",
+            "Em um turno, por maioria absoluta",
+            "Em dois turnos, por maioria simples",
+            "Em sessão conjunta, por dois terços"
+          ],
+          "correta": 0,
+          "explicacao": "O § 3º repete o rito da emenda constitucional: dois turnos, três quintos, em cada Casa.",
+          "dica": "É o mesmo quórum de uma emenda à Constituição.",
+          "base": ["art5.p3"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "A casa é asilo inviolável, mas a polícia pode nela entrar à noite, sem consentimento, para cumprir mandado judicial de busca.",
+      "certo": false,
+      "explicacao": "A determinação judicial só autoriza a entrada durante o dia. À noite, sem consentimento, só em flagrante, desastre ou socorro.",
+      "dica": "Qual exceção depende do horário?",
+      "base": ["art5.XI"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Ela pode?",
+      "contexto": "Uma associação legalmente constituída, em funcionamento há dois anos, quer impetrar mandado de segurança coletivo em defesa de seus associados.",
+      "opcoes": [
+        "Não: só partidos políticos podem",
+        "Sim: está legalmente constituída e em funcionamento há pelo menos um ano",
+        "Não: precisa de três anos de funcionamento",
+        "Sim, mas só para defender quem não é associado"
+      ],
+      "correta": 1,
+      "explicacao": "A alínea b do inciso LXX admite associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados.",
+      "dica": "Conte o tempo de funcionamento.",
+      "base": ["art5.LXX", "art5.LXX.b"]
+    },
+    {
+      "tipo": "lacunaLei",
+      "nivel": 3,
+      "enunciado": "Complete com a palavra da Constituição.",
+      "texto": "as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por ___",
+      "opcoes": ["ato do Ministério Público", "decisão administrativa", "decisão judicial"],
+      "correta": 2,
+      "explicacao": "Só o Judiciário dissolve ou suspende associação. Para dissolver, exige-se ainda o trânsito em julgado.",
+      "dica": "Quem pode interferir numa associação?",
+      "base": ["art5.XIX"]
+    },
+    {
+      "tipo": "certoErradoCorrige",
+      "nivel": 4,
+      "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+      "trechos": [
+        "todos podem reunir-se pacificamente, sem armas,",
+        "em locais abertos ao público,",
+        "mediante autorização da autoridade competente"
+      ],
+      "errado": 2,
+      "correcoes": ["mediante autorização judicial", "independentemente de autorização"],
+      "correcao": 1,
+      "literal": true,
+      "explicacao": "A reunião pacífica em local aberto ao público independe de autorização. A Constituição exige só o aviso prévio à autoridade.",
+      "dica": "Aviso ou autorização?",
+      "base": ["art5.XVI"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Uma empresa pode propor ação popular para anular ato lesivo ao meio ambiente.",
+      "certo": false,
+      "explicacao": "Ação popular é do cidadão: \"qualquer cidadão é parte legítima para propor ação popular\". Pessoa jurídica não pode.",
+      "dica": "Quem tem legitimidade na ação popular?",
+      "base": ["art5.LXXIII"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Nos crimes hediondos, na tortura, no tráfico e no terrorismo, a Constituição diz que respondem:",
+      "opcoes": [
+        "Os mandantes, os executores e os que, podendo evitá-los, se omitirem",
+        "Apenas os executores",
+        "Os mandantes e os executores, nunca quem se omite",
+        "Apenas quem tiver antecedentes"
+      ],
+      "correta": 0,
+      "explicacao": "O inciso XLIII alcança \"os mandantes, os executores e os que, podendo evitá-los, se omitirem\".",
+      "dica": "E quem podia evitar e não evitou?",
+      "base": ["art5.XLIII"]
+    },
+    {
+      "tipo": "classificar",
+      "nivel": 3,
+      "enunciado": "Habeas corpus ou habeas data? Arraste cada situação.",
+      "colunas": ["Habeas corpus", "Habeas data"],
+      "itens": [
+        {
+          "texto": "Ameaça à liberdade de locomoção",
+          "coluna": 0
+        },
+        {
+          "texto": "Retificar dados pessoais num registro público",
+          "coluna": 1
+        },
+        {
+          "texto": "Conhecer informações sobre si num banco de dados público",
+          "coluna": 1
+        },
+        {
+          "texto": "Prisão por ilegalidade ou abuso de poder",
+          "coluna": 0
+        }
+      ],
+      "explicacao": "Habeas corpus protege a locomoção. Habeas data serve para conhecer ou retificar informações sobre a própria pessoa.",
+      "dica": "Uma cuida do corpo, a outra dos dados.",
+      "base": ["art5.LXVIII", "art5.LXXII.a", "art5.LXXII.b"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "A ordem é válida pela Constituição?",
+      "contexto": "Numa ação de divórcio, o juiz da vara de família autoriza a interceptação telefônica de um dos cônjuges.",
+      "opcoes": [
+        "Sim: basta haver ordem judicial",
+        "Não: a interceptação só cabe para investigação criminal ou instrução processual penal",
+        "Sim, se as duas partes concordarem",
+        "Não: interceptação telefônica nunca é permitida"
+      ],
+      "correta": 1,
+      "explicacao": "A ordem judicial é necessária, mas não basta: o inciso XII limita a interceptação a fins de investigação criminal ou instrução processual penal.",
+      "dica": "Ordem judicial é suficiente?",
+      "base": ["art5.XII"]
+    },
+    {
+      "tipo": "lacunaLei",
+      "nivel": 3,
+      "enunciado": "Complete com a palavra da Constituição.",
+      "texto": "conceder-se-á mandado de injunção sempre que a falta de ___ torne inviável o exercício dos direitos e liberdades constitucionais",
+      "opcoes": ["norma regulamentadora", "lei complementar", "decisão judicial"],
+      "correta": 0,
+      "explicacao": "O texto fala em norma regulamentadora, em geral: pode faltar lei, decreto ou outro ato que regulamente o direito.",
+      "dica": "A Constituição restringiu a uma espécie de norma?",
+      "base": ["art5.LXXI"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Na requisição por iminente perigo público, o proprietário recebe indenização prévia, haja ou não dano.",
+      "certo": false,
+      "explicacao": "Na requisição a indenização é ulterior e só se houver dano. Indenização prévia é a da desapropriação.",
+      "dica": "Há tempo de indenizar antes, num perigo iminente?",
+      "base": ["art5.XXV"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 5,
+      "afirmacao": "Os direitos e garantias expressos na Constituição excluem outros decorrentes dos tratados internacionais em que o Brasil seja parte.",
+      "certo": false,
+      "explicacao": "O § 2º diz o contrário: os direitos expressos \"não excluem outros\" decorrentes do regime, dos princípios ou dos tratados internacionais.",
+      "dica": "A lista do art. 5º é fechada?",
+      "base": ["art5.p2"]
+    }
+  ]
+}

@@ -1,0 +1,1216 @@
+{
+  "id": "da-lei-8112",
+  "materia": "administrativo",
+  "nome": "Servidor público (Lei 8.112)",
+  "incidencia": 0.2,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/20-mapa-direito-administrativo.md, seções 1 e 4",
+    "Lei 8.112/1990, texto atualizado da Câmara dos Deputados (até a Lei nº 14.509/2022)",
+    "CF/88, art. 41, texto oficial da API do Senado"
+  ],
+  "duvidas": [
+    "Incidência 0,2 é hipótese (doc 20, seção 2).",
+    "Arts. 20, caput (24 meses) e 21 (estabilidade em dois anos) não servem de base: a estabilidade é de três anos (CF, art. 41, EC 19). A questão de estabilidade usa a Constituição.",
+    "Art. 137, parágrafo único, foi declarado inconstitucional (marcado na página da Câmara) e ficou fora.",
+    "A Lei 8.112 vale para servidores federais. Em concursos estaduais e municipais cai o estatuto local; vale um aviso no app?",
+    "Farol: a questão que separa advertência e demissão pelas faixas de incisos do art. 117 é nível 4; conferir se não ficou difícil demais."
+  ],
+  "partes": [
+    {
+      "nome": "Requisitos e provimento",
+      "nuance": "Requisitos para tomar posse, vagas para pessoas com deficiência, formas de provimento e nomeação.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É requisito básico de investidura do art. 5º? Arraste.",
+          "colunas": ["Está no art. 5º", "Não está no art. 5º"],
+          "itens": [
+            {
+              "texto": "A nacionalidade brasileira",
+              "coluna": 0
+            },
+            {
+              "texto": "A idade mínima de dezoito anos",
+              "coluna": 0
+            },
+            {
+              "texto": "Aptidão física e mental",
+              "coluna": 0
+            },
+            {
+              "texto": "Experiência prévia no serviço público",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "São seis requisitos: nacionalidade, direitos políticos, quitação militar e eleitoral, escolaridade, idade mínima de 18 anos e aptidão física e mental.",
+          "dica": "Experiência anterior está na lista?",
+          "base": [
+            "8112:art5.caput",
+            "8112:art5.I",
+            "8112:art5.II",
+            "8112:art5.III",
+            "8112:art5.IV",
+            "8112:art5.V",
+            "8112:art5.VI"
+          ]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "a idade mínima de ___ anos",
+          "opcoes": ["dezesseis", "dezoito", "vinte e um"],
+          "correta": 1,
+          "explicacao": "A Lei 8.112 exige idade mínima de 18 anos para a investidura em cargo público.",
+          "dica": "É a maioridade civil.",
+          "base": ["8112:art5.V"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "para tais pessoas serão reservadas até ___ das vagas oferecidas no concurso",
+          "opcoes": ["5% (cinco por cento)", "50% (cinquenta por cento)", "20% (vinte por cento)"],
+          "correta": 2,
+          "explicacao": "A lei fala em até 20% das vagas para pessoas com deficiência, em cargos com atribuições compatíveis com a deficiência.",
+          "dica": "É um teto, e não um piso.",
+          "base": ["8112:art5.p2"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "É forma de provimento de cargo público hoje? Arraste.",
+          "colunas": ["Forma de provimento", "Não é forma de provimento"],
+          "itens": [
+            {
+              "texto": "Nomeação",
+              "coluna": 0
+            },
+            {
+              "texto": "Reintegração",
+              "coluna": 0
+            },
+            {
+              "texto": "Recondução",
+              "coluna": 0
+            },
+            {
+              "texto": "Exoneração",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Provimento é ocupar o cargo: nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução. Exoneração é vacância.",
+          "dica": "Exoneração ocupa ou desocupa o cargo?",
+          "base": [
+            "8112:art8.caput",
+            "8112:art8.I",
+            "8112:art8.II",
+            "8112:art8.V",
+            "8112:art8.VI",
+            "8112:art8.VII",
+            "8112:art8.VIII",
+            "8112:art8.IX"
+          ]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Nomeação e promoção são formas de provimento de cargo público.",
+          "certo": true,
+          "explicacao": "As duas estão no art. 8º, junto com readaptação, reversão, aproveitamento, reintegração e recondução.",
+          "dica": "Quem é promovido passa a ocupar outro cargo?",
+          "base": ["8112:art8.caput", "8112:art8.I", "8112:art8.II"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pelo art. 9º, a nomeação para cargo de confiança vago se faz:",
+          "opcoes": [
+            "Em caráter efetivo",
+            "Por promoção",
+            "Por concurso interno",
+            "Em comissão, inclusive na condição de interino"
+          ],
+          "correta": 3,
+          "explicacao": "A nomeação é em caráter efetivo para cargo isolado ou de carreira, e em comissão, inclusive como interino, para cargo de confiança vago.",
+          "dica": "Cargo de confiança tem vínculo permanente?",
+          "base": ["8112:art9.caput", "8112:art9.I", "8112:art9.II"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que forma de provimento é essa?",
+          "contexto": "Paulo foi demitido. Anos depois, a demissão é anulada e ele volta ao mesmo cargo.",
+          "opcoes": ["Reintegração", "Recondução", "Reversão", "Aproveitamento"],
+          "correta": 0,
+          "explicacao": "Reintegração é a volta de quem teve a demissão invalidada. Recondução, reversão e aproveitamento estão na mesma lista, mas são outras situações.",
+          "dica": "A demissão foi desfeita.",
+          "base": ["8112:art8.caput", "8112:art8.VIII"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["a quitação com as obrigações", "militares e trabalhistas"],
+          "errado": 1,
+          "correcoes": ["fiscais e eleitorais", "militares e eleitorais"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O inciso III exige \"a quitação com as obrigações militares e eleitorais\". Dívida trabalhista ou fiscal não está entre os requisitos.",
+          "dica": "Que obrigações o candidato precisa ter quitado?",
+          "base": ["8112:art5.III"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A Lei 8.112 reserva às pessoas com deficiência, no mínimo, 20% das vagas de cada concurso.",
+          "certo": false,
+          "explicacao": "O texto diz \"até 20% (vinte por cento) das vagas\". É limite máximo, e não mínimo.",
+          "dica": "No mínimo ou até?",
+          "base": ["8112:art5.p2"],
+          "armadilha": "Trocar \"até\" por \"no mínimo\"."
+        }
+      ]
+    },
+    {
+      "nome": "Posse e exercício",
+      "nuance": "Termo de posse, prazos de trinta e de quinze dias, procuração, declaração de bens e o que acontece se o prazo passar.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "A posse ocorrerá no prazo de ___ contados da publicação do ato de provimento",
+          "opcoes": ["trinta dias", "quinze dias", "sessenta dias"],
+          "correta": 0,
+          "explicacao": "São 30 dias para tomar posse, contados da publicação do ato de provimento.",
+          "dica": "O prazo da posse é o dobro do prazo do exercício.",
+          "base": ["8112:art13.p1"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "É de ___ o prazo para o servidor empossado em cargo público entrar em exercício, contados da data da posse",
+          "opcoes": ["trinta dias", "quinze dias", "cinco dias"],
+          "correta": 1,
+          "explicacao": "Depois da posse, o servidor tem 15 dias para entrar em exercício.",
+          "dica": "Esse prazo conta da posse, não da publicação.",
+          "base": ["8112:art15.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A posse poderá dar-se mediante procuração específica.",
+          "certo": true,
+          "explicacao": "É o § 3º do art. 13. Quem não pode comparecer pode tomar posse por procurador com poderes específicos.",
+          "dica": "Precisa ir pessoalmente?",
+          "base": ["8112:art13.p3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Há posse em todas as formas de provimento, inclusive na reintegração.",
+          "certo": false,
+          "explicacao": "O § 4º diz: \"Só haverá posse nos casos de provimento de cargo por nomeação\". Nas demais formas não há posse.",
+          "dica": "Qual forma de provimento tem posse?",
+          "base": ["8112:art13.p4"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que acontece com a nomeação?",
+          "contexto": "Rita foi nomeada, mas só procurou o órgão 40 dias depois da publicação do ato.",
+          "opcoes": [
+            "O ato de provimento é tornado sem efeito",
+            "Rita é exonerada",
+            "Rita é demitida",
+            "O prazo é prorrogado automaticamente"
+          ],
+          "correta": 0,
+          "explicacao": "Sem posse em 30 dias, o ato de provimento fica sem efeito. Não há exoneração porque Rita nunca chegou a ocupar o cargo.",
+          "dica": "Ela chegou a ser servidora?",
+          "base": ["8112:art13.p1", "8112:art13.p6"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que a lei prevê?",
+          "contexto": "Caio tomou posse, mas não entrou em exercício nos 15 dias seguintes.",
+          "opcoes": [
+            "O ato de nomeação fica sem efeito",
+            "Caio é exonerado do cargo",
+            "Caio é demitido",
+            "Caio é posto em disponibilidade"
+          ],
+          "correta": 1,
+          "explicacao": "Quem já tomou posse e não entra em exercício no prazo é exonerado. Sem efeito fica o ato de quem nem tomou posse.",
+          "dica": "Depois da posse, ele já é servidor.",
+          "base": ["8112:art15.p1", "8112:art15.p2"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "No ato da posse, o servidor apresenta:",
+          "opcoes": [
+            "Apenas o diploma de escolaridade",
+            "Certidão de antecedentes de todos os parentes",
+            "Declaração de bens e valores e declaração sobre exercer ou não outro cargo, emprego ou função pública",
+            "Declaração de imposto de renda dos últimos dez anos"
+          ],
+          "correta": 2,
+          "explicacao": "O § 5º pede duas declarações: a de bens e valores e a de acumulação de cargo, emprego ou função pública.",
+          "dica": "São duas declarações.",
+          "base": ["8112:art13.p5"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["Exercício é o efetivo desempenho", "das atribuições do cargo público", "ou do emprego privado"],
+          "errado": 2,
+          "correcoes": ["ou do mandato eletivo", "ou da função de confiança"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O caput diz: \"Exercício é o efetivo desempenho das atribuições do cargo público ou da função de confiança\".",
+          "dica": "Função de confiança também tem exercício.",
+          "base": ["8112:art15.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "As atribuições, os deveres, as responsabilidades e os direitos do termo de posse não podem ser alterados unilateralmente, ressalvados os atos de ofício previstos em lei.",
+          "certo": true,
+          "explicacao": "O termo de posse fixa as condições do cargo, e nenhuma das partes pode mudá-las sozinha, salvo os atos de ofício previstos em lei.",
+          "dica": "O órgão pode mudar o termo por conta própria?",
+          "base": ["8112:art13.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Estágio, vacância e exoneração",
+      "nuance": "Fatores avaliados no estágio, reprovação, formas de vacância e exoneração de cargo efetivo e de comissão.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É fator avaliado no estágio probatório? Arraste.",
+          "colunas": ["Está no art. 20", "Não está no art. 20"],
+          "itens": [
+            {
+              "texto": "Assiduidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Produtividade",
+              "coluna": 0
+            },
+            {
+              "texto": "Capacidade de iniciativa",
+              "coluna": 0
+            },
+            {
+              "texto": "Tempo de serviço anterior",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "São cinco fatores: assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade.",
+          "dica": "O estágio avalia o desempenho no cargo.",
+          "base": ["8112:art20.I", "8112:art20.II", "8112:art20.III", "8112:art20.IV", "8112:art20.V"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A exoneração de cargo em comissão pode se dar a juízo da autoridade competente, sem processo disciplinar.",
+          "certo": true,
+          "explicacao": "Cargo em comissão é de livre exoneração: sai a juízo da autoridade competente ou a pedido do próprio servidor.",
+          "dica": "Precisa de motivo formal para exonerar de cargo em comissão?",
+          "base": ["8112:art35.caput", "8112:art35.I"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "É forma de vacância do cargo? Arraste.",
+          "colunas": ["Vacância", "Não é vacância"],
+          "itens": [
+            {
+              "texto": "Exoneração",
+              "coluna": 0
+            },
+            {
+              "texto": "Aposentadoria",
+              "coluna": 0
+            },
+            {
+              "texto": "Posse em outro cargo inacumulável",
+              "coluna": 0
+            },
+            {
+              "texto": "Nomeação",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Vacância é o cargo ficar vago: exoneração, demissão, promoção, readaptação, aposentadoria, posse em cargo inacumulável e falecimento.",
+          "dica": "Nomeação ocupa o cargo.",
+          "base": [
+            "8112:art33.caput",
+            "8112:art33.I",
+            "8112:art33.II",
+            "8112:art33.III",
+            "8112:art33.VI",
+            "8112:art33.VII",
+            "8112:art33.VIII",
+            "8112:art33.IX"
+          ]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A demissão é uma das formas de vacância do cargo público.",
+          "certo": true,
+          "explicacao": "Está no art. 33, II. A demissão é penalidade e, ao mesmo tempo, deixa o cargo vago.",
+          "dica": "O cargo fica vago depois da demissão?",
+          "base": ["8112:art33.caput", "8112:art33.II"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Que formas aparecem tanto no provimento (art. 8º) quanto na vacância (art. 33)?",
+          "opcoes": [
+            "Promoção e readaptação",
+            "Nomeação e exoneração",
+            "Reintegração e demissão",
+            "Aposentadoria e reversão"
+          ],
+          "correta": 0,
+          "explicacao": "Promoção e readaptação ocupam um cargo e deixam outro vago ao mesmo tempo. Por isso estão nas duas listas.",
+          "dica": "O servidor sai de um cargo e entra em outro.",
+          "base": ["8112:art33.caput", "8112:art33.III", "8112:art33.VI"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Como ela deixa o cargo?",
+          "contexto": "Lia, em estágio probatório, não satisfez as condições do estágio. Ela não pediu para sair.",
+          "opcoes": ["Demissão", "Exoneração de ofício", "Exoneração a pedido", "Destituição de cargo em comissão"],
+          "correta": 1,
+          "explicacao": "A exoneração de ofício acontece quando não são satisfeitas as condições do estágio ou quando quem tomou posse não entra em exercício.",
+          "dica": "Reprovar no estágio não é infração disciplinar.",
+          "base": ["8112:art34.pu", "8112:art34.pu.I"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "A exoneração de cargo efetivo dar-se-á a pedido do servidor, ou ___",
+          "opcoes": ["por sindicância", "por decisão judicial", "de ofício"],
+          "correta": 2,
+          "explicacao": "São duas vias: a pedido do servidor ou de ofício, nos casos do parágrafo único.",
+          "dica": "A administração também pode tomar a iniciativa.",
+          "base": ["8112:art34.caput"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "O servidor não aprovado no estágio probatório será demitido",
+            "ou, se estável, reconduzido ao cargo anteriormente ocupado"
+          ],
+          "errado": 0,
+          "correcoes": [
+            "O servidor não aprovado no estágio probatório será suspenso",
+            "O servidor não aprovado no estágio probatório será exonerado"
+          ],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "Reprovação no estágio não é infração: o servidor é exonerado, e não demitido. Demissão é penalidade.",
+          "dica": "Reprovar no estágio é falta disciplinar?",
+          "base": ["8112:art20.p2"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 4,
+          "enunciado": "Segundo a Constituição, quando ele se torna estável?",
+          "contexto": "Marcos foi aprovado em concurso, nomeado para cargo de provimento efetivo e cumpre o período de avaliação no cargo.",
+          "opcoes": [
+            "Após três anos de efetivo exercício",
+            "Na data da posse",
+            "Assim que entra em exercício",
+            "Após um ano de efetivo exercício"
+          ],
+          "correta": 0,
+          "explicacao": "A Constituição fixa a estabilidade após três anos de efetivo exercício. É esse o prazo que vale.",
+          "dica": "Quem fixa esse prazo é a Constituição.",
+          "base": ["cf:art41.caput", "8112:art20.I"]
+        }
+      ]
+    },
+    {
+      "nome": "Remuneração, vantagens, férias e licenças",
+      "nuance": "Remuneração e vencimento, irredutibilidade, indenizações, gratificações e adicionais, férias e as licenças do art. 81.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Remuneração é o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei.",
+          "certo": true,
+          "explicacao": "É a definição do art. 41. Vencimento é a base; remuneração é a base mais as vantagens permanentes.",
+          "dica": "Remuneração e vencimento são a mesma coisa?",
+          "base": ["8112:art41.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "Nenhum servidor receberá remuneração inferior ao ___",
+          "opcoes": ["piso da categoria", "teto do Executivo", "salário mínimo"],
+          "correta": 2,
+          "explicacao": "O § 5º garante que a remuneração nunca fica abaixo do salário mínimo.",
+          "dica": "É o piso de todo trabalhador.",
+          "base": ["8112:art41.p5"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "É indenização ao servidor, pelo art. 51? Arraste.",
+          "colunas": ["Indenização", "Não é indenização"],
+          "itens": [
+            {
+              "texto": "Diárias",
+              "coluna": 0
+            },
+            {
+              "texto": "Ajuda de custo",
+              "coluna": 0
+            },
+            {
+              "texto": "Auxílio-moradia",
+              "coluna": 0
+            },
+            {
+              "texto": "Adicional noturno",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "As indenizações são quatro: ajuda de custo, diárias, transporte e auxílio-moradia. Adicionais são outra espécie de vantagem.",
+          "dica": "Indenização repõe um gasto.",
+          "base": [
+            "8112:art49.I",
+            "8112:art51.caput",
+            "8112:art51.I",
+            "8112:art51.II",
+            "8112:art51.III",
+            "8112:art51.IV"
+          ]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "As indenizações se incorporam ao vencimento para efeito de aposentadoria.",
+          "certo": false,
+          "explicacao": "O § 1º diz que as indenizações \"não se incorporam ao vencimento ou provento para qualquer efeito\".",
+          "dica": "Indenização vira salário?",
+          "base": ["8112:art49.p1"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "O servidor fará jus a trinta dias de férias, que podem ser acumuladas, até o máximo de ___",
+          "opcoes": ["dois períodos", "três períodos", "cinco períodos"],
+          "correta": 0,
+          "explicacao": "São 30 dias de férias por ano, que podem ser acumuladas até dois períodos se houver necessidade do serviço.",
+          "dica": "Quantos anos de férias podem ficar juntos?",
+          "base": ["8112:art77.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "Para o primeiro período aquisitivo de férias serão exigidos ___ meses de exercício",
+          "opcoes": ["6 (seis)", "12 (doze)", "24 (vinte e quatro)"],
+          "correta": 1,
+          "explicacao": "O primeiro período aquisitivo exige 12 meses de exercício. Depois disso, as férias seguem o ano civil.",
+          "dica": "É um ano.",
+          "base": ["8112:art77.p1"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "As férias poderão ser parceladas",
+            "em até duas etapas,",
+            "desde que assim requeridas pelo servidor"
+          ],
+          "errado": 1,
+          "correcoes": ["em até três etapas,", "em até cinco etapas,"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O § 3º permite parcelar as férias \"em até três etapas\", a pedido do servidor e no interesse da administração.",
+          "dica": "Quantas etapas a lei permite?",
+          "base": ["8112:art77.p3"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "É licença do art. 81? Arraste.",
+          "colunas": ["Licença do art. 81", "Não está no art. 81"],
+          "itens": [
+            {
+              "texto": "Para capacitação",
+              "coluna": 0
+            },
+            {
+              "texto": "Para atividade política",
+              "coluna": 0
+            },
+            {
+              "texto": "Para tratar de interesses particulares",
+              "coluna": 0
+            },
+            {
+              "texto": "Para concluir curso de idiomas no exterior",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "São sete licenças: doença em pessoa da família, afastamento do cônjuge, serviço militar, atividade política, capacitação, interesses particulares e mandato classista.",
+          "dica": "A lista é fechada.",
+          "base": [
+            "8112:art81.caput",
+            "8112:art81.I",
+            "8112:art81.II",
+            "8112:art81.III",
+            "8112:art81.IV",
+            "8112:art81.V",
+            "8112:art81.VI",
+            "8112:art81.VII"
+          ]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que a Lei 8.112 diz?",
+          "contexto": "Um órgão decide reduzir o vencimento de um cargo efetivo e as vantagens permanentes, para economizar.",
+          "opcoes": [
+            "A redução é válida, se feita por portaria",
+            "O vencimento do cargo efetivo, acrescido das vantagens de caráter permanente, é irredutível",
+            "A redução é válida, se for de até 10%",
+            "Só o vencimento é irredutível; as vantagens podem ser cortadas"
+          ],
+          "correta": 1,
+          "explicacao": "O § 3º protege o vencimento e as vantagens de caráter permanente: os dois juntos são irredutíveis.",
+          "dica": "O que o § 3º protege?",
+          "base": ["8112:art41.p3"]
+        }
+      ]
+    },
+    {
+      "nome": "Deveres, proibições e acumulação",
+      "nuance": "Deveres do art. 116, proibições do art. 117 e as regras de acumulação de cargos.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "Dever ou proibição? Arraste.",
+          "colunas": ["Dever (art. 116)", "Proibição (art. 117)"],
+          "itens": [
+            {
+              "texto": "Guardar sigilo sobre assunto da repartição",
+              "coluna": 0
+            },
+            {
+              "texto": "Ser assíduo e pontual ao serviço",
+              "coluna": 0
+            },
+            {
+              "texto": "Ausentar-se do serviço sem prévia autorização do chefe imediato",
+              "coluna": 1
+            },
+            {
+              "texto": "Praticar usura sob qualquer de suas formas",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 116 lista o que o servidor deve fazer; o art. 117, o que ele não pode fazer.",
+          "dica": "Leia se é algo a fazer ou a evitar.",
+          "base": [
+            "8112:art116.caput",
+            "8112:art116.I",
+            "8112:art116.VIII",
+            "8112:art116.X",
+            "8112:art117.caput",
+            "8112:art117.I",
+            "8112:art117.XIV"
+          ]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "cumprir as ordens superiores, exceto quando ___",
+          "opcoes": ["inconvenientes", "manifestamente ilegais", "verbais"],
+          "correta": 1,
+          "explicacao": "O servidor cumpre ordens, salvo as manifestamente ilegais. Ordem só inconveniente deve ser cumprida.",
+          "dica": "Qual ordem o servidor pode recusar?",
+          "base": ["8112:art116.IV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "É dever do servidor representar contra ilegalidade, omissão ou abuso de poder.",
+          "certo": true,
+          "explicacao": "É o inciso XII do art. 116. A representação segue pela via hierárquica, como diz o parágrafo único.",
+          "dica": "Ficar calado diante de abuso é opção?",
+          "base": ["8112:art116.XII"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "O que a Lei 8.112 diz?",
+          "contexto": "A chefe de uma divisão nomeia o irmão para uma função de confiança sob sua chefia imediata.",
+          "opcoes": [
+            "É permitido, se o irmão for servidor efetivo",
+            "É permitido, se ela comunicar ao órgão",
+            "Só é proibido para cônjuge",
+            "É proibido manter sob chefia imediata, em cargo ou função de confiança, parente até o segundo grau civil"
+          ],
+          "correta": 3,
+          "explicacao": "O art. 117, VIII, proíbe manter sob chefia imediata cônjuge, companheiro ou parente até o segundo grau civil. Irmão é parente de segundo grau.",
+          "dica": "Irmão é parente de que grau?",
+          "base": ["8112:art117.VIII"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "participar de gerência ou administração de sociedade privada,",
+            "personificada ou não personificada, exercer o comércio,",
+            "exceto na qualidade de sócio-gerente"
+          ],
+          "errado": 2,
+          "correcoes": [
+            "exceto na qualidade de acionista, cotista ou comanditário",
+            "exceto na qualidade de administrador"
+          ],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O servidor pode ter cotas ou ações, mas não pode gerenciar ou administrar a sociedade: a exceção é ser \"acionista, cotista ou comanditário\".",
+          "dica": "Ser dono de cotas é o mesmo que gerenciar?",
+          "base": ["8112:art117.X"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "receber propina, comissão, presente ou vantagem de qualquer espécie, ___",
+          "opcoes": ["fora do horário de trabalho", "em razão de suas atribuições", "acima de cem reais"],
+          "correta": 1,
+          "explicacao": "A proibição alcança qualquer vantagem recebida em razão das atribuições, sem valor mínimo.",
+          "dica": "O que liga o presente ao cargo?",
+          "base": ["8112:art117.XII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A acumulação de cargos, ainda que lícita, fica condicionada à comprovação da compatibilidade de horários.",
+          "certo": true,
+          "explicacao": "Mesmo nas acumulações que a Constituição permite, a Lei 8.112 exige comprovar que os horários são compatíveis.",
+          "dica": "Basta o cargo ser acumulável?",
+          "base": ["8112:art118.p2"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que proibição ele viola?",
+          "contexto": "Um servidor usa o carro oficial e um motorista do órgão para levar a família à praia no fim de semana.",
+          "opcoes": [
+            "Exercer o comércio",
+            "Praticar usura",
+            "Utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares",
+            "Recusar fé a documentos públicos"
+          ],
+          "correta": 2,
+          "explicacao": "O art. 117, XVI, proíbe usar pessoal ou recursos materiais da repartição em atividades particulares.",
+          "dica": "O carro e o motorista são da repartição.",
+          "base": ["8112:art117.XVI"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Atuar como procurador junto a repartições públicas é proibido, salvo:",
+          "opcoes": [
+            "Quando o servidor estiver de férias",
+            "Quando não houver pagamento",
+            "Em qualquer caso, se a chefia autorizar",
+            "Em benefícios previdenciários ou assistenciais de parentes até o segundo grau, cônjuge ou companheiro"
+          ],
+          "correta": 3,
+          "explicacao": "A exceção do inciso XI é estreita: benefícios previdenciários ou assistenciais de parentes até o segundo grau e de cônjuge ou companheiro.",
+          "dica": "A exceção é por quem e por qual assunto.",
+          "base": ["8112:art117.XI"]
+        }
+      ]
+    },
+    {
+      "nome": "Penalidades",
+      "nuance": "As seis penalidades, advertência, suspensão de até 90 dias, casos de demissão, cassação e destituição.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É penalidade disciplinar do art. 127? Arraste.",
+          "colunas": ["Está no art. 127", "Não está no art. 127"],
+          "itens": [
+            {
+              "texto": "Advertência",
+              "coluna": 0
+            },
+            {
+              "texto": "Cassação de aposentadoria ou disponibilidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Destituição de função comissionada",
+              "coluna": 0
+            },
+            {
+              "texto": "Multa de dez salários",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "São seis: advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e de função comissionada.",
+          "dica": "Multa não é penalidade autônoma.",
+          "base": [
+            "8112:art127.caput",
+            "8112:art127.I",
+            "8112:art127.II",
+            "8112:art127.III",
+            "8112:art127.IV",
+            "8112:art127.V",
+            "8112:art127.VI"
+          ]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "não podendo exceder de ___ dias",
+          "opcoes": ["30 (trinta)", "90 (noventa)", "60 (sessenta)"],
+          "correta": 1,
+          "explicacao": "A suspensão tem teto de 90 dias.",
+          "dica": "É o triplo de um mês.",
+          "base": ["8112:art130.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A advertência será aplicada por escrito.",
+          "certo": true,
+          "explicacao": "O art. 129 diz que a advertência \"será aplicada por escrito\". Não existe advertência verbal na Lei 8.112.",
+          "dica": "Como fica o registro?",
+          "base": ["8112:art129.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Que penalidade a Lei 8.112 prevê?",
+          "contexto": "Um servidor some do trabalho por mais de 30 dias seguidos, de propósito, sem dar notícia.",
+          "opcoes": [
+            "Advertência",
+            "Demissão por abandono de cargo",
+            "Suspensão de até 90 dias",
+            "Exoneração de ofício"
+          ],
+          "correta": 1,
+          "explicacao": "Abandono de cargo está entre os casos de demissão do art. 132.",
+          "dica": "Qual é o nome dessa conduta?",
+          "base": ["8112:art132.caput", "8112:art132.II"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Demissão ou advertência? Arraste.",
+          "colunas": ["Demissão", "Advertência"],
+          "itens": [
+            {
+              "texto": "Improbidade administrativa",
+              "coluna": 0
+            },
+            {
+              "texto": "Corrupção",
+              "coluna": 0
+            },
+            {
+              "texto": "Acumulação ilegal de cargos",
+              "coluna": 0
+            },
+            {
+              "texto": "Ausentar-se do serviço sem autorização do chefe",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Os casos graves do art. 132 levam à demissão. Ausentar-se sem autorização (art. 117, I) é punido com advertência.",
+          "dica": "Qual conduta é a mais leve?",
+          "base": [
+            "8112:art132.caput",
+            "8112:art132.IV",
+            "8112:art132.XI",
+            "8112:art132.XII",
+            "8112:art129.caput",
+            "8112:art117.I"
+          ]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "Será cassada a aposentadoria ou a disponibilidade do inativo",
+            "que houver praticado, na atividade,",
+            "falta punível com suspensão"
+          ],
+          "errado": 2,
+          "correcoes": ["falta punível com a demissão", "falta punível com advertência"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "A cassação de aposentadoria é para quem praticou, quando ativo, falta punível com demissão.",
+          "dica": "Cassar a aposentadoria é sanção grave.",
+          "base": ["8112:art134.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que penalidade se aplica?",
+          "contexto": "Ana ocupa só um cargo em comissão, sem cargo efetivo, e comete falta sujeita a suspensão.",
+          "opcoes": [
+            "Suspensão de até 90 dias",
+            "Advertência por escrito",
+            "Exoneração a pedido",
+            "Destituição de cargo em comissão"
+          ],
+          "correta": 3,
+          "explicacao": "Para quem ocupa cargo em comissão sem ser efetivo, faltas sujeitas a suspensão ou demissão levam à destituição do cargo em comissão.",
+          "dica": "Dá para suspender quem só tem cargo em comissão?",
+          "base": ["8112:art135.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 3,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "incompatibiliza o ex-servidor para nova investidura em cargo público federal, pelo prazo de ___ anos",
+          "opcoes": ["2 (dois)", "10 (dez)", "5 (cinco)"],
+          "correta": 2,
+          "explicacao": "A demissão ou destituição por valer-se do cargo ou atuar como procurador (art. 117, IX e XI) impede nova investidura federal por 5 anos.",
+          "dica": "É o mesmo prazo da prescrição da demissão.",
+          "base": ["8112:art137.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A suspensão é aplicada na reincidência das faltas punidas com advertência.",
+          "certo": true,
+          "explicacao": "O art. 130 aplica a suspensão à reincidência das faltas punidas com advertência e às proibições que não levam à demissão.",
+          "dica": "O que acontece com quem repete a falta?",
+          "base": ["8112:art130.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Sindicância, PAD e prescrição",
+      "nuance": "Dever de apurar, o que sai da sindicância, comissão do processo, prazos, afastamento cautelar e prescrição.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "O prazo para conclusão da sindicância não excederá ___ dias, podendo ser prorrogado por igual período",
+          "opcoes": ["30 (trinta)", "60 (sessenta)", "15 (quinze)"],
+          "correta": 0,
+          "explicacao": "A sindicância tem 30 dias, prorrogáveis por mais 30, a critério da autoridade superior.",
+          "dica": "É metade do prazo do processo disciplinar.",
+          "base": ["8112:art145.pu"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "O prazo para a conclusão do processo disciplinar não excederá ___ dias",
+          "opcoes": ["30 (trinta)", "60 (sessenta)", "120 (cento e vinte)"],
+          "correta": 1,
+          "explicacao": "O processo disciplinar tem 60 dias, contados da publicação do ato que constitui a comissão, prorrogáveis por igual prazo.",
+          "dica": "É o dobro do prazo da sindicância.",
+          "base": ["8112:art152.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Pode resultar da sindicância? Arraste.",
+          "colunas": ["Pode resultar", "Não pode resultar"],
+          "itens": [
+            {
+              "texto": "Arquivamento do processo",
+              "coluna": 0
+            },
+            {
+              "texto": "Advertência",
+              "coluna": 0
+            },
+            {
+              "texto": "Instauração de processo disciplinar",
+              "coluna": 0
+            },
+            {
+              "texto": "Demissão",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Da sindicância saem arquivamento, advertência ou suspensão de até 30 dias, ou a abertura de processo disciplinar. Demissão exige o processo.",
+          "dica": "A pena mais grave exige o processo completo.",
+          "base": ["8112:art145.caput", "8112:art145.I", "8112:art145.II", "8112:art145.III"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A autoridade que tiver ciência de irregularidade no serviço público pode escolher não apurá-la.",
+          "certo": false,
+          "explicacao": "O art. 143 diz que a autoridade \"é obrigada a promover a sua apuração imediata\". Não há escolha.",
+          "dica": "Apurar é faculdade ou dever?",
+          "base": ["8112:art143.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que medida a autoridade pode tomar?",
+          "contexto": "Durante um processo disciplinar, há risco de o servidor influir na apuração.",
+          "opcoes": [
+            "Afastá-lo sem remuneração até o fim do processo",
+            "Demiti-lo de forma cautelar",
+            "Suspendê-lo por 90 dias",
+            "Afastá-lo do exercício do cargo por até 60 dias, sem prejuízo da remuneração"
+          ],
+          "correta": 3,
+          "explicacao": "O afastamento cautelar é de até 60 dias, prorrogável por igual prazo, e o servidor continua recebendo.",
+          "dica": "Medida cautelar não é punição.",
+          "base": ["8112:art147.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "em ___ anos, quanto às infrações puníveis com demissão",
+          "opcoes": ["5 (cinco)", "2 (dois)", "10 (dez)"],
+          "correta": 0,
+          "explicacao": "A ação disciplinar prescreve em 5 anos para demissão, cassação e destituição; em 2 anos para suspensão; em 180 dias para advertência.",
+          "dica": "O prazo maior é para a pena maior.",
+          "base": ["8112:art142.I"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["O prazo de prescrição começa a correr", "da data em que o fato ocorreu"],
+          "errado": 1,
+          "correcoes": ["da data da instauração do processo", "da data em que o fato se tornou conhecido"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O § 1º manda contar \"da data em que o fato se tornou conhecido\". Um fato escondido por anos ainda pode ser punido.",
+          "dica": "Conta do fato ou do conhecimento dele?",
+          "base": ["8112:art142.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A abertura de sindicância ou a instauração de processo disciplinar interrompe a prescrição, até a decisão final.",
+          "certo": true,
+          "explicacao": "É o § 3º do art. 142. Interrompida a prescrição, o prazo volta a correr quando cessar a interrupção.",
+          "dica": "O que a abertura do processo faz com o prazo?",
+          "base": ["8112:art142.p3"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "O processo disciplinar é conduzido por comissão composta de:",
+          "opcoes": [
+            "Cinco servidores eleitos pelos colegas",
+            "Um servidor e dois advogados",
+            "Três servidores designados pela autoridade competente, que indica o presidente",
+            "Dois servidores e um representante do sindicato"
+          ],
+          "correta": 2,
+          "explicacao": "A comissão tem três servidores designados pela autoridade competente, que indica entre eles o presidente.",
+          "dica": "São três membros.",
+          "base": ["8112:art149.caput"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "O que acontece com cada um?",
+      "contexto": "Bia foi nomeada e não tomou posse no prazo. Edu tomou posse e não entrou em exercício no prazo.",
+      "opcoes": [
+        "Os dois são exonerados",
+        "Os dois têm o ato tornado sem efeito",
+        "Bia é exonerada; o ato de Edu fica sem efeito",
+        "O ato de Bia fica sem efeito; Edu é exonerado"
+      ],
+      "correta": 3,
+      "explicacao": "Sem posse, o ato de provimento fica sem efeito. Com posse e sem exercício, há exoneração, porque Edu já era servidor.",
+      "dica": "Quem chegou a ser servidor?",
+      "base": ["8112:art13.p6", "8112:art15.p2"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "O servidor reintegrado deve tomar posse novamente no cargo.",
+      "certo": false,
+      "explicacao": "Só há posse nos casos de provimento por nomeação. Reintegração é outra forma de provimento e não tem posse.",
+      "dica": "Posse é só para uma forma de provimento.",
+      "base": ["8112:art13.p4", "8112:art8.VIII"]
+    },
+    {
+      "tipo": "lacunaLei",
+      "nivel": 3,
+      "enunciado": "Complete com a palavra da Constituição.",
+      "texto": "em ___ anos, quanto à suspensão",
+      "opcoes": ["5 (cinco)", "2 (dois)", "3 (três)"],
+      "correta": 1,
+      "explicacao": "A prescrição é de 5 anos para demissão, 2 anos para suspensão e 180 dias para advertência.",
+      "dica": "Fica entre os 5 anos e os 180 dias.",
+      "base": ["8112:art142.II"]
+    },
+    {
+      "tipo": "lacunaLei",
+      "nivel": 3,
+      "enunciado": "Complete com a palavra da Constituição.",
+      "texto": "em ___ dias, quanto á advertência",
+      "opcoes": ["90 (noventa)", "365 (trezentos e sessenta e cinco)", "180 (cento e oitenta)"],
+      "correta": 2,
+      "explicacao": "A advertência prescreve em 180 dias, o prazo mais curto do art. 142.",
+      "dica": "Pena mais leve, prazo mais curto.",
+      "base": ["8112:art142.III"]
+    },
+    {
+      "tipo": "classificar",
+      "nivel": 4,
+      "enunciado": "Que penalidade cada proibição leva? Arraste.",
+      "colunas": ["Advertência", "Demissão"],
+      "itens": [
+        {
+          "texto": "Ausentar-se do serviço sem autorização",
+          "coluna": 0
+        },
+        {
+          "texto": "Promover manifestação de apreço no recinto da repartição",
+          "coluna": 0
+        },
+        {
+          "texto": "Valer-se do cargo para lograr proveito pessoal",
+          "coluna": 1
+        },
+        {
+          "texto": "Receber propina em razão das atribuições",
+          "coluna": 1
+        }
+      ],
+      "explicacao": "O art. 129 pune com advertência as proibições dos incisos I a VIII e XIX do art. 117. As dos incisos IX a XVI levam à demissão (art. 132, XIII).",
+      "dica": "Veja em que faixa de incisos do art. 117 cada uma está.",
+      "base": [
+        "8112:art129.caput",
+        "8112:art117.I",
+        "8112:art117.V",
+        "8112:art132.caput",
+        "8112:art132.XIII",
+        "8112:art117.IX",
+        "8112:art117.XII"
+      ]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 3,
+      "enunciado": "Qual é a penalidade prevista no art. 132?",
+      "contexto": "Um servidor acumula, de forma ilegal, dois cargos públicos.",
+      "opcoes": ["Advertência", "Suspensão de até 30 dias", "Demissão", "Nenhuma: basta escolher um dos cargos"],
+      "correta": 2,
+      "explicacao": "A acumulação ilegal de cargos, empregos ou funções públicas está entre os casos de demissão do art. 132.",
+      "dica": "Está na lista do art. 132.",
+      "base": ["8112:art118.caput", "8112:art118.p2", "8112:art132.XII"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 4,
+      "enunciado": "Da sindicância pode resultar, no máximo, a penalidade de:",
+      "opcoes": [
+        "Suspensão de até 90 dias",
+        "Demissão",
+        "Destituição de cargo em comissão",
+        "Suspensão de até 30 dias"
+      ],
+      "correta": 3,
+      "explicacao": "A sindicância aplica advertência ou suspensão de até 30 dias. Penas maiores exigem processo disciplinar.",
+      "dica": "O limite da sindicância é menor que o da suspensão.",
+      "base": ["8112:art145.II"]
+    },
+    {
+      "tipo": "certoErradoCorrige",
+      "nivel": 4,
+      "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+      "trechos": [
+        "O prazo para a conclusão do processo disciplinar não excederá 60 (sessenta) dias,",
+        "contados da data do fato,",
+        "admitida a sua prorrogação por igual prazo"
+      ],
+      "errado": 1,
+      "correcoes": [
+        "contados da data de publicação do ato que constituir a comissão,",
+        "contados da citação do acusado,"
+      ],
+      "correcao": 0,
+      "literal": true,
+      "explicacao": "O prazo de 60 dias conta \"da data de publicação do ato que constituir a comissão\".",
+      "dica": "Quando a comissão começa a trabalhar?",
+      "base": ["8112:art152.caput"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "As vantagens de caráter permanente são irredutíveis, mas as indenizações não se incorporam ao vencimento.",
+      "certo": true,
+      "explicacao": "O vencimento e as vantagens permanentes são irredutíveis (art. 41, § 3º); as indenizações não se incorporam para efeito nenhum (art. 49, § 1º).",
+      "dica": "Separe o que é permanente do que repõe gastos.",
+      "base": ["8112:art41.p3", "8112:art49.p1"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 3,
+      "enunciado": "O que a Lei 8.112 diz sobre essa ordem?",
+      "contexto": "O chefe manda um servidor assinar um documento com data falsa para cobrir um atraso.",
+      "opcoes": [
+        "Deve ser cumprida, porque vem de superior",
+        "Não precisa ser cumprida, porque é manifestamente ilegal",
+        "Deve ser cumprida e depois denunciada",
+        "Só pode ser recusada com autorização judicial"
+      ],
+      "correta": 1,
+      "explicacao": "O dever de cumprir ordens superiores tem uma exceção: as ordens manifestamente ilegais. Falsificar a data é ilegal à primeira vista.",
+      "dica": "A ilegalidade é evidente?",
+      "base": ["8112:art116.IV"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "As férias podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço.",
+      "certo": true,
+      "explicacao": "O art. 77 permite acumular até dois períodos quando há necessidade do serviço, ressalvada legislação específica.",
+      "dica": "Quem pede a acumulação, o servidor ou o serviço?",
+      "base": ["8112:art77.caput"]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+# 20. Mapa de Direito Administrativo
+
+> Que temas de Direito Administrativo entram na trilha, em que ordem e com que tipos de questão.
+> Mesmo papel dos docs 18 e 19. Feito com pesquisa da IA em 2026-12-09; **a incidência é estimativa** e precisa da conferência do fundador.
+> O texto das leis usado nas questões vem das páginas "norma atualizada" da Câmara dos Deputados ([Lei 8.112](https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html), atualizada até a Lei nº 14.509/2022; [Lei 8.429](https://www2.camara.leg.br/legin/fed/lei/1992/lei-8429-2-junho-1992-357452-normaatualizada-pl.html), até a Lei nº 15.269/2025) e fica em `src/conteudo/referencias/lei-8112.json` e `lei-8429.json`. A API do Senado só tem a ficha dessas leis.
+> Última atualização: 2026-12-09
+
+## 1. Fontes consultadas
+
+Como em Constitucional, não há ranking oficial: as análises vêm de cursinhos, cada uma cobre um cargo ou uma banca, e o que não tem fonte está marcado como **hipótese**.
+
+| #   | Fonte                                                                                                                                                           | O que traz                                                                                                                                                            |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| F1  | [Gran: Quebrando a banca, FCC, Direito Administrativo](https://blog.grancursosonline.com.br/?p=65050)                                                           | Nas provas da FCC, as normas básicas (Leis 8.112, 8.666, 9.784 e 8.429 e arts. 37 a 41 da CF) somam 51,37% das questões; jurisprudência recente quase não aparece     |
+| F2  | [Qconcursos: Direito Administrativo em concursos de tribunais](https://folha.qconcursos.com/n/direito-administrativo-pra-concursos-de-tribunais-o-que-mais-cai) | Nos tribunais: regime disciplinar da 8.112 (deveres, proibições, acumulação, penalidades) e processo disciplinar no edital típico; a 8.112 é o tema mais imprevisível |
+| F3  | [Estratégia: assuntos que mais aparecem em Direito Administrativo](https://cj.estrategia.com/portal/assuntos-mais-cobrados-direito-administrativo/)             | Licitações e contratos lideram; improbidade é "questão praticamente certa"                                                                                            |
+| F4  | [Estratégia: análise estatística, área judiciária](https://www.estrategiaconcursos.com.br/blog/analise-estatistica-area-judiciaria-servidores/amp/)             | Cebraspe em tribunais: responsabilidade civil do Estado (7,17%) e atos de improbidade, arts. 9º a 11 da Lei 8.429 (4,93%), entre os primeiros                         |
+| F5  | [Direção: 13 conteúdos mais cobrados em 2020](https://www.direcaoconcursos.com.br/artigos/direito-administrativo-13-conteudos-mais-cobrados-em-2020/)           | Licitações e atos administrativos no topo, com divisão por banca                                                                                                      |
+| F6  | [Qconcursos: concurso PF administrativo, disciplina mais cobrada](https://folha.qconcursos.com/n/concurso-pf-administrativo-disciplina-mais-cobrada)            | Na PF administrativa de 2021, Direito Administrativo foi a disciplina com mais questões; a Lei 8.112 aparece como o tópico com mais chance de cair                    |
+| F7  | [Estratégia: análise do edital da PRF, Direito Administrativo](https://www.estrategiaconcursos.com.br/blog/analise-do-edital-direito-administrativo-prf/amp/)   | Cebraspe na PRF 2018: licitação e organização administrativa foram os mais cobrados                                                                                   |
+| F8  | [Direção: Direito Administrativo para Técnico do INSS](https://www.direcaoconcursos.com.br/modulos/curso-administrativo-para-tecnico-inss)                      | O conteúdo usual do INSS inclui as Leis 8.112, 8.429 e 9.784; o programa oficial mais recente precisa ser conferido no edital                                         |
+
+## 2. Temas por carreira
+
+| Tema                                | Administrativo (INSS, ministérios) | Tribunais (TJs, TRTs, TREs) | Policial (PF, PRF, PC)  | Marca                                   |
+| ----------------------------------- | ---------------------------------- | --------------------------- | ----------------------- | --------------------------------------- |
+| Lei 8.112 (servidor federal)        | alta (F8)                          | alta (F1, F2)               | alta na PF (F6)         | dado; nos estados vale o estatuto local |
+| Improbidade (Lei 8.429)             | alta (F8)                          | alta (F1, F4)               | média                   | dado (tribunais), hipótese nas demais   |
+| Licitações e contratos (Lei 14.133) | alta                               | alta                        | alta (F7)               | dado (F3, F5, F7)                       |
+| Atos administrativos                | alta                               | alta                        | média                   | dado (F5), hipótese por carreira        |
+| Poderes administrativos             | média                              | média                       | alta (poder de polícia) | hipótese                                |
+| Processo administrativo (Lei 9.784) | alta (F8)                          | média (F1)                  | baixa                   | dado (INSS, FCC)                        |
+| Organização administrativa          | média                              | média                       | alta (F7)               | dado (PRF), hipótese nas demais         |
+| Responsabilidade civil do Estado    | média                              | alta (F4)                   | média                   | dado (Cebraspe, tribunais)              |
+| Controle da administração           | baixa                              | média                       | baixa                   | hipótese                                |
+
+## 3. Ordem dos módulos
+
+Critério: o que mais cai nas três carreiras e **pode ser conferido contra a letra da lei** vem primeiro (decisão do fundador, opção A). A doutrina vem depois, com uma regra de conferência própria.
+
+1. **Servidor público (Lei 8.112):** alto nas três carreiras, todo em letra de lei, e continua o módulo de Administração Pública de Constitucional.
+2. **Improbidade administrativa (Lei 8.429):** "questão certa" (F3), refeita pela Lei 14.230/2021: é onde a letra da lei mais pega quem estudou pelo texto antigo.
+3. **Licitações e contratos (Lei 14.133):** o tema mais cobrado no geral (F3, F5, F7). A API do Senado já entrega essa lei dispositivo por dispositivo.
+4. **Atos administrativos:** doutrina; precisa da regra de conferência própria.
+5. **Poderes administrativos.**
+6. **Processo administrativo (Lei 9.784).**
+7. **Organização administrativa.**
+8. **Responsabilidade civil do Estado** (base: CF, art. 37, § 6º, já na referência).
+9. **Controle da administração.**
+
+Pela incidência pura, licitações viria antes de improbidade. A ordem acima segue a escolha do fundador; a diferença está nas dúvidas.
+
+## 4. Os dois primeiros módulos
+
+As chaves têm o prefixo da lei (`8112:`, `8429:`, `cf:`), no formato de `src/conteudo/referencias/*.json`. Tipos: **lacuna de lei** para a letra exata (prazos, números), **certo ou errado** no estilo Cebraspe, **certo ou errado com correção** para a palavra trocada, **caso concreto** para aplicar a regra, **classificar** para separar listas parecidas. A grade de associação não entra: ela treina dedução a partir de pistas, e aqui não há o que deduzir.
+
+### Módulo 1: Servidor público (Lei 8.112), id `da-lei-8112`
+
+| Parte                                        | O que cobre                                                                                     | Dispositivos                                                                                                                            | Tipos principais                                           |
+| -------------------------------------------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| 1. Requisitos e provimento                   | Requisitos de investidura, reserva para pessoas com deficiência, formas de provimento, nomeação | `8112:art5.caput` a `art5.VI`, `art5.p2`, `art8.caput`, `art8.I`, `II`, `V` a `IX`, `art9.I`, `art9.II`                                 | classificar, lacuna de lei, certo ou errado                |
+| 2. Posse e exercício                         | Termo de posse, prazos de 30 e 15 dias, procuração, declaração de bens, ato sem efeito          | `8112:art13.caput`, `art13.p1`, `p3` a `p6`, `art15.caput`, `art15.p1`, `art15.p2`                                                      | lacuna de lei, caso concreto, certo ou errado com correção |
+| 3. Estágio, vacância e exoneração            | Fatores do estágio, reprovação, formas de vacância, exoneração de efetivo e de comissão         | `8112:art20.I` a `V`, `art20.p2`, `art33.caput` a `IX` (vigentes), `art34.caput`, `art34.pu.I`, `II`, `art35.I`, `II`; `cf:art41.caput` | classificar, caso concreto, certo ou errado                |
+| 4. Remuneração, vantagens, férias e licenças | Remuneração, irredutibilidade, vantagens e indenizações, férias, licenças                       | `8112:art41.caput`, `p3`, `p5`, `art49.I` a `III`, `p1`, `p2`, `art51.I` a `IV`, `art77.caput`, `p1`, `p3`, `art81.I` a `VII`           | classificar, lacuna de lei, certo ou errado                |
+| 5. Deveres, proibições e acumulação          | Deveres do art. 116, proibições do art. 117, acumulação                                         | `8112:art116.I` a `XII`, `art117.I` a `XIX`, `art118.caput`, `art118.p2`                                                                | classificar, certo ou errado com correção, caso concreto   |
+| 6. Penalidades                               | As seis penalidades, advertência, suspensão (90 dias), casos de demissão, cassação, destituição | `8112:art127.I` a `VI`, `art129.caput`, `art130.caput`, `art132.I` a `XIII`, `art134.caput`, `art135.caput`, `art137.caput`             | classificar, caso concreto, lacuna de lei                  |
+| 7. Sindicância, PAD e prescrição             | Dever de apurar, resultados da sindicância, comissão, prazos, afastamento cautelar, prescrição  | `8112:art142.I` a `III`, `p1`, `p3`, `art143.caput`, `art145.I` a `III`, `art145.pu`, `art147.caput`, `art149.caput`, `art152.caput`    | lacuna de lei, caso concreto, certo ou errado              |
+| Farol                                        | Mistura das sete partes, nível ≥ 3                                                              | as mesmas                                                                                                                               | todos                                                      |
+
+### Módulo 2: Improbidade administrativa (Lei 8.429), id `da-improbidade`
+
+| Parte                               | O que cobre                                                                     | Dispositivos                                                                                               | Tipos principais                                             |
+| ----------------------------------- | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| 1. O que é improbidade e o dolo     | Só condutas dolosas, o que é dolo, quem é agente público, o terceiro            | `8429:art1.caput`, `art1.p1` a `p3`, `art2.caput`, `art3.caput`                                            | certo ou errado com correção, lacuna de lei, certo ou errado |
+| 2. Enriquecimento ilícito (art. 9º) | O caput e as condutas típicas                                                   | `8429:art9.caput`, `art9.I` a `XII`                                                                        | caso concreto, classificar, lacuna de lei                    |
+| 3. Lesão ao erário (art. 10)        | Perda patrimonial efetiva e comprovada, condutas, formalidade sem perda         | `8429:art10.caput`, `art10.I` a `XX`, `art10.p1`, `art10.p2`                                               | caso concreto, classificar, certo ou errado                  |
+| 4. Princípios (art. 11)             | Rol de condutas, nepotismo, publicidade com promoção pessoal, lesividade        | `8429:art11.caput`, `art11.III` a `VIII`, `XI`, `XII`, `art11.p4`, `art11.p5`; `cf:art37.p1`               | classificar, caso concreto, certo ou errado com correção     |
+| 5. Sanções (art. 12)                | Sanções de cada espécie, prazos de suspensão, multa, execução só após trânsito  | `8429:art12.caput`, `art12.I` a `III`, `art12.p2`, `p5`, `p9`; `cf:art37.p4`                               | classificar, lacuna de lei, caso concreto                    |
+| 6. Independência e prescrição       | Sanção sem dano, contas aprovadas, prescrição de 8 anos, suspensão, interrupção | `8429:art21.caput`, `art21.I`, `II`, `art21.p3`, `art23.caput`, `art23.p1`, `art23.p4.I` a `V`, `art23.p5` | lacuna de lei, certo ou errado, caso concreto                |
+| Farol                               | Mistura das seis partes, nível ≥ 3                                              | as mesmas                                                                                                  | todos                                                        |
+
+## 5. Dúvidas para o fundador
+
+1. **Incidência:** os números da seção 2 são estimativas; vale conferir com provas recentes, como no doc 15.
+2. **Prazos superados na Lei 8.112:** o art. 20 ainda diz "24 (vinte e quatro) meses" de estágio, e o art. 21, estabilidade "ao completar 2 (dois) anos". Desde a EC 19/1998 a estabilidade é de três anos (CF, art. 41), e STF e STJ alinham o estágio a esse prazo. Os dois dispositivos ficam marcados como não usáveis em `DECISOES_CONHECIDAS`, e um teste reprova questão que ligue estabilidade a 24 meses ou a dois anos. Os incisos do art. 20 (fatores de avaliação) continuam usáveis.
+3. **Decisões do STF que a página da Câmara não marca** (lista escrita à mão em `src/conteudo/referencias/camara.ts`, a conferir e completar): na 8.429, ADI 7236 sobre o art. 1º, § 8º; o art. 12, §§ 1º e 10; o art. 17-B, § 3º; o art. 21, § 4º; o art. 23-C. Dispositivos com "Vide ADI" ou "declarado inconstitucional" na página (por exemplo o art. 17-B, caput, e o art. 137, parágrafo único, da 8.112) já saem marcados.
+4. **Retroatividade da Lei 14.230/2021** (STF, Tema 1199): o módulo segue o texto atual e não trata de casos anteriores à lei. Conferir se vale uma questão sobre isso.
+5. **Ordem:** licitações tem mais incidência que improbidade (seção 3). A ordem segue a escolha do fundador; trocar é mudar só o catálogo.
+6. **Estatutos estaduais e municipais:** a Lei 8.112 vale para servidores federais. Em concursos estaduais e municipais cai o estatuto local; o módulo diz isso no nome.
+7. **Diagnóstico:** não há questões de Administrativo no diagnóstico, então o convite "Descobrir meu ponto de partida" não aparece nessa trilha.

@@ -1,4 +1,6 @@
 import { moduloEmAndamento, type ProgressoDosModulos } from '@/estado/modulos';
+import { trilhaDeAdministrativo } from './administrativo';
+import { trilhaDeConstitucional } from './constitucional';
 import { trilhaDeRaciocinioLogico } from './raciocinio';
 import type { Modulo } from './tipos';
 import { trilhaDePortugues } from './trilha';
@@ -24,6 +26,18 @@ const catalogo: Materia[] = [
     nome: 'Raciocínio Lógico',
     nomeCurto: 'Raciocínio Lógico',
     modulos: trilhaDeRaciocinioLogico,
+  },
+  {
+    id: 'constitucional',
+    nome: 'Direito Constitucional',
+    nomeCurto: 'Constitucional',
+    modulos: trilhaDeConstitucional,
+  },
+  {
+    id: 'administrativo',
+    nome: 'Direito Administrativo',
+    nomeCurto: 'Administrativo',
+    modulos: trilhaDeAdministrativo,
   },
 ];
 
