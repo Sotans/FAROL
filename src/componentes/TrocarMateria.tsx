@@ -3,7 +3,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { materiaDoModulo, materias } from '@/conteudo/materias';
 import { useProgresso } from '@/estado/progresso';
 import { IconeMaterias } from '@/icones';
-import { resumoDaMateria } from '@/perfil/resumo';
+import { ondeParou, resumoDaMateria } from '@/perfil/resumo';
 import { haptico } from '@/servicos/haptico';
 import { cor, fonte, raio, tamanho } from '@/tema/tokens';
 
@@ -19,9 +19,8 @@ export function TrocarMateria({ aoEscolher }: { aoEscolher: () => void }) {
     <View style={estilos.lista}>
       {materias.map((m) => {
         const r = resumoDaMateria(m, modulos);
-        const situacao = `${r.acesos} de ${r.total} ${r.total === 1 ? 'farol aceso' : 'faróis acesos'}${
-          r.emRevisao ? ' · em revisão' : ''
-        }`;
+        const onde = ondeParou(m, modulos, modulo.id);
+        const farois = `${r.acesos} de ${r.total} ${r.total === 1 ? 'farol aceso' : 'faróis acesos'}`;
         const emUso = m.id === atual;
         return (
           <Pressable
@@ -33,14 +32,17 @@ export function TrocarMateria({ aoEscolher }: { aoEscolher: () => void }) {
             }}
             accessibilityRole="button"
             accessibilityState={{ selected: emUso }}
-            accessibilityLabel={`${m.nome}, ${situacao}`}
+            accessibilityLabel={`${m.nome}${emUso ? ', estudando agora' : ''}. ${onde}. ${farois}`}
             style={[estilos.item, emUso ? estilos.itemEmUso : null]}>
             <View style={estilos.icone}>
               <IconeMaterias tamanho={24} cor={emUso ? cor.mareClaro : cor.textoSuave} />
             </View>
             <View style={estilos.textos}>
-              <Text style={estilos.nome}>{m.nome}</Text>
-              <Text style={estilos.situacao}>{situacao}</Text>
+              <View style={estilos.linhaDoNome}>
+                <Text style={estilos.nome}>{m.nome}</Text>
+                {emUso ? <Text style={estilos.agora}>Estudando agora</Text> : null}
+              </View>
+              <Text style={estilos.situacao}>{onde}</Text>
             </View>
           </Pressable>
         );
@@ -56,6 +58,7 @@ const estilos = StyleSheet.create({
     alignItems: 'center',
     gap: 12,
     minHeight: 64,
+    paddingVertical: 10,
     paddingHorizontal: 12,
     borderRadius: raio.md,
     borderWidth: 1,
@@ -65,6 +68,8 @@ const estilos = StyleSheet.create({
   itemEmUso: { borderColor: cor.mare, backgroundColor: cor.selecionadaFundo },
   icone: { width: 44, alignItems: 'center' },
   textos: { flex: 1 },
+  linhaDoNome: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', columnGap: 8 },
+  agora: { fontFamily: fonte.textoSemi, fontSize: tamanho.xs, color: cor.mareClaro },
   nome: { fontFamily: fonte.tituloMedio, fontSize: tamanho.md, color: cor.texto },
   situacao: { fontFamily: fonte.texto, fontSize: tamanho.sm, color: cor.textoSuave },
 });

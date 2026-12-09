@@ -3,7 +3,7 @@ import { moduloCrase } from '@/conteudo/portugues/crase';
 import type { Modulo } from '@/conteudo/tipos';
 import { trilhaDePortugues } from '@/conteudo/trilha';
 import { totalDeNos } from '@/estado/modulos';
-import { conquistas, faroisAcesos, formatarNumero, resumoDaMateria } from '../resumo';
+import { conquistas, faroisAcesos, formatarNumero, ondeParou, resumoDaMateria } from '../resumo';
 
 const [primeiro, segundo] = trilhaDePortugues;
 
@@ -78,5 +78,33 @@ describe('resumoDaMateria', () => {
   it('conta o farol aceso da Crase', () => {
     const modulos = { [moduloCrase.id]: { concluidas: totalDeNos(moduloCrase), dominadas: [] } };
     expect(resumoDaMateria(portugues, modulos).acesos).toBe(1);
+  });
+});
+
+describe('ondeParou', () => {
+  const portugues = materias.find((m) => m.id === 'portugues')!;
+  const raciocinio = materias.find((m) => m.id === 'raciocinioLogico')!;
+  const [virgula, crase] = portugues.modulos;
+
+  it('sem progresso: a primeira parte do primeiro módulo', () => {
+    expect(ondeParou(raciocinio, {}, virgula.id)).toBe(
+      `${raciocinio.modulos[0].nome} · parte 1 de ${raciocinio.modulos[0].partes.length}`,
+    );
+  });
+
+  it('na matéria atual, o módulo aberto, mesmo que não seja o primeiro sem farol', () => {
+    const modulos = { [crase.id]: { concluidas: 2, dominadas: [] } };
+    expect(ondeParou(portugues, modulos, crase.id)).toBe(`${crase.nome} · parte 3 de ${crase.partes.length}`);
+  });
+
+  it('com todas as partes feitas e o farol apagado: falta o farol', () => {
+    const modulos = { [virgula.id]: { concluidas: virgula.partes.length, dominadas: [] } };
+    expect(ondeParou(portugues, modulos, virgula.id)).toBe(`${virgula.nome} · falta o farol`);
+  });
+
+  it('com o farol aceso no último módulo: farol aceso', () => {
+    const aceso = (m: Modulo) => ({ concluidas: totalDeNos(m), dominadas: [] });
+    const modulos = { [virgula.id]: aceso(virgula), [crase.id]: aceso(crase) };
+    expect(ondeParou(portugues, modulos, raciocinio.modulos[0].id)).toBe(`${crase.nome} · farol aceso`);
   });
 });

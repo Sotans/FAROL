@@ -9,6 +9,10 @@ export const rotuloMateria: Record<Materia, string> = {
   portugues: 'Português',
   constitucional: 'Direito Constitucional',
 };
+/** Se o diagnóstico tem questões da matéria. Na Trilha, o convite "Descobrir meu ponto de partida" só aparece nelas. */
+export function diagnosticoCobre(materia: string): boolean {
+  return Object.hasOwn(rotuloMateria, materia);
+}
 export const rotuloNivel: Record<Nivel, string> = {
   iniciante: 'Iniciante',
   intermediario: 'Intermediário',

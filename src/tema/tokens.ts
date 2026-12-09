@@ -34,6 +34,8 @@ export const cor = {
   luzContorno: 'rgba(255,200,87,0.4)',
   luzBrilho: 'rgba(255,200,87,0.32)',
   mareVeu: 'rgba(43,95,217,0.22)',
+  /** Sombra sobre a maré: fundo de controles dentro do banner, com texto branco legível (cerca de 6:1). */
+  mareSombra: 'rgba(15,27,45,0.32)',
 } as const;
 
 // Nomes registrados em useFonts (ver src/app/_layout.tsx).
