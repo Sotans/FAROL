@@ -1,4 +1,5 @@
 import { carregarRascunho } from './rascunho';
+import moduloAdministracaoPublicaRascunho from './rascunhos/dc-administracao-publica.json';
 import moduloDireitosIndividuaisRascunho from './rascunhos/dc-direitos-individuais.json';
 import type { Modulo } from './tipos';
 
@@ -9,4 +10,6 @@ import type { Modulo } from './tipos';
  */
 export const moduloDireitosIndividuais = carregarRascunho(moduloDireitosIndividuaisRascunho);
 
-export const trilhaDeConstitucional: readonly Modulo[] = [moduloDireitosIndividuais];
+export const moduloAdministracaoPublica = carregarRascunho(moduloAdministracaoPublicaRascunho);
+
+export const trilhaDeConstitucional: readonly Modulo[] = [moduloDireitosIndividuais, moduloAdministracaoPublica];

@@ -45,6 +45,13 @@ describe('catálogo de matérias', () => {
     expect(moduloAoTrocarDeMateria('pt-crase', 'constitucional', {})).toBe('dc-direitos-individuais');
   });
 
+  it('Constitucional tem os dois módulos do mapa, na ordem', () => {
+    expect(materias.find((m) => m.id === 'constitucional')!.modulos.map((m) => m.id)).toEqual([
+      'dc-direitos-individuais',
+      'dc-administracao-publica',
+    ]);
+  });
+
   it('módulo atual desconhecido, trocando para Português, cai no 1º módulo', () => {
     expect(moduloAoTrocarDeMateria('nao-existe', 'portugues', {})).toBe('pt-virgula');
   });

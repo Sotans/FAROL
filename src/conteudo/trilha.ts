@@ -18,4 +18,5 @@ export const modulosEmRevisao: ReadonlySet<string> = new Set([
   'rl-proposicoes',
   'rl-porcentagem',
   'dc-direitos-individuais',
+  'dc-administracao-publica',
 ]);
