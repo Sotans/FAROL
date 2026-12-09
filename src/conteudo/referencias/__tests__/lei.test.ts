@@ -48,6 +48,25 @@ describe('versaoVigente', () => {
   });
 });
 
+describe('versaoVigente com tipos combinados', () => {
+  it('marca decisão judicial quando o tipo vem junto com outro (art. 39, ADI 2135)', () => {
+    const versoes = [
+      { legislationDate: '1998-06-04', legislationType: 'Text_Change_Version', text: 'conselho de política' },
+      {
+        legislationDate: '2024-11-06',
+        legislationType: 'Text_Change_Version, Court_Decision_Version, Court_Decision_Version',
+        text: 'conselho de política, pela decisão',
+      },
+    ];
+    expect(versaoVigente(versoes).situacao).toBe('decisaoJudicial');
+  });
+
+  it('marca revogado quando o tipo vem junto com outro', () => {
+    const versoes = [{ legislationDate: '2019-11-12', legislationType: 'Repeal_Version, Court_Decision_Version' }];
+    expect(versaoVigente(versoes).situacao).toBe('revogado');
+  });
+});
+
 describe('limparTexto', () => {
   it('tira as notas de redação e o rodapé da página', () => {
     expect(

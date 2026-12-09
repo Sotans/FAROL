@@ -63,9 +63,11 @@ export function versaoVigente(versoes: Versao | Versao[]): { texto: string; situ
   const lista = Array.isArray(versoes) ? versoes : [versoes];
   const ultima = [...lista].sort((a, b) => a.legislationDate.localeCompare(b.legislationDate)).at(-1);
   if (!ultima) throw new Error('Dispositivo sem versões');
-  const situacao: Situacao = REVOGACAO.has(ultima.legislationType)
+  // O tipo pode vir combinado: "Text_Change_Version, Court_Decision_Version".
+  const tipos = ultima.legislationType.split(',').map((t) => t.trim());
+  const situacao: Situacao = tipos.some((t) => REVOGACAO.has(t))
     ? 'revogado'
-    : ultima.legislationType === 'Court_Decision_Version'
+    : tipos.includes('Court_Decision_Version')
       ? 'decisaoJudicial'
       : 'vigente';
   return { texto: limparTexto(ultima.text ?? ''), situacao, data: ultima.legislationDate };

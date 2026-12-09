@@ -17,9 +17,20 @@ const API = `https://normas.leg.br/api/public/normas?urn=${URN}&&tipo_documento=
 
 type No = { legislationIdentifier?: string; workExample?: Versao | Versao[]; hasPart?: No | No[] };
 
+/** "urn:…;1988!art5_cpt_inc11" ou "urn:…;1988@2004-12-08!art5_par3,emc-45-…" → "art5_par3". */
+function dispositivoDe(identificador: string | undefined): string | null {
+  if (!identificador?.includes('!')) return null;
+  return identificador.slice(identificador.indexOf('!') + 1).split(',')[0];
+}
+
 function indexar(no: No, indice: Map<string, No>): void {
-  const id = no.legislationIdentifier;
-  if (id?.includes('!') && no.workExample) indice.set(id.slice(id.indexOf('!') + 1), no);
+  if (no.workExample) {
+    const versoes = Array.isArray(no.workExample) ? no.workExample : [no.workExample];
+    const id =
+      dispositivoDe(no.legislationIdentifier) ??
+      dispositivoDe((versoes[0] as { legislationIdentifier?: string }).legislationIdentifier);
+    if (id && !indice.has(id)) indice.set(id, no);
+  }
   const filhos = no.hasPart === undefined ? [] : Array.isArray(no.hasPart) ? no.hasPart : [no.hasPart];
   for (const f of filhos) indexar(f, indice);
 }

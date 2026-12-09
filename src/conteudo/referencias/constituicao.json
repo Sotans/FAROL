@@ -7,12 +7,356 @@
       "texto": "Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:",
       "situacao": "vigente"
     },
+    "art5.I": {
+      "texto": "homens e mulheres são iguais em direitos e obrigações, nos termos desta <span xmlns=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988\">Constituição</span> ;",
+      "situacao": "vigente"
+    },
+    "art5.II": {
+      "texto": "ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;",
+      "situacao": "vigente"
+    },
+    "art5.III": {
+      "texto": "ninguém será submetido a tortura nem a tratamento desumano ou degradante;",
+      "situacao": "vigente"
+    },
+    "art5.IV": {
+      "texto": "é livre a manifestação do pensamento, sendo vedado o anonimato;",
+      "situacao": "vigente"
+    },
+    "art5.V": {
+      "texto": "é assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem;",
+      "situacao": "vigente"
+    },
+    "art5.VI": {
+      "texto": "é inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos cultos religiosos e garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias;",
+      "situacao": "vigente"
+    },
+    "art5.VIII": {
+      "texto": "ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa, fixada em lei;",
+      "situacao": "vigente"
+    },
+    "art5.IX": {
+      "texto": "é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença;",
+      "situacao": "vigente"
+    },
+    "art5.X": {
+      "texto": "são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação;",
+      "situacao": "vigente"
+    },
     "art5.XI": {
       "texto": "a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial;",
       "situacao": "vigente"
     },
+    "art5.XII": {
+      "texto": "é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal;",
+      "situacao": "vigente"
+    },
+    "art5.XIII": {
+      "texto": "é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer;",
+      "situacao": "vigente"
+    },
+    "art5.XV": {
+      "texto": "é livre a locomoção no território nacional em tempo de paz, podendo qualquer pessoa, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens;",
+      "situacao": "vigente"
+    },
+    "art5.XVI": {
+      "texto": "todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente;",
+      "situacao": "vigente"
+    },
+    "art5.XVII": {
+      "texto": "é plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar;",
+      "situacao": "vigente"
+    },
+    "art5.XVIII": {
+      "texto": "a criação de associações e, na forma da lei, a de cooperativas independem de autorização, sendo vedada a interferência estatal em seu funcionamento;",
+      "situacao": "vigente"
+    },
+    "art5.XIX": {
+      "texto": "as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado;",
+      "situacao": "vigente"
+    },
+    "art5.XX": {
+      "texto": "ninguém poderá ser compelido a associar-se ou a permanecer associado;",
+      "situacao": "vigente"
+    },
+    "art5.XXII": {
+      "texto": "é garantido o direito de propriedade;",
+      "situacao": "vigente"
+    },
+    "art5.XXIII": {
+      "texto": "a propriedade atenderá a sua função social;",
+      "situacao": "vigente"
+    },
+    "art5.XXIV": {
+      "texto": "a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta <span xmlns=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988\">Constituição</span> ;",
+      "situacao": "vigente"
+    },
+    "art5.XXV": {
+      "texto": "no caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano;",
+      "situacao": "vigente"
+    },
+    "art5.XXXIII": {
+      "texto": "todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado;",
+      "situacao": "vigente"
+    },
+    "art5.XXXIV": {
+      "texto": "são a todos assegurados, independentemente do pagamento de taxas:",
+      "situacao": "vigente"
+    },
+    "art5.XXXV": {
+      "texto": "a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito;",
+      "situacao": "vigente"
+    },
+    "art5.XXXVI": {
+      "texto": "a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada;",
+      "situacao": "vigente"
+    },
+    "art5.XXXVII": {
+      "texto": "não haverá juízo ou tribunal de exceção;",
+      "situacao": "vigente"
+    },
+    "art5.XXXIX": {
+      "texto": "não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal;",
+      "situacao": "vigente"
+    },
+    "art5.XL": {
+      "texto": "a lei penal não retroagirá, salvo para beneficiar o réu;",
+      "situacao": "vigente"
+    },
+    "art5.XLII": {
+      "texto": "a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei;",
+      "situacao": "decisaoJudicial"
+    },
+    "art5.XLIII": {
+      "texto": "a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem;",
+      "situacao": "vigente"
+    },
+    "art5.XLIV": {
+      "texto": "constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado democrático;",
+      "situacao": "vigente"
+    },
+    "art5.XLVII": {
+      "texto": "não haverá penas:",
+      "situacao": "vigente"
+    },
+    "art5.LIV": {
+      "texto": "ninguém será privado da liberdade ou de seus bens sem o devido processo legal;",
+      "situacao": "vigente"
+    },
+    "art5.LV": {
+      "texto": "aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e a ampla defesa, com os meios e recursos a ela inerentes;",
+      "situacao": "vigente"
+    },
+    "art5.LVI": {
+      "texto": "são inadmissíveis, no processo, as provas obtidas por meios ilícitos;",
+      "situacao": "vigente"
+    },
+    "art5.LVII": {
+      "texto": "ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;",
+      "situacao": "vigente"
+    },
+    "art5.LXI": {
+      "texto": "ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei;",
+      "situacao": "vigente"
+    },
+    "art5.LXIII": {
+      "texto": "o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;",
+      "situacao": "vigente"
+    },
+    "art5.LXVIII": {
+      "texto": "conceder-se-á habeas corpus sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;",
+      "situacao": "vigente"
+    },
+    "art5.LXIX": {
+      "texto": "conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do poder público;",
+      "situacao": "vigente"
+    },
+    "art5.LXX": {
+      "texto": "o mandado de segurança coletivo pode ser impetrado por:",
+      "situacao": "vigente"
+    },
+    "art5.LXXI": {
+      "texto": "conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;",
+      "situacao": "vigente"
+    },
+    "art5.LXXII": {
+      "texto": "conceder-se-á habeas data:",
+      "situacao": "vigente"
+    },
+    "art5.LXXIII": {
+      "texto": "qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;",
+      "situacao": "vigente"
+    },
+    "art5.p1": {
+      "texto": "As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.",
+      "situacao": "vigente"
+    },
+    "art5.p2": {
+      "texto": "Os direitos e garantias expressos nesta <span xmlns=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988\">Constituição</span> não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.",
+      "situacao": "vigente"
+    },
+    "art5.p3": {
+      "texto": "Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais.",
+      "situacao": "vigente"
+    },
     "art37.caput": {
       "texto": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, ao seguinte:",
+      "situacao": "vigente"
+    },
+    "art37.I": {
+      "texto": "os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei;",
+      "situacao": "vigente"
+    },
+    "art37.II": {
+      "texto": "a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração;",
+      "situacao": "vigente"
+    },
+    "art37.III": {
+      "texto": "o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período;",
+      "situacao": "vigente"
+    },
+    "art37.IV": {
+      "texto": "durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira;",
+      "situacao": "vigente"
+    },
+    "art37.V": {
+      "texto": "as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento;",
+      "situacao": "vigente"
+    },
+    "art37.VI": {
+      "texto": "é garantido ao servidor público civil o direito à livre associação sindical;",
+      "situacao": "vigente"
+    },
+    "art37.VII": {
+      "texto": "o direito de greve será exercido nos termos e nos limites definidos em lei específica;",
+      "situacao": "vigente"
+    },
+    "art37.VIII": {
+      "texto": "a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão;",
+      "situacao": "vigente"
+    },
+    "art37.IX": {
+      "texto": "a lei estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público;",
+      "situacao": "vigente"
+    },
+    "art37.X": {
+      "texto": "a remuneração dos servidores públicos e o subsídio de que trata o § 4º do art. 39 somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices;",
+      "situacao": "vigente"
+    },
+    "art37.XI": {
+      "texto": "a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, dos detentores de mandato eletivo e dos demais agentes políticos e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, aplicando-se como limite, nos Municípios, o subsídio do Prefeito, e nos Estados e no Distrito Federal, o subsídio mensal do Governador no âmbito do Poder Executivo, o subsídio dos Deputados Estaduais e Distritais no âmbito do Poder Legislativo e o subsídio dos Desembargadores do Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, no âmbito do Poder Judiciário, aplicável este limite aos membros do Ministério Público, aos Procuradores e aos Defensores Públicos;",
+      "situacao": "decisaoJudicial"
+    },
+    "art37.XIII": {
+      "texto": "é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público;",
+      "situacao": "vigente"
+    },
+    "art37.XV": {
+      "texto": "o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, ressalvado o disposto nos incisos XI e XIV deste artigo e nos arts. 39, § 4º, 150, II, 153, III, e 153, § 2º, I;",
+      "situacao": "vigente"
+    },
+    "art37.XVI": {
+      "texto": "é vedada a acumulação remunerada de cargos públicos, exceto, quando houver compatibilidade de horários, observado em qualquer caso o disposto no inciso XI:",
+      "situacao": "vigente"
+    },
+    "art37.XVI.a": {
+      "texto": "a de dois cargos de professor;",
+      "situacao": "vigente"
+    },
+    "art37.XVI.b": {
+      "texto": "a de um cargo de professor com outro de qualquer natureza;",
+      "situacao": "vigente"
+    },
+    "art37.XVI.c": {
+      "texto": "a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas;",
+      "situacao": "vigente"
+    },
+    "art37.XVII": {
+      "texto": "a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo poder público;",
+      "situacao": "vigente"
+    },
+    "art37.XIX": {
+      "texto": "somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação;",
+      "situacao": "vigente"
+    },
+    "art37.XX": {
+      "texto": "depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no <span xmlns:lx=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988!art37_cpt_inc19\">inciso anterior</span>, assim como a participação de qualquer delas em empresa privada;",
+      "situacao": "vigente"
+    },
+    "art37.XXI": {
+      "texto": "ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações;",
+      "situacao": "vigente"
+    },
+    "art37.p1": {
+      "texto": "A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.",
+      "situacao": "vigente"
+    },
+    "art37.p2": {
+      "texto": "A não-observância do disposto nos <span xmlns:lx=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988!art37_cpt_inc2\">incisos II</span> e <span xmlns:lx=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988!art37_cpt_inc3\">III</span> implicará a nulidade do ato e a punição da autoridade responsável, nos termos da lei.",
+      "situacao": "vigente"
+    },
+    "art37.p4": {
+      "texto": "Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.",
+      "situacao": "vigente"
+    },
+    "art37.p5": {
+      "texto": "A lei estabelecerá os prazos de prescrição para ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento.",
+      "situacao": "vigente"
+    },
+    "art37.p6": {
+      "texto": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.",
+      "situacao": "vigente"
+    },
+    "art38.caput": {
+      "texto": "Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições:",
+      "situacao": "vigente"
+    },
+    "art38.I": {
+      "texto": "tratando-se de mandato eletivo federal, estadual ou distrital, ficará afastado de seu cargo, emprego ou função;",
+      "situacao": "vigente"
+    },
+    "art38.II": {
+      "texto": "investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração;",
+      "situacao": "vigente"
+    },
+    "art38.III": {
+      "texto": "investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do <span xmlns:lx=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988!art38_cpt_inc2\">inciso anterior</span>;",
+      "situacao": "vigente"
+    },
+    "art39.caput": {
+      "texto": "A União, os Estados, o Distrito Federal e os Municípios instituirão conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes.",
+      "situacao": "decisaoJudicial"
+    },
+    "art41.caput": {
+      "texto": "São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.",
+      "situacao": "vigente"
+    },
+    "art41.p1": {
+      "texto": "O servidor público estável só perderá o cargo:",
+      "situacao": "vigente"
+    },
+    "art41.p1.I": {
+      "texto": "em virtude de sentença judicial transitada em julgado;",
+      "situacao": "vigente"
+    },
+    "art41.p1.II": {
+      "texto": "mediante processo administrativo em que lhe seja assegurada ampla defesa;",
+      "situacao": "vigente"
+    },
+    "art41.p1.III": {
+      "texto": "mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.",
+      "situacao": "vigente"
+    },
+    "art41.p2": {
+      "texto": "Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço.",
+      "situacao": "vigente"
+    },
+    "art41.p3": {
+      "texto": "Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.",
+      "situacao": "vigente"
+    },
+    "art41.p4": {
+      "texto": "Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.",
       "situacao": "vigente"
     }
   }
