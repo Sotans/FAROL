@@ -1,0 +1,928 @@
+{
+  "id": "rl-porcentagem",
+  "materia": "raciocinioLogico",
+  "nome": "Porcentagem, razão e proporção",
+  "incidencia": 0.15,
+  "banca": "Cebraspe, FGV, FCC e Vunesp",
+  "fontes": [
+    "docs/18-mapa-raciocinio-logico.md, seção 1 (F3 a F5)"
+  ],
+  "duvidas": [
+    "Notação decimal com vírgula e milhar com ponto, como nas provas.",
+    "Na proporção, a tela mostra a/b = c/x; na inversa, a pessoa precisa inverter uma razão antes de montar. Conferir se isso fica claro para quem ainda não domina.",
+    "Farol 7 (servidores que saem no meio) é nível 5: conferir se não é difícil demais para o farol."
+  ],
+  "partes": [
+    {
+      "nome": "Porcentagem como fração",
+      "nuance": "x% é x partes de 100: 25% = 1/4, 10% = 1/10.",
+      "questoes": [
+        {
+          "tipo": "ligarPares",
+          "nivel": 1,
+          "enunciado": "Ligue cada porcentagem à fração de mesmo valor.",
+          "pares": [
+            [
+              "50%",
+              "1/2"
+            ],
+            [
+              "25%",
+              "1/4"
+            ],
+            [
+              "10%",
+              "1/10"
+            ],
+            [
+              "20%",
+              "1/5"
+            ],
+            [
+              "75%",
+              "3/4"
+            ]
+          ],
+          "explicacao": "Porcentagem é fração de denominador 100: 25% = 25/100 = 1/4; 20% = 20/100 = 1/5.",
+          "dica": "Escreva cada uma sobre 100 e simplifique."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 1,
+          "enunciado": "Quanto é 10% de 350? Arraste o marcador até a resposta.",
+          "min": 0,
+          "max": 100,
+          "passo": 5,
+          "correta": 35,
+          "explicacao": "10% é a décima parte: 350 ÷ 10 = 35.",
+          "dica": "Para achar 10%, divida por 10."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Quanto é 25% de 240?",
+          "opcoes": [
+            "48",
+            "60",
+            "96"
+          ],
+          "correta": 1,
+          "explicacao": "25% é um quarto: 240 ÷ 4 = 60.",
+          "dica": "25% = 1/4."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "20% de 50 é igual a 50% de 20.",
+          "certo": true,
+          "explicacao": "20% de 50 = 10 e 50% de 20 = 10. A ordem dos fatores não muda o produto.",
+          "dica": "Calcule os dois lados."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 2,
+          "enunciado": "Uma turma tem 40 candidatos e 30% foram aprovados. Arraste até o número de aprovados.",
+          "min": 0,
+          "max": 40,
+          "passo": 1,
+          "correta": 12,
+          "explicacao": "30% de 40 = 0,3 × 40 = 12.",
+          "dica": "Ache 10% (4) e multiplique por 3."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Em um concurso, 18 dos 120 inscritos faltaram. Que porcentagem faltou?",
+          "opcoes": [
+            "12%",
+            "15%",
+            "18%"
+          ],
+          "correta": 1,
+          "explicacao": "18 ÷ 120 = 0,15 = 15%.",
+          "dica": "Divida a parte pelo todo.",
+          "armadilha": "Achar que 18 faltosos são 18%."
+        },
+        {
+          "tipo": "completar",
+          "nivel": 3,
+          "enunciado": "Complete: 3/5 corresponde a ___ .",
+          "opcoes": [
+            "35%",
+            "60%",
+            "53%"
+          ],
+          "correta": 1,
+          "explicacao": "3/5 = 0,6 = 60%. Outra forma: 1/5 = 20%, então 3/5 = 60%.",
+          "dica": "Quanto vale 1/5 em porcentagem?",
+          "armadilha": "Juntar os algarismos (3 e 5) e formar 35%."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 3,
+          "enunciado": "Quanto é 15% de 80? Arraste o marcador até a resposta.",
+          "min": 0,
+          "max": 30,
+          "passo": 1,
+          "correta": 12,
+          "explicacao": "10% de 80 = 8 e 5% = 4. Logo, 15% = 12.",
+          "dica": "15% = 10% + 5%."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 4,
+          "afirmacao": "Se 30% de um número é 45, então o número é 150.",
+          "certo": true,
+          "explicacao": "0,3 × N = 45, então N = 45 ÷ 0,3 = 150.",
+          "dica": "Se 30% é 45, quanto é 10%?"
+        }
+      ]
+    },
+    {
+      "nome": "Aumento e desconto com o fator",
+      "nuance": "Aumento de x%: multiplique por (1 + x/100). Desconto: por (1 − x/100).",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Aumentar um valor em 20% é o mesmo que multiplicá-lo por 1,2.",
+          "certo": true,
+          "explicacao": "O valor inteiro (1) mais 20% (0,2) dá o fator 1,2.",
+          "dica": "100% + 20% = 120%."
+        },
+        {
+          "tipo": "completar",
+          "nivel": 2,
+          "enunciado": "Complete: dar 15% de desconto é multiplicar o preço por ___ .",
+          "opcoes": [
+            "0,15",
+            "0,85",
+            "1,15"
+          ],
+          "correta": 1,
+          "explicacao": "Com 15% de desconto, paga-se 85% do preço: fator 0,85.",
+          "dica": "Quanto do preço sobra?",
+          "armadilha": "Usar 0,15, que é só o desconto."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 2,
+          "enunciado": "Um salário de R$ 2.000 teve aumento de 10%. Arraste até o novo salário.",
+          "min": 2000,
+          "max": 2400,
+          "passo": 20,
+          "correta": 2200,
+          "explicacao": "2.000 × 1,1 = 2.200.",
+          "dica": "10% de 2.000 é 200.",
+          "inicial": 2300,
+          "prefixo": "R$ "
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Qual fator corresponde a um aumento de 35%?",
+          "opcoes": [
+            "0,35",
+            "1,35",
+            "3,5"
+          ],
+          "correta": 1,
+          "explicacao": "1 + 0,35 = 1,35.",
+          "dica": "Some o aumento ao valor inteiro."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 3,
+          "enunciado": "Uma passagem de R$ 250 está com 12% de desconto. Arraste até o preço final.",
+          "min": 200,
+          "max": 260,
+          "passo": 2,
+          "correta": 220,
+          "explicacao": "Fator 0,88: 250 × 0,88 = 220.",
+          "dica": "12% de 250 são 30.",
+          "prefixo": "R$ "
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Um produto passou de R$ 80 para R$ 100. De quanto foi o aumento?",
+          "opcoes": [
+            "20%",
+            "25%",
+            "80%"
+          ],
+          "correta": 1,
+          "explicacao": "Subiu 20 sobre o preço antigo, 80: 20 ÷ 80 = 25%.",
+          "dica": "A base é o valor de antes.",
+          "armadilha": "Dividir por 100 (o valor novo) e achar 20%."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Se um preço caiu de R$ 100 para R$ 80, a queda foi de 20%.",
+          "certo": true,
+          "explicacao": "Caiu 20 sobre a base de 100: 20%.",
+          "dica": "A base é o valor de antes."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Depois de um desconto de 20%, um livro custa R$ 64. Qual era o preço original?",
+          "opcoes": [
+            "R$ 76,80",
+            "R$ 80,00",
+            "R$ 84,00"
+          ],
+          "correta": 1,
+          "explicacao": "64 é 80% do original: 64 ÷ 0,8 = 80.",
+          "dica": "R$ 64 corresponde a quantos por cento do preço original?",
+          "armadilha": "Somar 20% a 64 (dá 76,80)."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 4,
+          "enunciado": "A inscrição de um concurso subiu 25% e passou a custar R$ 150. Arraste até o valor antigo.",
+          "min": 100,
+          "max": 150,
+          "passo": 5,
+          "correta": 120,
+          "explicacao": "150 é 125% do antigo: 150 ÷ 1,25 = 120.",
+          "dica": "Divida pelo fator do aumento.",
+          "armadilha": "Tirar 25% de 150 (dá 112,50).",
+          "prefixo": "R$ "
+        }
+      ]
+    },
+    {
+      "nome": "Aumentos e descontos sucessivos",
+      "nuance": "Fatores se multiplicam: +10% e −10% não se anulam.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Para aplicar dois aumentos seguidos, multiplicam-se os fatores.",
+          "certo": true,
+          "explicacao": "O segundo aumento incide sobre o valor já aumentado: multiplica-se um fator pelo outro.",
+          "dica": "O segundo aumento é sobre qual valor?"
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Dois aumentos seguidos de 10% correspondem a multiplicar o valor por:",
+          "opcoes": [
+            "1,2",
+            "1,21",
+            "1,1"
+          ],
+          "correta": 1,
+          "explicacao": "1,1 × 1,1 = 1,21: aumento total de 21%.",
+          "dica": "Multiplique os fatores.",
+          "armadilha": "Somar as porcentagens (20%)."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Um aumento de 10% seguido de um desconto de 10% faz o preço voltar ao valor inicial.",
+          "certo": false,
+          "explicacao": "1,1 × 0,9 = 0,99: o preço fica 1% menor.",
+          "dica": "O desconto é calculado sobre qual valor?",
+          "armadilha": "Achar que +10% e −10% se anulam."
+        },
+        {
+          "tipo": "passoAPasso",
+          "nivel": 3,
+          "enunciado": "Um preço de R$ 200 subiu 10% e depois caiu 10%. Complete o passo que falta.",
+          "passos": [
+            "Comece com 200.",
+            "Aumento de 10%: 200 → 220.",
+            "Queda de 10% sobre 220: 220 → ___"
+          ],
+          "opcoes": [
+            "200",
+            "198",
+            "202"
+          ],
+          "correta": 1,
+          "resultados": [
+            "Total: ficou igual.",
+            "Total: queda de 1%.",
+            "Total: alta de 1%."
+          ],
+          "explicacao": "10% de 220 são 22. 220 − 22 = 198: no total, queda de 1%.",
+          "dica": "A queda é calculada sobre 220."
+        },
+        {
+          "tipo": "passoAPasso",
+          "nivel": 3,
+          "enunciado": "Uma ação de R$ 50 caiu 20% e depois subiu 20%. Complete o passo que falta.",
+          "passos": [
+            "Comece com 50.",
+            "Queda de 20%: 50 → 40.",
+            "Alta de 20% sobre 40: 40 → ___"
+          ],
+          "opcoes": [
+            "50",
+            "48",
+            "52"
+          ],
+          "correta": 1,
+          "resultados": [
+            "Total: ficou igual.",
+            "Total: queda de 4%.",
+            "Total: alta de 4%."
+          ],
+          "explicacao": "20% de 40 são 8. 40 + 8 = 48: no total, queda de 4%.",
+          "dica": "A alta é calculada sobre 40."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Um aluguel subiu 20% em um ano e 10% no outro. Qual foi o aumento total?",
+          "opcoes": [
+            "30%",
+            "32%",
+            "22%"
+          ],
+          "correta": 1,
+          "explicacao": "1,2 × 1,1 = 1,32: aumento total de 32%.",
+          "dica": "Multiplique os fatores.",
+          "armadilha": "Somar 20% + 10%."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Dois descontos seguidos de 50% zeram o preço.",
+          "certo": false,
+          "explicacao": "0,5 × 0,5 = 0,25: sobra um quarto do preço (desconto total de 75%).",
+          "dica": "O segundo desconto é sobre metade do preço."
+        },
+        {
+          "tipo": "passoAPasso",
+          "nivel": 4,
+          "enunciado": "R$ 1.000 rendem 10% ao mês, com juros sobre juros, por 2 meses. Complete o passo que falta.",
+          "passos": [
+            "Comece com 1.000.",
+            "1º mês: 1.000 → 1.100.",
+            "2º mês: 10% sobre 1.100 → ___"
+          ],
+          "opcoes": [
+            "1.200",
+            "1.210",
+            "1.110"
+          ],
+          "correta": 1,
+          "resultados": [
+            "Total: 20% de rendimento.",
+            "Total: 21% de rendimento.",
+            "Total: 11% de rendimento."
+          ],
+          "explicacao": "10% de 1.100 são 110. 1.100 + 110 = 1.210: rendimento de 21%.",
+          "dica": "Os juros do 2º mês são sobre 1.100.",
+          "armadilha": "Calcular os juros sempre sobre 1.000 (juros simples)."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 4,
+          "enunciado": "Depois de um aumento de 25%, que desconto faz o preço voltar ao original?",
+          "opcoes": [
+            "25%",
+            "20%",
+            "15%"
+          ],
+          "correta": 1,
+          "explicacao": "1 ÷ 1,25 = 0,8: é preciso pagar 80%, um desconto de 20%.",
+          "dica": "Qual fator desfaz o 1,25?",
+          "armadilha": "Achar que basta tirar os mesmos 25%."
+        }
+      ]
+    },
+    {
+      "nome": "Razão e escala",
+      "nuance": "Razão compara duas grandezas; escala compara o desenho com o real.",
+      "questoes": [
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Numa sala há 12 homens e 18 mulheres. Qual a razão entre homens e mulheres?",
+          "opcoes": [
+            "2/3",
+            "3/2",
+            "12/30"
+          ],
+          "correta": 0,
+          "explicacao": "12/18 = 2/3. A ordem importa: homens primeiro.",
+          "dica": "Homens em cima, mulheres embaixo.",
+          "armadilha": "Inverter a ordem pedida."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A razão 6/8 é igual a 3/4.",
+          "certo": true,
+          "explicacao": "Dividindo os dois termos por 2: 6/8 = 3/4.",
+          "dica": "Simplifique."
+        },
+        {
+          "tipo": "completar",
+          "nivel": 2,
+          "enunciado": "Complete: num mapa de escala 1:1.000, 1 cm representa ___ .",
+          "opcoes": [
+            "1 m",
+            "10 m",
+            "100 m"
+          ],
+          "correta": 1,
+          "explicacao": "1 cm no mapa é 1.000 cm reais, ou seja, 10 m.",
+          "dica": "1 m = 100 cm."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 2,
+          "enunciado": "Numa repartição, a razão entre técnicos e analistas é de 3 para 2. Há 12 analistas. Arraste até o número de técnicos.",
+          "min": 0,
+          "max": 30,
+          "passo": 1,
+          "correta": 18,
+          "explicacao": "3/2 = T/12, então T = 12 × 3 ÷ 2 = 18.",
+          "dica": "Para cada 2 analistas há 3 técnicos."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Um mapa tem escala 1:50.000. Uma distância de 4 cm no mapa corresponde a:",
+          "opcoes": [
+            "2 km",
+            "20 km",
+            "200 m"
+          ],
+          "correta": 0,
+          "explicacao": "4 × 50.000 = 200.000 cm = 2.000 m = 2 km.",
+          "dica": "1 km = 100.000 cm.",
+          "armadilha": "Errar a conversão de cm para km."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 3,
+          "enunciado": "Uma turma de 35 alunos tem 3 meninas para cada 4 meninos. Arraste até o número de meninas.",
+          "min": 0,
+          "max": 35,
+          "passo": 1,
+          "correta": 15,
+          "explicacao": "São 7 partes (3 + 4). Cada parte vale 35 ÷ 7 = 5. Meninas: 3 × 5 = 15.",
+          "dica": "Some as partes da razão.",
+          "armadilha": "Fazer 35 × 3 ÷ 4."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Se a razão entre A e B é 2/5, então a razão entre B e A é 5/2.",
+          "certo": true,
+          "explicacao": "Trocar a ordem das grandezas inverte a fração.",
+          "dica": "B fica em cima agora."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Dividindo R$ 900 entre Ana e Beto na razão de 4 para 5, Ana recebe:",
+          "opcoes": [
+            "R$ 400",
+            "R$ 450",
+            "R$ 500"
+          ],
+          "correta": 0,
+          "explicacao": "São 9 partes de R$ 100. Ana fica com 4 partes: R$ 400.",
+          "dica": "Quanto vale cada parte?"
+        },
+        {
+          "tipo": "regua",
+          "nivel": 4,
+          "enunciado": "Uma planta está na escala 1:200. Uma parede mede 3,5 cm na planta. Arraste até o tamanho real.",
+          "min": 0,
+          "max": 10,
+          "passo": 0.5,
+          "correta": 7,
+          "explicacao": "3,5 × 200 = 700 cm = 7 m.",
+          "dica": "Multiplique pela escala e converta para metros.",
+          "sufixo": " m"
+        }
+      ]
+    },
+    {
+      "nome": "Regra de três direta",
+      "nuance": "As duas grandezas crescem juntas: a/b = c/x.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Se 2 canetas custam R$ 6, então 4 canetas custam R$ 12.",
+          "certo": true,
+          "explicacao": "Dobrou a quantidade, dobrou o preço: grandezas diretas.",
+          "dica": "O dobro de canetas custa quanto?"
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Em qual situação as grandezas são diretamente proporcionais?",
+          "opcoes": [
+            "Mais servidores, menos tempo para a tarefa.",
+            "Mais horas trabalhadas, mais processos analisados.",
+            "Mais velocidade, menos tempo de viagem."
+          ],
+          "correta": 1,
+          "explicacao": "Direta: as duas aumentam juntas. Nas outras, uma aumenta e a outra diminui (inversas).",
+          "dica": "Uma sobe e a outra também?"
+        },
+        {
+          "tipo": "proporcao",
+          "nivel": 2,
+          "enunciado": "Em 3 horas, um servidor analisa 12 processos. Quantos analisa em 5 horas? Escolha a relação e arraste os números.",
+          "fichas": [
+            3,
+            5,
+            12
+          ],
+          "relacao": "direta",
+          "montagens": [
+            [
+              3,
+              5,
+              12
+            ],
+            [
+              3,
+              12,
+              5
+            ]
+          ],
+          "explicacao": "Mais horas, mais processos: direta. 3/5 = 12/x, x = 5 × 12 ÷ 3 = 20.",
+          "dica": "Com mais tempo, ele analisa mais ou menos?",
+          "legenda": "Monte a proporção na mesma ordem dos dados."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 2,
+          "enunciado": "Uma impressora imprime 30 páginas em 2 minutos. Arraste até quantas páginas ela imprime em 7 minutos.",
+          "min": 0,
+          "max": 120,
+          "passo": 5,
+          "correta": 105,
+          "explicacao": "São 15 páginas por minuto: 15 × 7 = 105.",
+          "dica": "Quanto ela imprime em 1 minuto?"
+        },
+        {
+          "tipo": "proporcao",
+          "nivel": 3,
+          "enunciado": "Com 8 litros de tinta, pintam-se 40 m² de parede. Quantos m² se pintam com 14 litros? Escolha a relação e arraste os números.",
+          "fichas": [
+            8,
+            14,
+            40
+          ],
+          "relacao": "direta",
+          "montagens": [
+            [
+              8,
+              14,
+              40
+            ],
+            [
+              8,
+              40,
+              14
+            ]
+          ],
+          "explicacao": "Mais tinta, mais parede: direta. 8/14 = 40/x, x = 14 × 40 ÷ 8 = 70.",
+          "dica": "Com mais tinta, pinta-se mais ou menos?",
+          "legenda": "Monte a proporção na mesma ordem dos dados."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Uma receita usa 300 g de farinha para 4 pessoas. Para 10 pessoas, são necessários:",
+          "opcoes": [
+            "600 g",
+            "750 g",
+            "1.200 g"
+          ],
+          "correta": 1,
+          "explicacao": "300 ÷ 4 = 75 g por pessoa. 75 × 10 = 750 g.",
+          "dica": "Quanto vai por pessoa?"
+        },
+        {
+          "tipo": "regua",
+          "nivel": 3,
+          "enunciado": "Um carro gasta 6 litros para rodar 72 km. Arraste até quantos km ele roda com 15 litros.",
+          "min": 100,
+          "max": 250,
+          "passo": 10,
+          "correta": 180,
+          "explicacao": "72 ÷ 6 = 12 km por litro. 12 × 15 = 180 km.",
+          "dica": "Quantos km por litro?",
+          "sufixo": " km"
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Se 5 metros de tecido custam R$ 40, então 8 metros custam R$ 70.",
+          "certo": false,
+          "explicacao": "Cada metro custa R$ 8. 8 metros custam R$ 64.",
+          "dica": "Quanto custa 1 metro?"
+        },
+        {
+          "tipo": "proporcao",
+          "nivel": 4,
+          "enunciado": "Um técnico digita 450 palavras em 10 minutos. Quantas palavras digita em 24 minutos? Escolha a relação e arraste os números.",
+          "fichas": [
+            10,
+            24,
+            450
+          ],
+          "relacao": "direta",
+          "montagens": [
+            [
+              10,
+              24,
+              450
+            ],
+            [
+              10,
+              450,
+              24
+            ]
+          ],
+          "explicacao": "Mais tempo, mais palavras: direta. 10/24 = 450/x, x = 24 × 450 ÷ 10 = 1.080.",
+          "dica": "Com mais tempo, digita mais ou menos?",
+          "legenda": "Monte a proporção na mesma ordem dos dados."
+        }
+      ]
+    },
+    {
+      "nome": "Regra de três inversa",
+      "nuance": "Uma grandeza sobe e a outra desce: inverta uma das razões.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Se mais servidores fazem a mesma tarefa, ela leva menos tempo: as grandezas são inversamente proporcionais.",
+          "certo": true,
+          "explicacao": "Uma sobe e a outra desce: inversas.",
+          "dica": "Mais gente, mais ou menos tempo?"
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "4 servidores fazem um trabalho em 6 dias. 8 servidores, no mesmo ritmo, fazem em:",
+          "opcoes": [
+            "3 dias",
+            "12 dias",
+            "4 dias"
+          ],
+          "correta": 0,
+          "explicacao": "Dobrou o número de servidores, o tempo cai pela metade: 3 dias.",
+          "dica": "Com o dobro de gente, o tempo…",
+          "armadilha": "Montar como direta e achar 12."
+        },
+        {
+          "tipo": "proporcao",
+          "nivel": 2,
+          "enunciado": "A 60 km/h, uma viagem leva 4 horas. Quanto tempo leva a 80 km/h? Escolha a relação e arraste os números.",
+          "fichas": [
+            60,
+            80,
+            4
+          ],
+          "relacao": "inversa",
+          "montagens": [
+            [
+              80,
+              60,
+              4
+            ],
+            [
+              80,
+              4,
+              60
+            ]
+          ],
+          "explicacao": "Mais rápido, menos tempo: inversa. Invertendo a razão das velocidades: 80/60 = 4/x, x = 60 × 4 ÷ 80 = 3 h.",
+          "dica": "Mais velocidade, mais ou menos tempo?",
+          "armadilha": "Montar como direta e achar 5,3 h.",
+          "legenda": "Na inversa, inverta uma das razões antes de montar."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Numa regra de três inversa, se uma grandeza dobra, a outra cai pela metade.",
+          "certo": true,
+          "explicacao": "Inversas: o produto fica constante. Se uma dobra, a outra se divide por 2.",
+          "dica": "O produto das duas fica igual."
+        },
+        {
+          "tipo": "proporcao",
+          "nivel": 3,
+          "enunciado": "6 máquinas produzem um lote em 10 horas. Em quanto tempo 4 máquinas produzem o mesmo lote? Escolha a relação e arraste os números.",
+          "fichas": [
+            6,
+            4,
+            10
+          ],
+          "relacao": "inversa",
+          "montagens": [
+            [
+              4,
+              6,
+              10
+            ],
+            [
+              4,
+              10,
+              6
+            ]
+          ],
+          "explicacao": "Menos máquinas, mais tempo: inversa. 4/6 = 10/x, x = 6 × 10 ÷ 4 = 15 h.",
+          "dica": "Com menos máquinas, leva mais ou menos tempo?",
+          "legenda": "Na inversa, inverta uma das razões antes de montar."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Uma obra com 12 operários termina em 30 dias. Com 18 operários, no mesmo ritmo, termina em:",
+          "opcoes": [
+            "20 dias",
+            "45 dias",
+            "24 dias"
+          ],
+          "correta": 0,
+          "explicacao": "12 × 30 = 360 dias de trabalho. 360 ÷ 18 = 20 dias.",
+          "dica": "Multiplique operários por dias.",
+          "armadilha": "Montar como direta e achar 45."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 3,
+          "enunciado": "Um estoque de ração alimenta 20 animais por 15 dias. Arraste até quantos dias ele dura para 25 animais.",
+          "min": 0,
+          "max": 30,
+          "passo": 1,
+          "correta": 12,
+          "explicacao": "20 × 15 = 300 rações. 300 ÷ 25 = 12 dias.",
+          "dica": "Quantas rações há no total?",
+          "sufixo": " dias"
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Se 3 torneiras enchem um tanque em 8 horas, 6 torneiras iguais o enchem em 16 horas.",
+          "certo": false,
+          "explicacao": "O dobro de torneiras enche na metade do tempo: 4 horas.",
+          "dica": "Mais torneiras, mais ou menos tempo?",
+          "armadilha": "Tratar como direta."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 4,
+          "enunciado": "5 pessoas revisam um edital em 9 horas. Para terminar em 3 horas, no mesmo ritmo, quantas pessoas são necessárias?",
+          "opcoes": [
+            "10",
+            "15",
+            "27"
+          ],
+          "correta": 1,
+          "explicacao": "5 × 9 = 45 horas de trabalho. 45 ÷ 3 = 15 pessoas.",
+          "dica": "Multiplique pessoas por horas."
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Um produto de R$ 120 teve desconto de 15%. O preço final é:",
+      "opcoes": [
+        "R$ 100,00",
+        "R$ 102,00",
+        "R$ 105,00",
+        "R$ 108,00"
+      ],
+      "correta": 1,
+      "explicacao": "120 × 0,85 = 102.",
+      "dica": "Fator 0,85."
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Um aumento de 20% seguido de outro de 20% equivale a um aumento total de 40%.",
+      "certo": false,
+      "explicacao": "1,2 × 1,2 = 1,44: o aumento total é de 44%.",
+      "dica": "Multiplique os fatores.",
+      "armadilha": "Somar as porcentagens."
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 4,
+      "enunciado": "Em um concurso, 2.400 candidatos se inscreveram e 15% faltaram. Dos presentes, 5% foram aprovados. Quantos foram aprovados?",
+      "opcoes": [
+        "96",
+        "102",
+        "120",
+        "180"
+      ],
+      "correta": 1,
+      "explicacao": "Presentes: 2.400 × 0,85 = 2.040. Aprovados: 2.040 × 0,05 = 102.",
+      "dica": "Primeiro ache os presentes.",
+      "armadilha": "Tirar 5% dos 2.400 inscritos (120)."
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Se 8 técnicos analisam 120 processos em um dia, 10 técnicos, no mesmo ritmo, analisam 150 processos no mesmo período.",
+      "certo": true,
+      "explicacao": "Cada técnico analisa 15 processos. 10 × 15 = 150.",
+      "dica": "Quanto analisa cada técnico?"
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 4,
+      "enunciado": "A razão entre as idades de pai e filho é 7/2. Se o pai tem 42 anos, o filho tem:",
+      "opcoes": [
+        "10",
+        "12",
+        "14",
+        "21"
+      ],
+      "correta": 1,
+      "explicacao": "7/2 = 42/x, então x = 42 × 2 ÷ 7 = 12.",
+      "dica": "42 é 7 partes; quanto vale uma parte?"
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Um preço que cai 25% precisa subir 25% para voltar ao valor original.",
+      "certo": false,
+      "explicacao": "Caiu para 0,75. Para voltar a 1, precisa subir 1 ÷ 0,75 ≈ 1,333: cerca de 33,3%.",
+      "dica": "A alta é calculada sobre o valor menor.",
+      "armadilha": "Achar que os 25% se anulam."
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 5,
+      "enunciado": "6 servidores fazem uma tarefa em 8 dias. Depois de 2 dias, 2 servidores saem. Em quantos dias, a partir daí, os restantes terminam?",
+      "opcoes": [
+        "6",
+        "8",
+        "9",
+        "12"
+      ],
+      "correta": 2,
+      "explicacao": "Total: 6 × 8 = 48. Em 2 dias fizeram 12; faltam 36. Com 4 servidores: 36 ÷ 4 = 9 dias.",
+      "dica": "Conte o trabalho em servidor-dias."
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Em um mapa de escala 1:25.000, 8 cm no mapa correspondem a 2 km reais.",
+      "certo": true,
+      "explicacao": "8 × 25.000 = 200.000 cm = 2 km.",
+      "dica": "1 km = 100.000 cm."
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 4,
+      "enunciado": "Um capital de R$ 5.000 rende 2% ao mês, com juros compostos. Após 2 meses, o montante é:",
+      "opcoes": [
+        "R$ 5.100,00",
+        "R$ 5.200,00",
+        "R$ 5.202,00",
+        "R$ 5.204,00"
+      ],
+      "correta": 2,
+      "explicacao": "5.000 × 1,02 = 5.100. 5.100 × 1,02 = 5.202.",
+      "dica": "Os juros do 2º mês são sobre 5.100.",
+      "armadilha": "Usar juros simples (5.200)."
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 5,
+      "enunciado": "O preço de um bem subiu 30% e, em seguida, teve desconto de 30%. Em relação ao preço inicial, o preço final:",
+      "opcoes": [
+        "ficou igual",
+        "caiu 9%",
+        "caiu 3%",
+        "subiu 9%"
+      ],
+      "correta": 1,
+      "explicacao": "1,3 × 0,7 = 0,91: caiu 9%.",
+      "dica": "Multiplique os fatores.",
+      "armadilha": "Achar que os 30% se anulam."
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Se 15% de um valor é R$ 45, então 40% desse valor é R$ 120.",
+      "certo": true,
+      "explicacao": "O valor é 45 ÷ 0,15 = 300. 40% de 300 = 120.",
+      "dica": "Ache primeiro o valor inteiro."
+    }
+  ]
+}

@@ -88,6 +88,28 @@ const contas: Record<string, () => number> = {
   // Proposições e tabela-verdade
   'rl-proposicoes-p6-02': () => 2 ** 3,
   'rl-proposicoes-p6-08': () => 2 ** 5,
+  // Porcentagem, razão e proporção
+  'rl-porcentagem-p1-02': () => 350 * 0.1,
+  'rl-porcentagem-p1-05': () => 40 * 0.3,
+  'rl-porcentagem-p1-08': () => 80 * 0.15,
+  'rl-porcentagem-p2-03': () => 2000 * 1.1,
+  'rl-porcentagem-p2-05': () => 250 * (1 - 0.12),
+  'rl-porcentagem-p2-09': () => 150 / 1.25,
+  'rl-porcentagem-p3-04': () => 200 * 1.1 * 0.9,
+  'rl-porcentagem-p3-05': () => 50 * 0.8 * 1.2,
+  'rl-porcentagem-p3-08': () => 1000 * 1.1 ** 2,
+  'rl-porcentagem-p4-04': () => (12 * 3) / 2,
+  'rl-porcentagem-p4-06': () => (35 / (3 + 4)) * 3,
+  'rl-porcentagem-p4-09': () => (3.5 * 200) / 100,
+  'rl-porcentagem-p5-03': () => (12 / 3) * 5,
+  'rl-porcentagem-p5-04': () => (30 / 2) * 7,
+  'rl-porcentagem-p5-05': () => (40 / 8) * 14,
+  'rl-porcentagem-p5-07': () => (72 / 6) * 15,
+  'rl-porcentagem-p5-09': () => (450 / 10) * 24,
+  // Inversas: o produto fica constante.
+  'rl-porcentagem-p6-03': () => (60 * 4) / 80,
+  'rl-porcentagem-p6-05': () => (6 * 10) / 4,
+  'rl-porcentagem-p6-07': () => (20 * 15) / 25,
 };
 
 function respostaNumerica(q: Questao): number | null {

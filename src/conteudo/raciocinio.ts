@@ -1,3 +1,4 @@
+import moduloPorcentagemRascunho from './rascunhos/rl-porcentagem.json';
 import moduloProposicoesRascunho from './rascunhos/rl-proposicoes.json';
 import { carregarRascunho } from './rascunho';
 import type { Modulo } from './tipos';
@@ -8,4 +9,6 @@ import type { Modulo } from './tipos';
  */
 export const moduloProposicoes = carregarRascunho(moduloProposicoesRascunho);
 
-export const trilhaDeRaciocinioLogico: readonly Modulo[] = [moduloProposicoes];
+export const moduloPorcentagem = carregarRascunho(moduloPorcentagemRascunho);
+
+export const trilhaDeRaciocinioLogico: readonly Modulo[] = [moduloProposicoes, moduloPorcentagem];
