@@ -11,11 +11,14 @@ import History from 'lucide-react-native/icons/history';
 import FlaskConical from 'lucide-react-native/icons/flask-conical';
 import House from 'lucide-react-native/icons/house';
 import Info from 'lucide-react-native/icons/info';
+import Landmark from 'lucide-react-native/icons/landmark';
 import Lighthouse from 'lucide-react-native/icons/lighthouse';
 import LockKeyhole from 'lucide-react-native/icons/lock-keyhole';
 import Mail from 'lucide-react-native/icons/mail';
 import Newspaper from 'lucide-react-native/icons/newspaper';
+import Puzzle from 'lucide-react-native/icons/puzzle';
 import Route from 'lucide-react-native/icons/route';
+import Scale from 'lucide-react-native/icons/scale';
 import ShieldCheck from 'lucide-react-native/icons/shield-check';
 import UserRound from 'lucide-react-native/icons/user-round';
 import Volume2 from 'lucide-react-native/icons/volume-2';
@@ -23,6 +26,7 @@ import VolumeX from 'lucide-react-native/icons/volume-x';
 import WifiOff from 'lucide-react-native/icons/wifi-off';
 import X from 'lucide-react-native/icons/x';
 
+import type { Modulo } from '@/conteudo/tipos';
 import { cor } from '@/tema/tokens';
 import type { PropsIcone } from './tipos';
 
@@ -59,6 +63,13 @@ export const IconeInicio = criar(House, cor.texto, 'IconeInicio');
 export const IconeTrilha = criar(Route, cor.texto, 'IconeTrilha');
 export const IconePerfil = criar(UserRound, cor.texto, 'IconePerfil');
 export const IconeMaterias = criar(BookOpen, cor.texto, 'IconeMaterias');
+/** Um ícone por matéria, no cartão "Trocar matéria": livro, quebra-cabeça, balança e prédio público. */
+export const IconeDaMateria: Record<Modulo['materia'], ReturnType<typeof criar>> = {
+  portugues: criar(BookOpen, cor.texto, 'IconePortugues'),
+  raciocinioLogico: criar(Puzzle, cor.texto, 'IconeRaciocinioLogico'),
+  constitucional: criar(Scale, cor.texto, 'IconeConstitucional'),
+  administrativo: criar(Landmark, cor.texto, 'IconeAdministrativo'),
+};
 export const IconeAbrirEscolha = criar(ChevronDown, cor.textoSobreMare, 'IconeAbrirEscolha');
 export const IconeEstatisticas = criar(ChartColumn, cor.texto, 'IconeEstatisticas');
 export const IconeBaixar = criar(Download, cor.texto, 'IconeBaixar');

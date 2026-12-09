@@ -200,6 +200,14 @@ export function ehDeEscolha(q: Questao): q is QuestaoDeEscolha {
 }
 
 /**
+ * Onde a área de resposta fica entre o enunciado e o Confirmar. Escolha: no centro, como botões largos.
+ * Arrastar e montar: logo abaixo do enunciado, sem um vão vazio entre a pergunta e as peças.
+ */
+export function alinhamentoDaResposta(q: Questao): 'centro' | 'topo' {
+  return ehDeEscolha(q) ? 'centro' : 'topo';
+}
+
+/**
  * Experimento de erro (ver docs/13-experimentos.md):
  * - tentar-de-novo: o 1º erro deixa tentar de novo;
  * - pular-para-o-fim: o erro mostra a resposta, segue para a próxima e a questão volta no final.

@@ -13,7 +13,6 @@ import Animated, {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import Svg, { Defs, LinearGradient, Polygon, Rect, Stop } from 'react-native-svg';
 
-import { carreiraPorId } from '@/carreiras/dados';
 import { diagnosticoCobre } from '@/diagnostico/dados';
 import { materiaDoModulo, materias, todosOsModulos } from '@/conteudo/materias';
 import { modulosEmRevisao } from '@/conteudo/trilha';
@@ -137,7 +136,6 @@ type ParaVoce = { chave: string; icone: ReactNode; titulo: string; sub: string; 
 export default function Trilha() {
   const {
     onboardingConcluido,
-    carreira,
     metaDiaria,
     mapa,
     concluidas,
@@ -202,7 +200,6 @@ export default function Trilha() {
   // Primeiro acesso: valor antes de qualquer pedido (jornada, etapa 2).
   if (!onboardingConcluido) return <Redirect href="/boas-vindas" />;
 
-  const c = carreiraPorId(carreira);
   const materia = materiaDoModulo(modulo.id);
   const trilha = materia.modulos;
   const numeroDoModulo = trilha.findIndex((m) => m.id === modulo.id) + 1;
@@ -355,7 +352,7 @@ export default function Trilha() {
               <Text style={estilos.bannerPequeno}>{materia.nomeCurto}</Text>
             )}
             <Text style={[estilos.bannerPequeno, estilos.bannerPequenoResto]} numberOfLines={1}>
-              {` · Módulo ${numeroDoModulo}${c ? ` · ${c.nome}` : ''}`}
+              {` · Módulo ${numeroDoModulo}`}
             </Text>
           </View>
           <Text style={estilos.bannerTitulo}>{nomeDoModulo}</Text>
@@ -368,7 +365,7 @@ export default function Trilha() {
                 : vezDoFarol
                   ? 'Hoje: acender o farol'
                   : `${totalDePartes - concluidas} ${totalDePartes - concluidas === 1 ? 'parte' : 'partes'} até o farol`
-            }${modulosEmRevisao.has(modulo.id) ? ' · conteúdo em revisão' : ''}`}
+            }${modulosEmRevisao.has(modulo.id) ? ' · em revisão' : ''}`}
           </Text>
         </View>
         <Pressable
