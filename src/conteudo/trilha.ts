@@ -13,4 +13,4 @@ export const moduloVirgula = carregarRascunho(moduloVirgulaRascunho);
 export const trilhaDePortugues: readonly Modulo[] = [moduloVirgula, moduloCrase];
 
 /** Módulos cujo conteúdo ainda não passou pela conferência do fundador (docs/14, seção 5). */
-export const modulosEmRevisao: ReadonlySet<string> = new Set(['pt-virgula']);
+export const modulosEmRevisao: ReadonlySet<string> = new Set(['pt-virgula', 'rl-proposicoes']);

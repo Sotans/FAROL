@@ -30,11 +30,12 @@ export const questoesDeDemonstracao: Questao[] = [
       '3 servidores fazem um relatório em 12 horas. Em quanto tempo 4 servidores fazem o mesmo relatório? Escolha se é direta ou inversa e arraste os números.',
     fichas: [3, 4, 12],
     relacao: 'inversa',
+    // A tela mostra a/b = c/x. Na inversa, uma das razões entra invertida: 4/3 = 12/x dá x = 9.
     montagens: [
-      [3, 4, 12],
       [4, 3, 12],
+      [4, 12, 3],
     ],
-    legenda: 'Servidores à esquerda, horas à direita.',
+    legenda: 'Na inversa, inverta uma das razões antes de montar.',
     explicacao: 'Mais servidores, menos horas: as grandezas são inversas. x = 3 × 12 ÷ 4 = 9 horas.',
     dica: 'Se mais gente trabalha, o tempo aumenta ou diminui?',
     armadilha: 'Montar a regra de três direta quando ela é inversa.',

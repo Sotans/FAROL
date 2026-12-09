@@ -1,4 +1,5 @@
 import { moduloEmAndamento, type ProgressoDosModulos } from '@/estado/modulos';
+import { trilhaDeRaciocinioLogico } from './raciocinio';
 import type { Modulo } from './tipos';
 import { trilhaDePortugues } from './trilha';
 
@@ -18,6 +19,12 @@ export type Materia = {
 
 const catalogo: Materia[] = [
   { id: 'portugues', nome: 'Língua Portuguesa', nomeCurto: 'Português', modulos: trilhaDePortugues },
+  {
+    id: 'raciocinioLogico',
+    nome: 'Raciocínio Lógico',
+    nomeCurto: 'Raciocínio Lógico',
+    modulos: trilhaDeRaciocinioLogico,
+  },
 ];
 
 /** Só as matérias que já têm módulos. */
@@ -37,6 +44,8 @@ export function materiaDoModulo(id: string): Materia {
 /** O módulo que fica aberto ao trocar para a matéria `id`. A mesma matéria, ou uma sem módulos, não muda nada. */
 export function moduloAoTrocarDeMateria(moduloAtual: string, id: IdMateria, modulos: ProgressoDosModulos): string {
   const destino = materias.find((m) => m.id === id);
-  if (!destino || materiaDoModulo(moduloAtual).id === id) return moduloAtual;
+  if (!destino) return moduloAtual;
+  const conhecido = todosOsModulos.some((m) => m.id === moduloAtual);
+  if (conhecido && materiaDoModulo(moduloAtual).id === id) return moduloAtual;
   return moduloEmAndamento(destino.modulos, modulos).id;
 }

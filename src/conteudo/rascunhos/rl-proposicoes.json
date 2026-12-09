@@ -1,0 +1,774 @@
+{
+  "id": "rl-proposicoes",
+  "materia": "raciocinioLogico",
+  "nome": "Proposições e tabela-verdade",
+  "incidencia": 0.15,
+  "banca": "Cebraspe, FGV, FCC e Vunesp",
+  "fontes": ["docs/18-mapa-raciocinio-logico.md, seção 1 (F1 a F4)"],
+  "duvidas": [
+    "Notação: o Cebraspe usa ¬, ∧, ∨, → e ↔; FCC e Vunesp escrevem por extenso. As questões misturam as duas formas.",
+    "Parte 1, questão 9 (\"Esta frase é falsa\"): paradoxo cobrado pelo Cebraspe; conferir se o nível 4 está bom.",
+    "Farol 2: confirmar se as bancas tratam ordem com \"e\" como não proposição (é o entendimento comum)."
+  ],
+  "partes": [
+    {
+      "nome": "O que é proposição",
+      "nuance": "Frase declarativa que pode ser julgada verdadeira ou falsa.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Proposição ou não? Arraste cada frase para a sua coluna.",
+          "colunas": ["É proposição", "Não é proposição"],
+          "itens": [
+            {
+              "texto": "Brasília é a capital do Brasil.",
+              "coluna": 0
+            },
+            {
+              "texto": "Feche a porta.",
+              "coluna": 1
+            },
+            {
+              "texto": "Que horas são?",
+              "coluna": 1
+            },
+            {
+              "texto": "2 + 2 = 5.",
+              "coluna": 0
+            },
+            {
+              "texto": "x + 3 = 7",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Proposição é frase declarativa que pode ser julgada V ou F. Ordens, perguntas e frases com variável livre (x) não podem.",
+          "dica": "Dá para responder \"isso é verdade\" ou \"isso é mentira\"?",
+          "armadilha": "Achar que frase falsa não é proposição."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A frase \"2 + 2 = 5\" é uma proposição.",
+          "certo": true,
+          "explicacao": "Ela é falsa, mas pode ser julgada. Ser falsa não tira o status de proposição.",
+          "dica": "Proposição precisa ter valor, não precisa ser verdadeira."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Qual destas frases é uma proposição?",
+          "opcoes": ["Estude para a prova!", "O INSS é uma autarquia federal.", "Você já estudou hoje?"],
+          "correta": 1,
+          "explicacao": "Só a afirmação pode ser julgada V ou F. Ordem e pergunta não têm valor lógico.",
+          "dica": "Procure a frase que afirma algo."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A pergunta \"Quem chegou?\" é uma proposição.",
+          "certo": false,
+          "explicacao": "Pergunta não afirma nada, então não pode ser julgada V ou F.",
+          "dica": "Dá para dizer se uma pergunta é verdadeira?"
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Por que \"x > 10\" não é uma proposição?",
+          "opcoes": [
+            "Porque é falsa.",
+            "Porque não se sabe o valor de x, então não dá para julgar.",
+            "Porque usa símbolos matemáticos."
+          ],
+          "correta": 1,
+          "explicacao": "É uma sentença aberta: o valor depende de x. Com x = 12 seria V; com x = 3, F.",
+          "dica": "Experimente trocar x por 12 e depois por 3."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A sentença \"Ele é servidor público\" é uma proposição simples.",
+          "certo": false,
+          "explicacao": "Sem saber quem é \"ele\", não dá para julgar: é sentença aberta. O Cebraspe cobra muito este detalhe.",
+          "dica": "Quem é \"ele\"?",
+          "armadilha": "Tratar pronome indefinido como sujeito conhecido."
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Simples ou composta? Arraste cada proposição para a sua coluna.",
+          "colunas": ["Simples", "Composta"],
+          "itens": [
+            {
+              "texto": "Ana é técnica.",
+              "coluna": 0
+            },
+            {
+              "texto": "Ana é técnica e Beto é analista.",
+              "coluna": 1
+            },
+            {
+              "texto": "Se chover, a prova é adiada.",
+              "coluna": 1
+            },
+            {
+              "texto": "O prazo terminou ontem.",
+              "coluna": 0
+            }
+          ],
+          "explicacao": "Composta é a que junta proposições com um conectivo (e, ou, se… então). Simples tem uma ideia só.",
+          "dica": "Procure os conectivos: e, ou, se… então."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Quantas proposições simples há em \"Se Ana estudar, então ela passa e Beto comemora\"?",
+          "opcoes": ["2", "3", "4"],
+          "correta": 1,
+          "explicacao": "São três: \"Ana estuda\", \"Ana passa\" e \"Beto comemora\", ligadas por \"se… então\" e \"e\".",
+          "dica": "Separe a frase nos conectivos."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 4,
+          "afirmacao": "A frase \"Esta frase é falsa\" é uma proposição.",
+          "certo": false,
+          "explicacao": "É um paradoxo: se for V, é F; se for F, é V. Como não pode receber um valor, não é proposição.",
+          "dica": "Tente dar a ela o valor V e veja o que acontece."
+        }
+      ]
+    },
+    {
+      "nome": "Negação e conjunção",
+      "nuance": "\"Não\" troca o valor; \"e\" só é verdadeiro com as duas partes verdadeiras.",
+      "questoes": [
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 1,
+          "enunciado": "Complete a coluna da negação ¬P (\"não P\"). Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "¬P"],
+          "linhas": [["V"], ["F"]],
+          "resultado": ["F", "V"],
+          "explicacao": "A negação troca o valor: se P é V, ¬P é F, e vice-versa.",
+          "dica": "¬ quer dizer \"não\"."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Se P é verdadeira, ¬P é falsa.",
+          "certo": true,
+          "explicacao": "Negar é trocar o valor lógico.",
+          "dica": "O que o \"não\" faz com o valor?"
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 2,
+          "enunciado": "Complete a coluna de P ∧ Q. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "Q", "P ∧ Q"],
+          "linhas": [
+            ["V", "V"],
+            ["V", "F"],
+            ["F", "V"],
+            ["F", "F"]
+          ],
+          "resultado": ["V", "F", "F", "F"],
+          "explicacao": "A conjunção (e) só é verdadeira quando as duas partes são verdadeiras.",
+          "dica": "\"Estudei e passei\": quando isso é verdade?"
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "P: \"Ana é técnica\" é verdadeira. Q: \"Beto é analista\" é falsa. Qual o valor de P ∧ Q?",
+          "opcoes": ["Verdadeiro", "Falso"],
+          "correta": 1,
+          "explicacao": "Na conjunção, basta uma parte falsa para o todo ser falso.",
+          "dica": "O \"e\" exige as duas partes verdadeiras."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Qual é a negação de \"O processo foi arquivado\"?",
+          "opcoes": ["O processo foi desarquivado.", "O processo não foi arquivado.", "Nenhum processo foi arquivado."],
+          "correta": 1,
+          "explicacao": "Negar é inverter o valor: basta acrescentar o \"não\". \"Desarquivado\" é outra afirmação.",
+          "dica": "A negação é verdadeira exatamente quando a original é falsa.",
+          "armadilha": "Trocar por um antônimo."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A proposição \"O servidor é pontual e assíduo\" é verdadeira quando o servidor é pontual, ainda que não seja assíduo.",
+          "certo": false,
+          "explicacao": "Com uma parte falsa (não é assíduo), a conjunção é falsa.",
+          "dica": "Na conjunção, uma parte falsa basta."
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 3,
+          "enunciado": "Complete a coluna de ¬P ∧ Q. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "Q", "¬P ∧ Q"],
+          "linhas": [
+            ["V", "V"],
+            ["V", "F"],
+            ["F", "V"],
+            ["F", "F"]
+          ],
+          "resultado": ["F", "F", "V", "F"],
+          "explicacao": "¬P ∧ Q só é V quando P é F (¬P é V) e Q é V: a 3ª linha.",
+          "dica": "Primeiro ache ¬P em cada linha; depois aplique o \"e\"."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Em lógica, \"Ana passou, mas Beto não\" é uma conjunção.",
+          "certo": true,
+          "explicacao": "\"Mas\" tem o mesmo valor lógico de \"e\": as duas partes precisam ser verdadeiras.",
+          "dica": "Troque \"mas\" por \"e\" e veja se o sentido lógico muda.",
+          "armadilha": "Achar que só a palavra \"e\" forma conjunção."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 4,
+          "enunciado": "P ∧ Q é verdadeira em quantas das 4 linhas da tabela-verdade?",
+          "opcoes": ["1", "2", "3"],
+          "correta": 0,
+          "explicacao": "Só na linha em que P e Q são V. Nas outras três, há ao menos uma parte falsa.",
+          "dica": "Quantas linhas têm P e Q verdadeiras ao mesmo tempo?"
+        }
+      ]
+    },
+    {
+      "nome": "Disjunção: \"ou\" e \"ou… ou…\"",
+      "nuance": "\"Ou\" basta uma verdadeira; \"ou… ou…\" exige exatamente uma.",
+      "questoes": [
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 1,
+          "enunciado": "Complete a coluna de P ∨ Q. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "Q", "P ∨ Q"],
+          "linhas": [
+            ["V", "V"],
+            ["V", "F"],
+            ["F", "V"],
+            ["F", "F"]
+          ],
+          "resultado": ["V", "V", "V", "F"],
+          "explicacao": "A disjunção (ou) só é falsa quando as duas partes são falsas.",
+          "dica": "\"Levo caneta ou lápis\": quando a frase falha?"
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Na disjunção P ∨ Q, basta uma das partes ser verdadeira para o todo ser verdadeiro.",
+          "certo": true,
+          "explicacao": "O \"ou\" inclusivo aceita uma ou as duas verdadeiras.",
+          "dica": "O \"ou\" é exigente ou tolerante?"
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 2,
+          "enunciado": "Complete a coluna de P ⊻ Q. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "Q", "P ⊻ Q"],
+          "linhas": [
+            ["V", "V"],
+            ["V", "F"],
+            ["F", "V"],
+            ["F", "F"]
+          ],
+          "resultado": ["F", "V", "V", "F"],
+          "explicacao": "No \"ou… ou…\" (exclusivo), só uma parte pode ser verdadeira. Com as duas iguais, é F.",
+          "dica": "Exclusivo: uma coisa ou outra, nunca as duas."
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Ou inclusivo ou exclusivo? Arraste cada frase para a sua coluna.",
+          "colunas": ["Inclusivo (∨)", "Exclusivo (⊻)"],
+          "itens": [
+            {
+              "texto": "Ou Ana é técnica, ou é analista.",
+              "coluna": 1
+            },
+            {
+              "texto": "Vou ao fórum ou ao cartório.",
+              "coluna": 0
+            },
+            {
+              "texto": "Ou o réu é culpado, ou é inocente.",
+              "coluna": 1
+            },
+            {
+              "texto": "Levo caneta ou lápis.",
+              "coluna": 0
+            }
+          ],
+          "explicacao": "O \"ou… ou…\", com o \"ou\" repetido, indica exclusão: só uma pode ser V. O \"ou\" simples é inclusivo.",
+          "dica": "Repare se o \"ou\" aparece duas vezes."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "P é verdadeira e Q é verdadeira. Qual o valor de P ∨ Q?",
+          "opcoes": ["Verdadeiro", "Falso"],
+          "correta": 0,
+          "explicacao": "No \"ou\" inclusivo, as duas verdadeiras também tornam o todo verdadeiro.",
+          "dica": "O \"ou\" inclusivo aceita as duas."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "P é verdadeira e Q é verdadeira. Qual o valor de \"ou P, ou Q\"?",
+          "opcoes": ["Verdadeiro", "Falso"],
+          "correta": 1,
+          "explicacao": "No \"ou… ou…\", as duas verdadeiras tornam o todo falso: só uma pode valer.",
+          "dica": "Exclusivo não aceita as duas.",
+          "armadilha": "Tratar o \"ou… ou…\" como o \"ou\" simples."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "\"Ou João é juiz, ou João é promotor\" é verdadeira se João for juiz e promotor ao mesmo tempo.",
+          "certo": false,
+          "explicacao": "\"Ou… ou…\" é disjunção exclusiva: com as duas partes verdadeiras, é falsa.",
+          "dica": "Quantas partes podem ser verdadeiras no \"ou… ou…\"?"
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 3,
+          "enunciado": "Complete a coluna de P ∨ ¬Q. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "Q", "P ∨ ¬Q"],
+          "linhas": [
+            ["V", "V"],
+            ["V", "F"],
+            ["F", "V"],
+            ["F", "F"]
+          ],
+          "resultado": ["V", "V", "F", "V"],
+          "explicacao": "P ∨ ¬Q só é falsa quando P é F e ¬Q é F, isto é, Q é V: a 3ª linha.",
+          "dica": "Ache ¬Q em cada linha e aplique o \"ou\"."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 4,
+          "afirmacao": "Se P ∨ Q é falsa, então P e Q são ambas falsas.",
+          "certo": true,
+          "explicacao": "A disjunção só é falsa num caso: as duas partes falsas.",
+          "dica": "Em que única linha o \"ou\" dá F?"
+        }
+      ]
+    },
+    {
+      "nome": "Condicional: \"se… então…\"",
+      "nuance": "Só é falsa quando o antecedente é verdadeiro e o consequente é falso.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Na condicional \"Se P, então Q\", P é o antecedente e Q é o consequente.",
+          "certo": true,
+          "explicacao": "O antecedente vem depois do \"se\"; o consequente, depois do \"então\".",
+          "dica": "Qual vem antes?"
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 2,
+          "enunciado": "Complete a coluna de P → Q. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "Q", "P → Q"],
+          "linhas": [
+            ["V", "V"],
+            ["V", "F"],
+            ["F", "V"],
+            ["F", "F"]
+          ],
+          "resultado": ["V", "F", "V", "V"],
+          "explicacao": "A condicional só é falsa com V → F: a condição aconteceu e o prometido não.",
+          "dica": "Pense numa promessa: quando ela é quebrada?"
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Em qual caso \"Se chover, a sessão é cancelada\" é falsa?",
+          "opcoes": [
+            "Choveu e a sessão foi cancelada.",
+            "Choveu e a sessão não foi cancelada.",
+            "Não choveu e a sessão foi cancelada."
+          ],
+          "correta": 1,
+          "explicacao": "A condicional só falha quando a condição acontece (choveu) e o resultado não (não cancelou).",
+          "dica": "A promessa só é quebrada se chover."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Se o antecedente é falso, a condicional é verdadeira, qualquer que seja o consequente.",
+          "certo": true,
+          "explicacao": "Com antecedente F, a promessa não foi testada: a condicional é V.",
+          "dica": "Se não choveu, a promessa sobre a chuva foi quebrada?"
+        },
+        {
+          "tipo": "montarFrase",
+          "nivel": 3,
+          "enunciado": "Monte em palavras a condicional P → Q, com P: \"o prazo vence\" e Q: \"o processo é arquivado\". Arraste os blocos para a linha.",
+          "pecas": ["Se", "então", "o prazo vence", "o processo é arquivado", "ou", "e"],
+          "correta": ["Se", "o prazo vence", "então", "o processo é arquivado"],
+          "explicacao": "Em P → Q, P vem depois do \"se\" e Q depois do \"então\": \"Se o prazo vence, então o processo é arquivado\".",
+          "dica": "O antecedente é P.",
+          "armadilha": "Inverter antecedente e consequente."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Sabe-se que P → Q é falsa. Então:",
+          "opcoes": ["P é V e Q é F.", "P é F e Q é V.", "P e Q são falsas."],
+          "correta": 0,
+          "explicacao": "A condicional tem um único caso falso: V → F.",
+          "dica": "Quando a promessa é quebrada?"
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A condicional \"Se 2 + 2 = 5, então Brasília é a capital da Argentina\" é verdadeira.",
+          "certo": true,
+          "explicacao": "F → F é V: com o antecedente falso, a condicional é verdadeira. Não importa o sentido das frases.",
+          "dica": "Valha-se só dos valores: F → F."
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 3,
+          "enunciado": "Complete a coluna de ¬P → Q. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "Q", "¬P → Q"],
+          "linhas": [
+            ["V", "V"],
+            ["V", "F"],
+            ["F", "V"],
+            ["F", "F"]
+          ],
+          "resultado": ["V", "V", "V", "F"],
+          "explicacao": "¬P → Q só é falsa quando ¬P é V e Q é F, isto é, P e Q falsas: a 4ª linha.",
+          "dica": "Ache ¬P e depois procure o caso V → F."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 4,
+          "enunciado": "\"Se Ana estuda, então Ana passa\" é verdadeira, e Ana não passou. O que se conclui?",
+          "opcoes": ["Ana estudou.", "Ana não estudou.", "Nada se pode concluir."],
+          "correta": 1,
+          "explicacao": "Se ela tivesse estudado, teria passado. Como não passou, não estudou.",
+          "dica": "Se o consequente é falso, o que acontece com o antecedente?"
+        }
+      ]
+    },
+    {
+      "nome": "Bicondicional: \"se e somente se\"",
+      "nuance": "É verdadeira quando as duas partes têm o mesmo valor.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A bicondicional \"P se e somente se Q\" é verdadeira quando P e Q têm o mesmo valor.",
+          "certo": true,
+          "explicacao": "↔ é V com V e V, ou com F e F.",
+          "dica": "Mesmo valor, ou valores diferentes?"
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 2,
+          "enunciado": "Complete a coluna de P ↔ Q. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "Q", "P ↔ Q"],
+          "linhas": [
+            ["V", "V"],
+            ["V", "F"],
+            ["F", "V"],
+            ["F", "F"]
+          ],
+          "resultado": ["V", "F", "F", "V"],
+          "explicacao": "A bicondicional é V quando P e Q são iguais (as duas V ou as duas F).",
+          "dica": "Compare P e Q em cada linha."
+        },
+        {
+          "tipo": "ligarPares",
+          "nivel": 2,
+          "enunciado": "Ligue cada símbolo ao nome do conectivo.",
+          "pares": [
+            ["∧", "conjunção"],
+            ["∨", "disjunção inclusiva"],
+            ["⊻", "disjunção exclusiva"],
+            ["→", "condicional"],
+            ["↔", "bicondicional"]
+          ],
+          "explicacao": "∧ é \"e\", ∨ é \"ou\", ⊻ é \"ou… ou…\", → é \"se… então\" e ↔ é \"se e somente se\".",
+          "dica": "A seta dupla vai e volta: vale nos dois sentidos."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "P é falsa e Q é falsa. Qual o valor de P ↔ Q?",
+          "opcoes": ["Verdadeiro", "Falso"],
+          "correta": 0,
+          "explicacao": "Com os dois valores iguais (F e F), a bicondicional é verdadeira.",
+          "dica": "Os valores são iguais?",
+          "armadilha": "Achar que duas falsas dão falso."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "P ↔ Q tem sempre o valor oposto ao de P ⊻ Q.",
+          "certo": true,
+          "explicacao": "↔ é V quando os valores são iguais; ⊻ é V quando são diferentes. Linha a linha, são opostas.",
+          "dica": "Compare as duas colunas: V F F V e F V V F."
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 3,
+          "enunciado": "Complete a coluna de P ↔ ¬Q. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "Q", "P ↔ ¬Q"],
+          "linhas": [
+            ["V", "V"],
+            ["V", "F"],
+            ["F", "V"],
+            ["F", "F"]
+          ],
+          "resultado": ["F", "V", "V", "F"],
+          "explicacao": "P ↔ ¬Q é V quando P e ¬Q são iguais, isto é, quando P e Q são diferentes.",
+          "dica": "Ache ¬Q e compare com P."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "\"Recebo o bônus se e somente se bato a meta.\" Em qual caso a frase é falsa?",
+          "opcoes": [
+            "Bati a meta e recebi o bônus.",
+            "Não bati a meta e não recebi o bônus.",
+            "Não bati a meta, mas recebi o bônus."
+          ],
+          "correta": 2,
+          "explicacao": "No \"se e somente se\", os dois lados andam juntos. Receber sem bater a meta quebra a frase.",
+          "dica": "Os dois lados têm o mesmo valor?",
+          "armadilha": "Usar a regra da condicional, em que F → V é verdadeira."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "P ↔ Q é verdadeira em exatamente duas das quatro linhas da tabela-verdade.",
+          "certo": true,
+          "explicacao": "É V nas linhas V-V e F-F: duas de quatro.",
+          "dica": "Em quantas linhas P e Q são iguais?"
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 4,
+          "enunciado": "P ↔ Q é verdadeira e P é falsa. Qual o valor de Q?",
+          "opcoes": ["Verdadeiro", "Falso", "Não dá para saber"],
+          "correta": 1,
+          "explicacao": "Se a bicondicional é V, P e Q têm o mesmo valor. Como P é F, Q também é F.",
+          "dica": "Na ↔ verdadeira, os valores são iguais."
+        }
+      ]
+    },
+    {
+      "nome": "Tabelas, tautologia e contradição",
+      "nuance": "2ⁿ linhas; tautologia é sempre V e contradição é sempre F.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Com 2 proposições simples, a tabela-verdade tem 4 linhas.",
+          "certo": true,
+          "explicacao": "Cada proposição tem 2 valores: 2 × 2 = 4 linhas.",
+          "dica": "Cada uma pode ser V ou F."
+        },
+        {
+          "tipo": "regua",
+          "nivel": 2,
+          "enunciado": "Uma proposição composta tem 3 proposições simples (P, Q e R). Arraste o marcador até o número de linhas da tabela-verdade.",
+          "min": 0,
+          "max": 16,
+          "passo": 1,
+          "inicial": 4,
+          "correta": 8,
+          "explicacao": "O número de linhas é 2ⁿ, com n proposições simples. Para 3: 2 × 2 × 2 = 8.",
+          "dica": "Cada proposição dobra o número de linhas.",
+          "armadilha": "Calcular 2 × 3 = 6 em vez de 2³."
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Quantas linhas tem a tabela-verdade de uma proposição com 4 proposições simples?",
+          "opcoes": ["8", "12", "16"],
+          "correta": 2,
+          "explicacao": "2⁴ = 16 linhas.",
+          "dica": "Dobre a cada proposição: 2, 4, 8…"
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 2,
+          "enunciado": "Complete a coluna de P ∨ ¬P (\"P ou não P\"). Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "P ∨ ¬P"],
+          "linhas": [["V"], ["F"]],
+          "resultado": ["V", "V"],
+          "explicacao": "P ∨ ¬P é sempre V: uma das duas partes é sempre verdadeira. É uma tautologia.",
+          "dica": "Se P é F, ¬P é V."
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "\"P ∨ ¬P\" é uma tautologia: é verdadeira em todas as linhas.",
+          "certo": true,
+          "explicacao": "Uma das duas partes é sempre V, então o \"ou\" é sempre V.",
+          "dica": "Tautologia é a que nunca falha."
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 3,
+          "enunciado": "Complete a coluna de P ∧ ¬P. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "P ∧ ¬P"],
+          "linhas": [["V"], ["F"]],
+          "resultado": ["F", "F"],
+          "explicacao": "P ∧ ¬P é sempre F: P e ¬P nunca são verdadeiras ao mesmo tempo. É uma contradição.",
+          "dica": "Dá para P e não P valerem juntos?"
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "\"P ∧ ¬P\" é falsa em todas as linhas. Ela é uma:",
+          "opcoes": ["tautologia", "contradição", "contingência"],
+          "correta": 1,
+          "explicacao": "Sempre F é contradição. Sempre V é tautologia. Às vezes V, às vezes F, é contingência.",
+          "dica": "Sempre falsa tem qual nome?"
+        },
+        {
+          "tipo": "regua",
+          "nivel": 3,
+          "enunciado": "Uma proposição composta tem 5 proposições simples. Arraste o marcador até o número de linhas da tabela-verdade.",
+          "min": 0,
+          "max": 64,
+          "passo": 4,
+          "inicial": 16,
+          "correta": 32,
+          "explicacao": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32 linhas.",
+          "dica": "Com 4 proposições são 16 linhas. E com uma a mais?",
+          "armadilha": "Calcular 2 × 5 = 10."
+        },
+        {
+          "tipo": "tabelaVerdade",
+          "nivel": 4,
+          "enunciado": "Complete a coluna de (P → Q) ∧ P. Toque em cada casa para alternar entre V e F.",
+          "colunas": ["P", "Q", "(P → Q) ∧ P"],
+          "linhas": [
+            ["V", "V"],
+            ["V", "F"],
+            ["F", "V"],
+            ["F", "F"]
+          ],
+          "resultado": ["V", "F", "F", "F"],
+          "explicacao": "Ache P → Q (V F V V) e faça o \"e\" com P (V V F F): só a 1ª linha fica V.",
+          "dica": "Resolva primeiro o parêntese."
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Sejam P: \"o servidor foi aprovado\" e Q: \"o servidor foi nomeado\". Se P é verdadeira e Q é falsa, então P → Q é verdadeira.",
+      "certo": false,
+      "explicacao": "V → F é o único caso falso da condicional.",
+      "dica": "Aprovado e não nomeado: a promessa foi cumprida?"
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "A sentença \"Feche a janela e saia\" é uma proposição composta.",
+      "certo": false,
+      "explicacao": "São ordens: não podem ser julgadas V ou F. Não é proposição, simples nem composta.",
+      "dica": "Ordem pode ser verdadeira ou falsa?",
+      "armadilha": "Ver o \"e\" e concluir que é composta."
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Sabendo que P é V, Q é F e R é V, qual o valor de (P ∧ Q) ∨ R?",
+      "opcoes": ["Verdadeiro", "Falso"],
+      "correta": 0,
+      "explicacao": "P ∧ Q é F (Q é falsa). F ∨ R, com R verdadeira, é V.",
+      "dica": "Resolva o parêntese primeiro."
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "A tabela-verdade da proposição (P ∧ Q) → R tem 8 linhas.",
+      "certo": true,
+      "explicacao": "São 3 proposições simples: 2³ = 8 linhas.",
+      "dica": "Conte as letras diferentes."
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 4,
+      "enunciado": "Qual destas proposições é uma tautologia?",
+      "opcoes": ["P ∧ ¬P", "P → P", "P ↔ ¬P", "P ∧ Q"],
+      "correta": 1,
+      "explicacao": "P → P nunca tem V → F, então é sempre V. P ∧ ¬P e P ↔ ¬P são sempre F; P ∧ Q depende.",
+      "dica": "Procure a que nunca cai no caso falso."
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Se \"Ou Carla é juíza, ou Carla é promotora\" é verdadeira e Carla é juíza, então Carla não é promotora.",
+      "certo": true,
+      "explicacao": "No \"ou… ou…\" verdadeiro, só uma parte vale. Sendo juíza, não é promotora.",
+      "dica": "O \"ou… ou…\" aceita as duas?"
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 4,
+      "enunciado": "\"Se o réu confessa, então a pena é reduzida\" é verdadeira, e a pena não foi reduzida. Conclui-se que:",
+      "opcoes": ["o réu confessou.", "o réu não confessou.", "a pena foi aumentada.", "o réu é inocente."],
+      "correta": 1,
+      "explicacao": "Se tivesse confessado, a pena seria reduzida. Como não foi, ele não confessou.",
+      "dica": "Consequente falso numa condicional verdadeira…",
+      "armadilha": "Concluir algo que a frase não diz, como a inocência."
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "A proposição P ∨ Q só é falsa quando P e Q são falsas.",
+      "certo": true,
+      "explicacao": "O \"ou\" inclusivo tem um único caso falso: as duas partes falsas.",
+      "dica": "Quando o \"ou\" falha?"
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 4,
+      "enunciado": "P ↔ Q é falsa. Qual afirmação está correta?",
+      "opcoes": [
+        "P e Q têm o mesmo valor.",
+        "P e Q têm valores diferentes.",
+        "P e Q são verdadeiras.",
+        "P e Q são falsas."
+      ],
+      "correta": 1,
+      "explicacao": "A bicondicional é falsa quando os valores são diferentes.",
+      "dica": "↔ verdadeira pede valores iguais."
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 5,
+      "afirmacao": "Sendo P falsa, a proposição P → (Q ∧ ¬Q) é verdadeira.",
+      "certo": true,
+      "explicacao": "Com antecedente falso, a condicional é V, mesmo com o consequente sempre falso.",
+      "dica": "Olhe só para o antecedente.",
+      "armadilha": "Ver a contradição Q ∧ ¬Q e concluir que tudo é falso."
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 5,
+      "enunciado": "Em quantas linhas da tabela-verdade de (P ∨ Q) ∧ ¬R a proposição é verdadeira?",
+      "opcoes": ["2", "3", "4", "6"],
+      "correta": 1,
+      "explicacao": "¬R exige R falsa: 4 das 8 linhas. Nelas, P ∨ Q é V em 3 (só falha com P e Q falsas). Total: 3.",
+      "dica": "Primeiro fixe R falsa; depois veja o \"ou\".",
+      "armadilha": "Contar só as linhas com R falsa (4)."
+    }
+  ]
+}

@@ -32,4 +32,12 @@ describe('catálogo de matérias', () => {
   it('o último módulo de cada matéria não aponta para outra matéria', () => {
     materias.forEach((m) => expect(proximoModulo(m.modulos, m.modulos[m.modulos.length - 1].id)).toBeNull());
   });
+
+  it('trocar para Raciocínio Lógico abre o módulo em andamento dele', () => {
+    expect(moduloAoTrocarDeMateria('pt-crase', 'raciocinioLogico', {})).toBe('rl-proposicoes');
+  });
+
+  it('módulo atual desconhecido, trocando para Português, cai no 1º módulo', () => {
+    expect(moduloAoTrocarDeMateria('nao-existe', 'portugues', {})).toBe('pt-virgula');
+  });
 });
