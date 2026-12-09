@@ -14,11 +14,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import Svg, { Defs, LinearGradient, Polygon, Rect, Stop } from 'react-native-svg';
 
 import { carreiraPorId } from '@/carreiras/dados';
-import { materiaDoModulo, todosOsModulos } from '@/conteudo/materias';
+import { materiaDoModulo, materias, todosOsModulos } from '@/conteudo/materias';
 import { modulosEmRevisao } from '@/conteudo/trilha';
 import { AnelDaMetaQueEnche, LuzDaSequenciaQueAcende } from '@/componentes/animados/IconesAnimados';
 import { Aviso, useAviso } from '@/componentes/Aviso';
 import { Botao } from '@/componentes/Botao';
+import { TrocarMateria } from '@/componentes/TrocarMateria';
 import {
   ALTURA_DA_LINHA,
   ALTURA_DO_FAROL,
@@ -41,7 +42,16 @@ import {
 import { vencidas } from '@/revisao/agenda';
 import { haptico } from '@/servicos/haptico';
 import { acaoPrincipal } from '@/trilha/acoes';
-import { IconeBussola, IconeCadeado, IconeEscudo, IconeFarol, IconeModulos, IconeRevisao, IconeSeta } from '@/icones';
+import {
+  IconeBussola,
+  IconeCadeado,
+  IconeEscudo,
+  IconeFarol,
+  IconeMaterias,
+  IconeModulos,
+  IconeRevisao,
+  IconeSeta,
+} from '@/icones';
 import { duracao } from '@/tema/movimento';
 import { alvoMinimo, cor, fonte, limites, movimento, raio, tamanho } from '@/tema/tokens';
 
@@ -154,6 +164,7 @@ export default function Trilha() {
   const [alvoDoPulo, setAlvoDoPulo] = useState<number | null>(null);
   const [limiteDeDesafio, setLimiteDeDesafio] = useState(false);
   const [listaAberta, setListaAberta] = useState(false);
+  const [materiasAbertas, setMateriasAbertas] = useState(false);
   const [largura, setLargura] = useState(0);
   const [alturaVisivel, setAlturaVisivel] = useState(0);
   const rolagem = useRef<ScrollViewInstance>(null);
@@ -172,7 +183,7 @@ export default function Trilha() {
 
   const farolAceso = concluidas >= totalDeNos;
   // Com um cartão aberto, o botão do rodapé some: dois âmbares disputavam o mesmo lugar.
-  const algumCartaoAberto = (cartaoAberto && !farolAceso) || listaAberta || alvoDoPulo !== null;
+  const algumCartaoAberto = (cartaoAberto && !farolAceso) || listaAberta || materiasAbertas || alvoDoPulo !== null;
   const vezDoFarol = concluidas === indiceDoFarol;
   // Centro do nó atual, contado do topo da rolagem (o farol fica no alto e as partes descem da última à primeira).
   const linhaDoAtual = partes.length - 1 - Math.min(concluidas, partes.length - 1);
@@ -341,6 +352,18 @@ export default function Trilha() {
             }${modulosEmRevisao.has(modulo.id) ? ' · conteúdo em revisão' : ''}`}
           </Text>
         </View>
+        {materias.length > 1 ? (
+          <Pressable
+            onPress={() => {
+              haptico.leve();
+              setMateriasAbertas(true);
+            }}
+            accessibilityRole="button"
+            accessibilityLabel="Trocar matéria"
+            style={estilos.bannerBotao}>
+            <IconeMaterias tamanho={24} cor={cor.textoSobreMare} />
+          </Pressable>
+        ) : null}
         <Pressable
           onPress={() => {
             haptico.leve();
@@ -525,6 +548,21 @@ export default function Trilha() {
                 );
               })}
             </View>
+          </Animated.View>
+        </Animated.View>
+      ) : null}
+
+      {materiasAbertas ? (
+        <Animated.View entering={FadeIn.duration(duracao.transicao)} style={StyleSheet.absoluteFill}>
+          <Pressable
+            style={estilos.fundoCartao}
+            onPress={() => setMateriasAbertas(false)}
+            accessibilityLabel="Fechar"
+          />
+          <Animated.View entering={FadeInDown.duration(220)} style={estilos.cartao}>
+            <Text style={estilos.cartaoTitulo}>Trocar matéria</Text>
+            <Text style={estilos.cartaoSub}>Escolha o que estudar hoje. Cada matéria guarda onde você parou.</Text>
+            <TrocarMateria aoEscolher={() => setMateriasAbertas(false)} />
           </Animated.View>
         </Animated.View>
       ) : null}

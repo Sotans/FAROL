@@ -1,9 +1,23 @@
+import type { Materia } from '@/conteudo/materias';
 import type { Modulo } from '@/conteudo/tipos';
+import { modulosEmRevisao } from '@/conteudo/trilha';
 import { farolAceso, progressoDe, type ProgressoDosModulos } from '@/estado/modulos';
 
 /** Quantos faróis a pessoa já acendeu na trilha. */
 export function faroisAcesos(trilha: readonly Modulo[], modulos: ProgressoDosModulos): number {
   return trilha.filter((m) => farolAceso(modulos, m)).length;
+}
+
+/** Uma linha do cartão "Trocar matéria": faróis acesos e se há conteúdo ainda em revisão. */
+export function resumoDaMateria(
+  m: Materia,
+  modulos: ProgressoDosModulos,
+): { acesos: number; total: number; emRevisao: boolean } {
+  return {
+    acesos: faroisAcesos(m.modulos, modulos),
+    total: m.modulos.length,
+    emRevisao: m.modulos.some((x) => modulosEmRevisao.has(x.id)),
+  };
 }
 
 export type Conquista = { id: string; titulo: string; descricao: string; alcancada: boolean };

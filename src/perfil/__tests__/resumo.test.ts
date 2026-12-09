@@ -1,8 +1,9 @@
+import { materias } from '@/conteudo/materias';
 import { moduloCrase } from '@/conteudo/portugues/crase';
 import type { Modulo } from '@/conteudo/tipos';
 import { trilhaDePortugues } from '@/conteudo/trilha';
 import { totalDeNos } from '@/estado/modulos';
-import { conquistas, faroisAcesos, formatarNumero } from '../resumo';
+import { conquistas, faroisAcesos, formatarNumero, resumoDaMateria } from '../resumo';
 
 const [primeiro, segundo] = trilhaDePortugues;
 
@@ -64,5 +65,18 @@ describe('faróis de várias matérias', () => {
     expect(faroisAcesos([moduloCrase, outra], { [moduloCrase.id]: aceso(moduloCrase), [outra.id]: aceso(outra) })).toBe(
       2,
     );
+  });
+});
+
+describe('resumoDaMateria', () => {
+  const portugues = materias.find((m) => m.id === 'portugues')!;
+
+  it('sem progresso: nenhum farol, e marca o conteúdo em revisão', () => {
+    expect(resumoDaMateria(portugues, {})).toEqual({ acesos: 0, total: 2, emRevisao: true });
+  });
+
+  it('conta o farol aceso da Crase', () => {
+    const modulos = { [moduloCrase.id]: { concluidas: totalDeNos(moduloCrase), dominadas: [] } };
+    expect(resumoDaMateria(portugues, modulos).acesos).toBe(1);
   });
 });
