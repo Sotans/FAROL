@@ -74,3 +74,12 @@ export function migrarProgresso<T extends Record<string, unknown>>(
   const moduloAtual = (resto as { moduloAtual?: string }).moduloAtual ?? primeiroModulo;
   return { ...resto, modulos, moduloAtual };
 }
+
+/**
+ * O módulo em que a pessoa está numa trilha: o primeiro liberado cujo farol ainda não acendeu.
+ * Com todos os faróis acesos, o último. Usado ao trocar de matéria.
+ */
+export function moduloEmAndamento(trilha: readonly Modulo[], modulos: ProgressoDosModulos): Modulo {
+  const emAndamento = trilha.find((m, i) => moduloLiberado(trilha, modulos, i) && !farolAceso(modulos, m));
+  return emAndamento ?? trilha[trilha.length - 1];
+}

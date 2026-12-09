@@ -1,0 +1,41 @@
+import {
+  materiaDoModulo,
+  materias,
+  moduloAoTrocarDeMateria,
+  moduloPorId,
+  todosOsModulos,
+} from '@/conteudo/materias';
+import { proximoModulo } from '@/estado/modulos';
+
+describe('catálogo de matérias', () => {
+  it('os ids dos módulos são únicos', () => {
+    const ids = todosOsModulos.map((m) => m.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it('cada módulo está na matéria dele', () => {
+    materias.forEach((materia) => materia.modulos.forEach((m) => expect(m.materia).toBe(materia.id)));
+  });
+
+  it('acha a matéria e o módulo pelo id', () => {
+    expect(materiaDoModulo('pt-crase').id).toBe('portugues');
+    expect(moduloPorId('pt-crase').id).toBe('pt-crase');
+  });
+
+  it('id desconhecido cai no 1º módulo de Português', () => {
+    expect(moduloPorId('nao-existe').id).toBe(materias[0].modulos[0].id);
+    expect(materiaDoModulo('nao-existe').id).toBe('portugues');
+  });
+
+  it('trocar para a matéria atual não muda nada', () => {
+    expect(moduloAoTrocarDeMateria('pt-crase', 'portugues', {})).toBe('pt-crase');
+  });
+
+  it('matéria sem módulos não muda o módulo atual', () => {
+    expect(moduloAoTrocarDeMateria('pt-crase', 'administrativo', {})).toBe('pt-crase');
+  });
+
+  it('o último módulo de cada matéria não aponta para outra matéria', () => {
+    materias.forEach((m) => expect(proximoModulo(m.modulos, m.modulos[m.modulos.length - 1].id)).toBeNull());
+  });
+});

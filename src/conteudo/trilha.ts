@@ -14,7 +14,3 @@ export const trilhaDePortugues: readonly Modulo[] = [moduloVirgula, moduloCrase]
 
 /** Módulos cujo conteúdo ainda não passou pela conferência do fundador (docs/14, seção 5). */
 export const modulosEmRevisao: ReadonlySet<string> = new Set(['pt-virgula']);
-
-export function moduloPorId(id: string): Modulo {
-  return trilhaDePortugues.find((m) => m.id === id) ?? trilhaDePortugues[0];
-}

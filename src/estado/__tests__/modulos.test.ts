@@ -5,6 +5,7 @@ import {
   farolAceso,
   mesclarModulos,
   migrarProgresso,
+  moduloEmAndamento,
   moduloLiberado,
   proximoModulo,
   totalDeNos,
@@ -78,5 +79,28 @@ describe('mesclarModulos', () => {
       'pt-virgula': { concluidas: 1, dominadas: [] },
     });
     expect(totalDeNos(moduloCrase)).toBe(moduloCrase.partes.length + 1);
+  });
+});
+
+describe('moduloEmAndamento', () => {
+  const [a, b] = [moduloVirgula, moduloCrase];
+  const c = { ...moduloCrase, id: 'pt-c' };
+  const trilha = [a, b, c];
+  const aceso = (m: typeof a) => ({ concluidas: totalDeNos(m), dominadas: [] });
+
+  it('sem progresso: o primeiro', () => {
+    expect(moduloEmAndamento(trilha, {}).id).toBe(a.id);
+  });
+
+  it('com o farol do primeiro aceso: o segundo', () => {
+    expect(moduloEmAndamento(trilha, { [a.id]: aceso(a) }).id).toBe(b.id);
+  });
+
+  it('o primeiro liberado ainda sem farol, mesmo com progresso mais à frente', () => {
+    expect(moduloEmAndamento(trilha, { [b.id]: { concluidas: 2, dominadas: [] } }).id).toBe(a.id);
+  });
+
+  it('todos os faróis acesos: o último', () => {
+    expect(moduloEmAndamento(trilha, { [a.id]: aceso(a), [b.id]: aceso(b), [c.id]: aceso(c) }).id).toBe(c.id);
   });
 });

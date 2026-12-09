@@ -5,7 +5,7 @@ import type { CarreiraId } from '@/carreiras/dados';
 import type { Cabelo, CorDoCabelo, TomDePele } from '@/componentes/Personagem';
 import { esquecerVistos } from '@/componentes/animados/vistos';
 import type { Mapa } from '@/diagnostico/dados';
-import { moduloPorId, trilhaDePortugues } from '@/conteudo/trilha';
+import { materiaDoModulo, materias, moduloAoTrocarDeMateria, moduloPorId, type IdMateria } from '@/conteudo/materias';
 import type { Modulo } from '@/conteudo/tipos';
 import type { ModoDeErro } from '@/licao/tipos';
 import { registrar, type Nota, type Revisoes } from '@/revisao/agenda';
@@ -81,6 +81,8 @@ type Progresso = Estado & {
   totalDeNos: number;
   /** Troca o módulo em uso, se estiver liberado. */
   escolherModulo: (id: string) => void;
+  /** Troca a matéria do dia: abre o módulo em andamento dela. A matéria atual não muda nada. */
+  escolherMateria: (id: IdMateria) => void;
   /** false até o estado salvo ser lido do aparelho. */
   carregado: boolean;
   nuvem: StatusDaNuvem;
@@ -137,7 +139,7 @@ export const estadoInicial: Estado = {
   corDoCabeloDoGuia: 'escuro',
   metaDiaria: 1,
   mapa: null,
-  moduloAtual: trilhaDePortugues[0].id,
+  moduloAtual: materias[0].modulos[0].id,
   modulos: {},
   licoesHoje: 0,
   desafiosHoje: 0,
@@ -377,9 +379,19 @@ export function ProgressoProvider({ children }: { children: ReactNode }) {
   const escolherModulo = useCallback(
     (id: string) =>
       alterar((e) => {
-        const indice = trilhaDePortugues.findIndex((m) => m.id === id);
-        if (indice < 0 || e.moduloAtual === id || !moduloLiberado(trilhaDePortugues, e.modulos, indice)) return e;
+        const trilha = materiaDoModulo(id).modulos;
+        const indice = trilha.findIndex((m) => m.id === id);
+        if (indice < 0 || e.moduloAtual === id || !moduloLiberado(trilha, e.modulos, indice)) return e;
         return { ...e, moduloAtual: id };
+      }),
+    [alterar],
+  );
+
+  const escolherMateria = useCallback(
+    (id: IdMateria) =>
+      alterar((e) => {
+        const moduloAtual = moduloAoTrocarDeMateria(e.moduloAtual, id, e.modulos);
+        return moduloAtual === e.moduloAtual ? e : { ...e, moduloAtual };
       }),
     [alterar],
   );
@@ -461,6 +473,7 @@ export function ProgressoProvider({ children }: { children: ReactNode }) {
       indiceDoFarol: modulo.partes.length,
       totalDeNos: totalDeNos(modulo),
       escolherModulo,
+      escolherMateria,
       carregado,
       nuvem,
       conta,
@@ -496,6 +509,7 @@ export function ProgressoProvider({ children }: { children: ReactNode }) {
       modulo,
       progressoAtual,
       escolherModulo,
+      escolherMateria,
       carregado,
       nuvem,
       conta,
