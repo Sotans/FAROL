@@ -11,6 +11,7 @@ import { GuiaIlustrado, temGuiaIlustrado } from '@/componentes/Ilustracoes';
 import { carreiraPorId } from '@/carreiras/dados';
 import { motivoParaCadastrar } from '@/conta/regras';
 import { materiaDoModulo } from '@/conteudo/materias';
+import { duracaoDoDiagnostico } from '@/diagnostico/dados';
 import { proximoModulo } from '@/estado/modulos';
 import { textoDeDias, useProgresso } from '@/estado/progresso';
 import { QUESTOES_DO_FAROL } from '@/licao/montar';
@@ -163,7 +164,7 @@ export default function Conclusao() {
             <>
               <Text style={estilos.cartaoTitulo}>Vamos descobrir seu ponto de partida?</Text>
               <Text style={estilos.cartaoSub}>
-                6 perguntas rápidas, 2 minutos. Sem nota: só para ajustar sua trilha a você.
+                {duracaoDoDiagnostico()}. Sem nota: só para ajustar sua trilha a você.
               </Text>
               <View style={estilos.botoes}>
                 <Botao rotulo="Descobrir meu ponto de partida" onPress={() => router.replace('/diagnostico')} />

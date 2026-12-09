@@ -87,4 +87,4 @@ As chaves têm o prefixo da lei (`8112:`, `8429:`, `cf:`), no formato de `src/co
 4. **Retroatividade da Lei 14.230/2021** (STF, Tema 1199): o módulo segue o texto atual e não trata de casos anteriores à lei. Conferir se vale uma questão sobre isso.
 5. **Ordem:** licitações tem mais incidência que improbidade (seção 3). A ordem segue a escolha do fundador; trocar é mudar só o catálogo.
 6. **Estatutos estaduais e municipais:** a Lei 8.112 vale para servidores federais. Em concursos estaduais e municipais cai o estatuto local; o módulo diz isso no nome.
-7. **Diagnóstico:** não há questões de Administrativo no diagnóstico, então o convite "Descobrir meu ponto de partida" não aparece nessa trilha.
+7. ~~**Diagnóstico:**~~ resolvido: o diagnóstico tem 3 questões de Administrativo (docs/superpowers/specs/2026-12-09-diagnostico-administrativo-design.md). Conferir se os três assuntos (agente público, requisitos da Lei 8.112, improbidade só com dolo) medem bem o ponto de partida.

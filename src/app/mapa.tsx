@@ -7,7 +7,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Botao } from '@/componentes/Botao';
 import { GuiaIlustrado, temGuiaIlustrado } from '@/componentes/Ilustracoes';
 import { carreiraPorId } from '@/carreiras/dados';
-import { rotuloMateria, rotuloNivel, type Materia, type ResultadoDaMateria } from '@/diagnostico/dados';
+import { materiasDoMapa, rotuloMateria, rotuloNivel, type ResultadoDaMateria } from '@/diagnostico/dados';
 import { useProgresso } from '@/estado/progresso';
 import { haptico } from '@/servicos/haptico';
 import { tocar } from '@/servicos/som';
@@ -25,7 +25,7 @@ export default function MapaDoPontoDePartida() {
 
   if (!mapa) return <Redirect href="/" />;
 
-  const materias: Materia[] = ['portugues', 'constitucional'];
+  const materias = materiasDoMapa(mapa);
   const podePular = mapa.portugues.nivel !== 'iniciante';
 
   return (
