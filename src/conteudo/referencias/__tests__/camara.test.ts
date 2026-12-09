@@ -69,6 +69,16 @@ describe('situacaoPelasNotas', () => {
   it('referência a ADI é decisão judicial', () => {
     expect(situacaoPelasNotas('texto (Vide ADIs nºs 7.042 e 7.043/2021 )')).toBe('decisaoJudicial');
   });
+  it('dispositivo declarado inconstitucional é decisão judicial', () => {
+    expect(
+      situacaoPelasNotas(
+        'Não poderá retornar. (Parágrafo declarado inconstitucional, em controle concentrado, pelo STF)',
+      ),
+    ).toBe('decisaoJudicial');
+    expect(textoSemNotas('Não poderá retornar. (Parágrafo declarado inconstitucional pelo STF)')).toBe(
+      'Não poderá retornar.',
+    );
+  });
   it('acréscimo por lei é vigente', () => {
     expect(situacaoPelasNotas('texto (Parágrafo acrescido pela Lei nº 14.230, de 25/10/2021)')).toBe('vigente');
   });

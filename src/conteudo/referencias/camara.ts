@@ -12,7 +12,11 @@ export type LeiDaCamara = '8112' | '8429';
  * serve de base de questão até o fundador decidir. Lista escrita à mão; conferir no doc 20.
  */
 export const DECISOES_CONHECIDAS: Record<LeiDaCamara, Record<string, string>> = {
-  '8112': {},
+  '8112': {
+    'art20.caput':
+      'Prazo de 24 meses superado: estágio e estabilidade em três anos (CF, art. 41, EC 19/1998; STF e STJ)',
+    'art21.caput': 'Estabilidade em dois anos superada: são três anos (CF, art. 41, EC 19/1998)',
+  },
   '8429': {
     'art1.p8': 'ADI 7236 (liminar de 27/12/2022): conferir com o fundador',
     'art12.p1': 'ADI 7236 (liminar de 27/12/2022): conferir com o fundador',
@@ -88,7 +92,8 @@ export function dispositivosDaPagina(html: string): Record<string, string> {
   return saida;
 }
 
-const NOTA = /\([^()]*?(?:redação dada|acrescid|incluíd|revogad|renumerad|vide\b|vetad|alterad)[^()]*\)/gi;
+const NOTA =
+  /\([^()]*?(?:redação dada|acrescid|incluíd|revogad|renumerad|vide\b|vetad|alterad|inconstitucional|suspens)[^()]*\)/gi;
 
 function notas(bruto: string): string[] {
   return bruto.match(NOTA) ?? [];
@@ -98,7 +103,7 @@ function notas(bruto: string): string[] {
 export function situacaoPelasNotas(bruto: string): Situacao {
   const n = notas(bruto);
   if (n.some((x) => /revogad[oa]|vetad[oa]/i.test(x))) return 'revogado';
-  if (n.some((x) => /\bAD(?:I|C|O|PF)s?\b|suspens/i.test(x))) return 'decisaoJudicial';
+  if (n.some((x) => /\bAD(?:I|C|O|PF)s?\b|suspens|inconstitucional/i.test(x))) return 'decisaoJudicial';
   return 'vigente';
 }
 
