@@ -4,9 +4,7 @@
   "nome": "Porcentagem, razão e proporção",
   "incidencia": 0.15,
   "banca": "Cebraspe, FGV, FCC e Vunesp",
-  "fontes": [
-    "docs/18-mapa-raciocinio-logico.md, seção 1 (F3 a F5)"
-  ],
+  "fontes": ["docs/18-mapa-raciocinio-logico.md, seção 1 (F3 a F5)"],
   "duvidas": [
     "Notação decimal com vírgula e milhar com ponto, como nas provas.",
     "Na proporção, a tela mostra a/b = c/x; na inversa, a pessoa precisa inverter uma razão antes de montar. Conferir se isso fica claro para quem ainda não domina.",
@@ -22,26 +20,11 @@
           "nivel": 1,
           "enunciado": "Ligue cada porcentagem à fração de mesmo valor.",
           "pares": [
-            [
-              "50%",
-              "1/2"
-            ],
-            [
-              "25%",
-              "1/4"
-            ],
-            [
-              "10%",
-              "1/10"
-            ],
-            [
-              "20%",
-              "1/5"
-            ],
-            [
-              "75%",
-              "3/4"
-            ]
+            ["50%", "1/2"],
+            ["25%", "1/4"],
+            ["10%", "1/10"],
+            ["20%", "1/5"],
+            ["75%", "3/4"]
           ],
           "explicacao": "Porcentagem é fração de denominador 100: 25% = 25/100 = 1/4; 20% = 20/100 = 1/5.",
           "dica": "Escreva cada uma sobre 100 e simplifique."
@@ -61,11 +44,7 @@
           "tipo": "multipla",
           "nivel": 2,
           "enunciado": "Quanto é 25% de 240?",
-          "opcoes": [
-            "48",
-            "60",
-            "96"
-          ],
+          "opcoes": ["48", "60", "96"],
           "correta": 1,
           "explicacao": "25% é um quarto: 240 ÷ 4 = 60.",
           "dica": "25% = 1/4."
@@ -93,11 +72,7 @@
           "tipo": "multipla",
           "nivel": 3,
           "enunciado": "Em um concurso, 18 dos 120 inscritos faltaram. Que porcentagem faltou?",
-          "opcoes": [
-            "12%",
-            "15%",
-            "18%"
-          ],
+          "opcoes": ["12%", "15%", "18%"],
           "correta": 1,
           "explicacao": "18 ÷ 120 = 0,15 = 15%.",
           "dica": "Divida a parte pelo todo.",
@@ -107,11 +82,7 @@
           "tipo": "completar",
           "nivel": 3,
           "enunciado": "Complete: 3/5 corresponde a ___ .",
-          "opcoes": [
-            "35%",
-            "60%",
-            "53%"
-          ],
+          "opcoes": ["35%", "60%", "53%"],
           "correta": 1,
           "explicacao": "3/5 = 0,6 = 60%. Outra forma: 1/5 = 20%, então 3/5 = 60%.",
           "dica": "Quanto vale 1/5 em porcentagem?",
@@ -154,11 +125,7 @@
           "tipo": "completar",
           "nivel": 2,
           "enunciado": "Complete: dar 15% de desconto é multiplicar o preço por ___ .",
-          "opcoes": [
-            "0,15",
-            "0,85",
-            "1,15"
-          ],
+          "opcoes": ["0,15", "0,85", "1,15"],
           "correta": 1,
           "explicacao": "Com 15% de desconto, paga-se 85% do preço: fator 0,85.",
           "dica": "Quanto do preço sobra?",
@@ -181,11 +148,7 @@
           "tipo": "multipla",
           "nivel": 2,
           "enunciado": "Qual fator corresponde a um aumento de 35%?",
-          "opcoes": [
-            "0,35",
-            "1,35",
-            "3,5"
-          ],
+          "opcoes": ["0,35", "1,35", "3,5"],
           "correta": 1,
           "explicacao": "1 + 0,35 = 1,35.",
           "dica": "Some o aumento ao valor inteiro."
@@ -206,11 +169,7 @@
           "tipo": "multipla",
           "nivel": 3,
           "enunciado": "Um produto passou de R$ 80 para R$ 100. De quanto foi o aumento?",
-          "opcoes": [
-            "20%",
-            "25%",
-            "80%"
-          ],
+          "opcoes": ["20%", "25%", "80%"],
           "correta": 1,
           "explicacao": "Subiu 20 sobre o preço antigo, 80: 20 ÷ 80 = 25%.",
           "dica": "A base é o valor de antes.",
@@ -228,11 +187,7 @@
           "tipo": "multipla",
           "nivel": 3,
           "enunciado": "Depois de um desconto de 20%, um livro custa R$ 64. Qual era o preço original?",
-          "opcoes": [
-            "R$ 76,80",
-            "R$ 80,00",
-            "R$ 84,00"
-          ],
+          "opcoes": ["R$ 76,80", "R$ 80,00", "R$ 84,00"],
           "correta": 1,
           "explicacao": "64 é 80% do original: 64 ÷ 0,8 = 80.",
           "dica": "R$ 64 corresponde a quantos por cento do preço original?",
@@ -269,11 +224,7 @@
           "tipo": "multipla",
           "nivel": 2,
           "enunciado": "Dois aumentos seguidos de 10% correspondem a multiplicar o valor por:",
-          "opcoes": [
-            "1,2",
-            "1,21",
-            "1,1"
-          ],
+          "opcoes": ["1,2", "1,21", "1,1"],
           "correta": 1,
           "explicacao": "1,1 × 1,1 = 1,21: aumento total de 21%.",
           "dica": "Multiplique os fatores.",
@@ -292,22 +243,10 @@
           "tipo": "passoAPasso",
           "nivel": 3,
           "enunciado": "Um preço de R$ 200 subiu 10% e depois caiu 10%. Complete o passo que falta.",
-          "passos": [
-            "Comece com 200.",
-            "Aumento de 10%: 200 → 220.",
-            "Queda de 10% sobre 220: 220 → ___"
-          ],
-          "opcoes": [
-            "200",
-            "198",
-            "202"
-          ],
+          "passos": ["Comece com 200.", "Aumento de 10%: 200 → 220.", "Queda de 10% sobre 220: 220 → ___"],
+          "opcoes": ["200", "198", "202"],
           "correta": 1,
-          "resultados": [
-            "Total: ficou igual.",
-            "Total: queda de 1%.",
-            "Total: alta de 1%."
-          ],
+          "resultados": ["Total: ficou igual.", "Total: queda de 1%.", "Total: alta de 1%."],
           "explicacao": "10% de 220 são 22. 220 − 22 = 198: no total, queda de 1%.",
           "dica": "A queda é calculada sobre 220."
         },
@@ -315,22 +254,10 @@
           "tipo": "passoAPasso",
           "nivel": 3,
           "enunciado": "Uma ação de R$ 50 caiu 20% e depois subiu 20%. Complete o passo que falta.",
-          "passos": [
-            "Comece com 50.",
-            "Queda de 20%: 50 → 40.",
-            "Alta de 20% sobre 40: 40 → ___"
-          ],
-          "opcoes": [
-            "50",
-            "48",
-            "52"
-          ],
+          "passos": ["Comece com 50.", "Queda de 20%: 50 → 40.", "Alta de 20% sobre 40: 40 → ___"],
+          "opcoes": ["50", "48", "52"],
           "correta": 1,
-          "resultados": [
-            "Total: ficou igual.",
-            "Total: queda de 4%.",
-            "Total: alta de 4%."
-          ],
+          "resultados": ["Total: ficou igual.", "Total: queda de 4%.", "Total: alta de 4%."],
           "explicacao": "20% de 40 são 8. 40 + 8 = 48: no total, queda de 4%.",
           "dica": "A alta é calculada sobre 40."
         },
@@ -338,11 +265,7 @@
           "tipo": "multipla",
           "nivel": 3,
           "enunciado": "Um aluguel subiu 20% em um ano e 10% no outro. Qual foi o aumento total?",
-          "opcoes": [
-            "30%",
-            "32%",
-            "22%"
-          ],
+          "opcoes": ["30%", "32%", "22%"],
           "correta": 1,
           "explicacao": "1,2 × 1,1 = 1,32: aumento total de 32%.",
           "dica": "Multiplique os fatores.",
@@ -360,22 +283,10 @@
           "tipo": "passoAPasso",
           "nivel": 4,
           "enunciado": "R$ 1.000 rendem 10% ao mês, com juros sobre juros, por 2 meses. Complete o passo que falta.",
-          "passos": [
-            "Comece com 1.000.",
-            "1º mês: 1.000 → 1.100.",
-            "2º mês: 10% sobre 1.100 → ___"
-          ],
-          "opcoes": [
-            "1.200",
-            "1.210",
-            "1.110"
-          ],
+          "passos": ["Comece com 1.000.", "1º mês: 1.000 → 1.100.", "2º mês: 10% sobre 1.100 → ___"],
+          "opcoes": ["1.200", "1.210", "1.110"],
           "correta": 1,
-          "resultados": [
-            "Total: 20% de rendimento.",
-            "Total: 21% de rendimento.",
-            "Total: 11% de rendimento."
-          ],
+          "resultados": ["Total: 20% de rendimento.", "Total: 21% de rendimento.", "Total: 11% de rendimento."],
           "explicacao": "10% de 1.100 são 110. 1.100 + 110 = 1.210: rendimento de 21%.",
           "dica": "Os juros do 2º mês são sobre 1.100.",
           "armadilha": "Calcular os juros sempre sobre 1.000 (juros simples)."
@@ -384,11 +295,7 @@
           "tipo": "multipla",
           "nivel": 4,
           "enunciado": "Depois de um aumento de 25%, que desconto faz o preço voltar ao original?",
-          "opcoes": [
-            "25%",
-            "20%",
-            "15%"
-          ],
+          "opcoes": ["25%", "20%", "15%"],
           "correta": 1,
           "explicacao": "1 ÷ 1,25 = 0,8: é preciso pagar 80%, um desconto de 20%.",
           "dica": "Qual fator desfaz o 1,25?",
@@ -404,11 +311,7 @@
           "tipo": "multipla",
           "nivel": 1,
           "enunciado": "Numa sala há 12 homens e 18 mulheres. Qual a razão entre homens e mulheres?",
-          "opcoes": [
-            "2/3",
-            "3/2",
-            "12/30"
-          ],
+          "opcoes": ["2/3", "3/2", "12/30"],
           "correta": 0,
           "explicacao": "12/18 = 2/3. A ordem importa: homens primeiro.",
           "dica": "Homens em cima, mulheres embaixo.",
@@ -426,11 +329,7 @@
           "tipo": "completar",
           "nivel": 2,
           "enunciado": "Complete: num mapa de escala 1:1.000, 1 cm representa ___ .",
-          "opcoes": [
-            "1 m",
-            "10 m",
-            "100 m"
-          ],
+          "opcoes": ["1 m", "10 m", "100 m"],
           "correta": 1,
           "explicacao": "1 cm no mapa é 1.000 cm reais, ou seja, 10 m.",
           "dica": "1 m = 100 cm."
@@ -450,11 +349,7 @@
           "tipo": "multipla",
           "nivel": 3,
           "enunciado": "Um mapa tem escala 1:50.000. Uma distância de 4 cm no mapa corresponde a:",
-          "opcoes": [
-            "2 km",
-            "20 km",
-            "200 m"
-          ],
+          "opcoes": ["2 km", "20 km", "200 m"],
           "correta": 0,
           "explicacao": "4 × 50.000 = 200.000 cm = 2.000 m = 2 km.",
           "dica": "1 km = 100.000 cm.",
@@ -484,11 +379,7 @@
           "tipo": "multipla",
           "nivel": 3,
           "enunciado": "Dividindo R$ 900 entre Ana e Beto na razão de 4 para 5, Ana recebe:",
-          "opcoes": [
-            "R$ 400",
-            "R$ 450",
-            "R$ 500"
-          ],
+          "opcoes": ["R$ 400", "R$ 450", "R$ 500"],
           "correta": 0,
           "explicacao": "São 9 partes de R$ 100. Ana fica com 4 partes: R$ 400.",
           "dica": "Quanto vale cada parte?"
@@ -536,23 +427,11 @@
           "tipo": "proporcao",
           "nivel": 2,
           "enunciado": "Em 3 horas, um servidor analisa 12 processos. Quantos analisa em 5 horas? Escolha a relação e arraste os números.",
-          "fichas": [
-            3,
-            5,
-            12
-          ],
+          "fichas": [3, 5, 12],
           "relacao": "direta",
           "montagens": [
-            [
-              3,
-              5,
-              12
-            ],
-            [
-              3,
-              12,
-              5
-            ]
+            [3, 5, 12],
+            [3, 12, 5]
           ],
           "explicacao": "Mais horas, mais processos: direta. 3/5 = 12/x, x = 5 × 12 ÷ 3 = 20.",
           "dica": "Com mais tempo, ele analisa mais ou menos?",
@@ -573,23 +452,11 @@
           "tipo": "proporcao",
           "nivel": 3,
           "enunciado": "Com 8 litros de tinta, pintam-se 40 m² de parede. Quantos m² se pintam com 14 litros? Escolha a relação e arraste os números.",
-          "fichas": [
-            8,
-            14,
-            40
-          ],
+          "fichas": [8, 14, 40],
           "relacao": "direta",
           "montagens": [
-            [
-              8,
-              14,
-              40
-            ],
-            [
-              8,
-              40,
-              14
-            ]
+            [8, 14, 40],
+            [8, 40, 14]
           ],
           "explicacao": "Mais tinta, mais parede: direta. 8/14 = 40/x, x = 14 × 40 ÷ 8 = 70.",
           "dica": "Com mais tinta, pinta-se mais ou menos?",
@@ -599,11 +466,7 @@
           "tipo": "multipla",
           "nivel": 3,
           "enunciado": "Uma receita usa 300 g de farinha para 4 pessoas. Para 10 pessoas, são necessários:",
-          "opcoes": [
-            "600 g",
-            "750 g",
-            "1.200 g"
-          ],
+          "opcoes": ["600 g", "750 g", "1.200 g"],
           "correta": 1,
           "explicacao": "300 ÷ 4 = 75 g por pessoa. 75 × 10 = 750 g.",
           "dica": "Quanto vai por pessoa?"
@@ -632,23 +495,11 @@
           "tipo": "proporcao",
           "nivel": 4,
           "enunciado": "Um técnico digita 450 palavras em 10 minutos. Quantas palavras digita em 24 minutos? Escolha a relação e arraste os números.",
-          "fichas": [
-            10,
-            24,
-            450
-          ],
+          "fichas": [10, 24, 450],
           "relacao": "direta",
           "montagens": [
-            [
-              10,
-              24,
-              450
-            ],
-            [
-              10,
-              450,
-              24
-            ]
+            [10, 24, 450],
+            [10, 450, 24]
           ],
           "explicacao": "Mais tempo, mais palavras: direta. 10/24 = 450/x, x = 24 × 450 ÷ 10 = 1.080.",
           "dica": "Com mais tempo, digita mais ou menos?",
@@ -672,11 +523,7 @@
           "tipo": "multipla",
           "nivel": 2,
           "enunciado": "4 servidores fazem um trabalho em 6 dias. 8 servidores, no mesmo ritmo, fazem em:",
-          "opcoes": [
-            "3 dias",
-            "12 dias",
-            "4 dias"
-          ],
+          "opcoes": ["3 dias", "12 dias", "4 dias"],
           "correta": 0,
           "explicacao": "Dobrou o número de servidores, o tempo cai pela metade: 3 dias.",
           "dica": "Com o dobro de gente, o tempo…",
@@ -686,23 +533,11 @@
           "tipo": "proporcao",
           "nivel": 2,
           "enunciado": "A 60 km/h, uma viagem leva 4 horas. Quanto tempo leva a 80 km/h? Escolha a relação e arraste os números.",
-          "fichas": [
-            60,
-            80,
-            4
-          ],
+          "fichas": [60, 80, 4],
           "relacao": "inversa",
           "montagens": [
-            [
-              80,
-              60,
-              4
-            ],
-            [
-              80,
-              4,
-              60
-            ]
+            [80, 60, 4],
+            [80, 4, 60]
           ],
           "explicacao": "Mais rápido, menos tempo: inversa. Invertendo a razão das velocidades: 80/60 = 4/x, x = 60 × 4 ÷ 80 = 3 h.",
           "dica": "Mais velocidade, mais ou menos tempo?",
@@ -721,23 +556,11 @@
           "tipo": "proporcao",
           "nivel": 3,
           "enunciado": "6 máquinas produzem um lote em 10 horas. Em quanto tempo 4 máquinas produzem o mesmo lote? Escolha a relação e arraste os números.",
-          "fichas": [
-            6,
-            4,
-            10
-          ],
+          "fichas": [6, 4, 10],
           "relacao": "inversa",
           "montagens": [
-            [
-              4,
-              6,
-              10
-            ],
-            [
-              4,
-              10,
-              6
-            ]
+            [4, 6, 10],
+            [4, 10, 6]
           ],
           "explicacao": "Menos máquinas, mais tempo: inversa. 4/6 = 10/x, x = 6 × 10 ÷ 4 = 15 h.",
           "dica": "Com menos máquinas, leva mais ou menos tempo?",
@@ -747,11 +570,7 @@
           "tipo": "multipla",
           "nivel": 3,
           "enunciado": "Uma obra com 12 operários termina em 30 dias. Com 18 operários, no mesmo ritmo, termina em:",
-          "opcoes": [
-            "20 dias",
-            "45 dias",
-            "24 dias"
-          ],
+          "opcoes": ["20 dias", "45 dias", "24 dias"],
           "correta": 0,
           "explicacao": "12 × 30 = 360 dias de trabalho. 360 ÷ 18 = 20 dias.",
           "dica": "Multiplique operários por dias.",
@@ -782,11 +601,7 @@
           "tipo": "multipla",
           "nivel": 4,
           "enunciado": "5 pessoas revisam um edital em 9 horas. Para terminar em 3 horas, no mesmo ritmo, quantas pessoas são necessárias?",
-          "opcoes": [
-            "10",
-            "15",
-            "27"
-          ],
+          "opcoes": ["10", "15", "27"],
           "correta": 1,
           "explicacao": "5 × 9 = 45 horas de trabalho. 45 ÷ 3 = 15 pessoas.",
           "dica": "Multiplique pessoas por horas."
@@ -799,12 +614,7 @@
       "tipo": "multipla",
       "nivel": 3,
       "enunciado": "Um produto de R$ 120 teve desconto de 15%. O preço final é:",
-      "opcoes": [
-        "R$ 100,00",
-        "R$ 102,00",
-        "R$ 105,00",
-        "R$ 108,00"
-      ],
+      "opcoes": ["R$ 100,00", "R$ 102,00", "R$ 105,00", "R$ 108,00"],
       "correta": 1,
       "explicacao": "120 × 0,85 = 102.",
       "dica": "Fator 0,85."
@@ -822,12 +632,7 @@
       "tipo": "multipla",
       "nivel": 4,
       "enunciado": "Em um concurso, 2.400 candidatos se inscreveram e 15% faltaram. Dos presentes, 5% foram aprovados. Quantos foram aprovados?",
-      "opcoes": [
-        "96",
-        "102",
-        "120",
-        "180"
-      ],
+      "opcoes": ["96", "102", "120", "180"],
       "correta": 1,
       "explicacao": "Presentes: 2.400 × 0,85 = 2.040. Aprovados: 2.040 × 0,05 = 102.",
       "dica": "Primeiro ache os presentes.",
@@ -845,12 +650,7 @@
       "tipo": "multipla",
       "nivel": 4,
       "enunciado": "A razão entre as idades de pai e filho é 7/2. Se o pai tem 42 anos, o filho tem:",
-      "opcoes": [
-        "10",
-        "12",
-        "14",
-        "21"
-      ],
+      "opcoes": ["10", "12", "14", "21"],
       "correta": 1,
       "explicacao": "7/2 = 42/x, então x = 42 × 2 ÷ 7 = 12.",
       "dica": "42 é 7 partes; quanto vale uma parte?"
@@ -868,12 +668,7 @@
       "tipo": "multipla",
       "nivel": 5,
       "enunciado": "6 servidores fazem uma tarefa em 8 dias. Depois de 2 dias, 2 servidores saem. Em quantos dias, a partir daí, os restantes terminam?",
-      "opcoes": [
-        "6",
-        "8",
-        "9",
-        "12"
-      ],
+      "opcoes": ["6", "8", "9", "12"],
       "correta": 2,
       "explicacao": "Total: 6 × 8 = 48. Em 2 dias fizeram 12; faltam 36. Com 4 servidores: 36 ÷ 4 = 9 dias.",
       "dica": "Conte o trabalho em servidor-dias."
@@ -890,12 +685,7 @@
       "tipo": "multipla",
       "nivel": 4,
       "enunciado": "Um capital de R$ 5.000 rende 2% ao mês, com juros compostos. Após 2 meses, o montante é:",
-      "opcoes": [
-        "R$ 5.100,00",
-        "R$ 5.200,00",
-        "R$ 5.202,00",
-        "R$ 5.204,00"
-      ],
+      "opcoes": ["R$ 5.100,00", "R$ 5.200,00", "R$ 5.202,00", "R$ 5.204,00"],
       "correta": 2,
       "explicacao": "5.000 × 1,02 = 5.100. 5.100 × 1,02 = 5.202.",
       "dica": "Os juros do 2º mês são sobre 5.100.",
@@ -905,12 +695,7 @@
       "tipo": "multipla",
       "nivel": 5,
       "enunciado": "O preço de um bem subiu 30% e, em seguida, teve desconto de 30%. Em relação ao preço inicial, o preço final:",
-      "opcoes": [
-        "ficou igual",
-        "caiu 9%",
-        "caiu 3%",
-        "subiu 9%"
-      ],
+      "opcoes": ["ficou igual", "caiu 9%", "caiu 3%", "subiu 9%"],
       "correta": 1,
       "explicacao": "1,3 × 0,7 = 0,91: caiu 9%.",
       "dica": "Multiplique os fatores.",

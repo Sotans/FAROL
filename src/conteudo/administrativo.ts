@@ -1,0 +1,12 @@
+import { carregarRascunho } from './rascunho';
+import moduloLei8112Rascunho from './rascunhos/da-lei-8112.json';
+import type { Modulo } from './tipos';
+
+/**
+ * A trilha de Direito Administrativo, na ordem do mapa (docs/20-mapa-direito-administrativo.md).
+ * Escrita pela IA e conferida contra o texto oficial das leis (referencias/lei-*.json); fica
+ * "em revisão" (trilha.ts) até a conferência do fundador.
+ */
+export const moduloLei8112 = carregarRascunho(moduloLei8112Rascunho);
+
+export const trilhaDeAdministrativo: readonly Modulo[] = [moduloLei8112];

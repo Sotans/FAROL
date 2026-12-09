@@ -1,4 +1,5 @@
 import { moduloEmAndamento, type ProgressoDosModulos } from '@/estado/modulos';
+import { trilhaDeAdministrativo } from './administrativo';
 import { trilhaDeConstitucional } from './constitucional';
 import { trilhaDeRaciocinioLogico } from './raciocinio';
 import type { Modulo } from './tipos';
@@ -31,6 +32,12 @@ const catalogo: Materia[] = [
     nome: 'Direito Constitucional',
     nomeCurto: 'Constitucional',
     modulos: trilhaDeConstitucional,
+  },
+  {
+    id: 'administrativo',
+    nome: 'Direito Administrativo',
+    nomeCurto: 'Administrativo',
+    modulos: trilhaDeAdministrativo,
   },
 ];
 
