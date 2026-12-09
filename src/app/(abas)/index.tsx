@@ -13,7 +13,7 @@ import Animated, {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import Svg, { Defs, LinearGradient, Polygon, Rect, Stop } from 'react-native-svg';
 
-import { diagnosticoCobre } from '@/diagnostico/dados';
+import { diagnosticoCobre, duracaoDoDiagnostico } from '@/diagnostico/dados';
 import { materiaDoModulo, materias, todosOsModulos } from '@/conteudo/materias';
 import { modulosEmRevisao } from '@/conteudo/trilha';
 import { AnelDaMetaQueEnche, LuzDaSequenciaQueAcende } from '@/componentes/animados/IconesAnimados';
@@ -238,7 +238,7 @@ export default function Trilha() {
             chave: 'mapa',
             icone: <IconeBussola tamanho={26} />,
             titulo: 'Descobrir meu ponto de partida',
-            sub: '6 perguntas, 2 minutos, sem nota',
+            sub: `${duracaoDoDiagnostico()}, sem nota`,
             onPress: () => router.push('/diagnostico'),
           }
         : convidarParaGuardar
