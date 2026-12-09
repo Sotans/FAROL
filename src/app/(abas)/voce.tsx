@@ -7,7 +7,7 @@ import { carreiraPorId } from '@/carreiras/dados';
 import { SeloQueAcende } from '@/componentes/animados/IconesAnimados';
 import { Aviso, useAviso } from '@/componentes/Aviso';
 import { AvatarDoGuia } from '@/componentes/Personagem';
-import { trilhaDePortugues } from '@/conteudo/trilha';
+import { todosOsModulos } from '@/conteudo/materias';
 import { textoDeDias, useProgresso } from '@/estado/progresso';
 import { IconeCadeado, IconeEstrelaDeLuz, IconeSeta } from '@/icones';
 import { conquistas, faroisAcesos, formatarNumero } from '@/perfil/resumo';
@@ -22,13 +22,13 @@ export default function Voce() {
   const p = useProgresso();
   const c = carreiraPorId(p.carreira);
   const { aviso, mostrarAviso } = useAviso();
-  const farois = faroisAcesos(trilhaDePortugues, p.modulos);
+  const farois = faroisAcesos(todosOsModulos, p.modulos);
   const lista = conquistas({
     xp: p.xp,
     sequencia: p.sequencia,
     faroisAcesos: farois,
     modulos: p.modulos,
-    trilha: trilhaDePortugues,
+    trilha: todosOsModulos,
     fezOMapa: p.mapa !== null,
   });
   const alcancadas = lista.filter((x) => x.alcancada).length;

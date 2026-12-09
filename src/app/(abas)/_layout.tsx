@@ -1,6 +1,6 @@
 import { Tabs } from 'expo-router/js-tabs';
 
-import { trilhaDePortugues } from '@/conteudo/trilha';
+import { todosOsModulos } from '@/conteudo/materias';
 import { BarraDeAbas } from '@/componentes/BarraDeAbas';
 import { useProgresso } from '@/estado/progresso';
 import { vencidasDosModulos } from '@/licao/montar';
@@ -13,7 +13,7 @@ import { cor } from '@/tema/tokens';
  */
 export default function LayoutDasAbas() {
   const { revisoes } = useProgresso();
-  const paraRevisar = vencidasDosModulos(trilhaDePortugues, vencidas(revisoes, new Date())).length;
+  const paraRevisar = vencidasDosModulos(todosOsModulos, vencidas(revisoes, new Date())).length;
 
   return (
     <Tabs

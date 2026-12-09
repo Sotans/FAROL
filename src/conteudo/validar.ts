@@ -21,7 +21,7 @@ export const REGRAS = {
 } as const;
 
 /** Regras próprias das questões interativas (arrastar, montar, ajustar). */
-function problemasDaInterativa(q: QuestaoInterativa, diga: (texto: string) => void) {
+export function problemasDaInterativa(q: QuestaoInterativa, diga: (texto: string) => void) {
   switch (q.tipo) {
     case 'regua':
       if (q.min >= q.max || q.passo <= 0) diga('a régua precisa de min < max e passo positivo');
@@ -35,6 +35,12 @@ function problemasDaInterativa(q: QuestaoInterativa, diga: (texto: string) => vo
       q.montagens.forEach((m) => {
         if ([...m].sort().join() !== [...q.fichas].sort().join()) diga(`a montagem ${m.join(', ')} não usa as fichas`);
       });
+      {
+        // A tela mostra a/b = c/x: toda montagem aceita precisa levar ao mesmo x = b·c/a.
+        const xs = q.montagens.map(([a, b, c]) => (b * c) / a);
+        if (xs.some((x) => Math.abs(x - xs[0]) > 1e-9))
+          diga(`as montagens não dão o mesmo x (a/b = c/x dá ${xs.map((x) => +x.toFixed(4)).join(' e ')})`);
+      }
       break;
     case 'combinatoria':
       if (q.p < 1 || q.p > q.n || q.n > 12) diga('n e p precisam caber nos controles (1 ≤ p ≤ n ≤ 12)');

@@ -10,7 +10,7 @@ import { Farol } from '@/componentes/Farol';
 import { GuiaIlustrado, temGuiaIlustrado } from '@/componentes/Ilustracoes';
 import { carreiraPorId } from '@/carreiras/dados';
 import { motivoParaCadastrar } from '@/conta/regras';
-import { trilhaDePortugues } from '@/conteudo/trilha';
+import { materiaDoModulo } from '@/conteudo/materias';
 import { proximoModulo } from '@/estado/modulos';
 import { textoDeDias, useProgresso } from '@/estado/progresso';
 import { QUESTOES_DO_FAROL } from '@/licao/montar';
@@ -53,7 +53,7 @@ export default function Conclusao() {
   const c = carreiraPorId(carreira);
   const nomeDoModulo = modulo.nome;
   const partes = modulo.partes.map((p) => p.nome);
-  const proximo = proximoModulo(trilhaDePortugues, modulo.id);
+  const proximo = proximoModulo(materiaDoModulo(modulo.id).modulos, modulo.id);
   const primeiraLicao = primeira === '1';
   const acendeuOFarol = farol === '1';
   const fezRevisao = revisao === '1';

@@ -14,10 +14,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import Svg, { Defs, LinearGradient, Polygon, Rect, Stop } from 'react-native-svg';
 
 import { carreiraPorId } from '@/carreiras/dados';
-import { modulosEmRevisao, trilhaDePortugues } from '@/conteudo/trilha';
+import { materiaDoModulo, materias, todosOsModulos } from '@/conteudo/materias';
+import { modulosEmRevisao } from '@/conteudo/trilha';
 import { AnelDaMetaQueEnche, LuzDaSequenciaQueAcende } from '@/componentes/animados/IconesAnimados';
 import { Aviso, useAviso } from '@/componentes/Aviso';
 import { Botao } from '@/componentes/Botao';
+import { TrocarMateria } from '@/componentes/TrocarMateria';
 import {
   ALTURA_DA_LINHA,
   ALTURA_DO_FAROL,
@@ -40,7 +42,16 @@ import {
 import { vencidas } from '@/revisao/agenda';
 import { haptico } from '@/servicos/haptico';
 import { acaoPrincipal } from '@/trilha/acoes';
-import { IconeBussola, IconeCadeado, IconeEscudo, IconeFarol, IconeModulos, IconeRevisao, IconeSeta } from '@/icones';
+import {
+  IconeBussola,
+  IconeCadeado,
+  IconeEscudo,
+  IconeFarol,
+  IconeMaterias,
+  IconeModulos,
+  IconeRevisao,
+  IconeSeta,
+} from '@/icones';
 import { duracao } from '@/tema/movimento';
 import { alvoMinimo, cor, fonte, limites, movimento, raio, tamanho } from '@/tema/tokens';
 
@@ -153,6 +164,7 @@ export default function Trilha() {
   const [alvoDoPulo, setAlvoDoPulo] = useState<number | null>(null);
   const [limiteDeDesafio, setLimiteDeDesafio] = useState(false);
   const [listaAberta, setListaAberta] = useState(false);
+  const [materiasAbertas, setMateriasAbertas] = useState(false);
   const [largura, setLargura] = useState(0);
   const [alturaVisivel, setAlturaVisivel] = useState(0);
   const rolagem = useRef<ScrollViewInstance>(null);
@@ -171,7 +183,7 @@ export default function Trilha() {
 
   const farolAceso = concluidas >= totalDeNos;
   // Com um cartão aberto, o botão do rodapé some: dois âmbares disputavam o mesmo lugar.
-  const algumCartaoAberto = (cartaoAberto && !farolAceso) || listaAberta || alvoDoPulo !== null;
+  const algumCartaoAberto = (cartaoAberto && !farolAceso) || listaAberta || materiasAbertas || alvoDoPulo !== null;
   const vezDoFarol = concluidas === indiceDoFarol;
   // Centro do nó atual, contado do topo da rolagem (o farol fica no alto e as partes descem da última à primeira).
   const linhaDoAtual = partes.length - 1 - Math.min(concluidas, partes.length - 1);
@@ -190,9 +202,11 @@ export default function Trilha() {
   if (!onboardingConcluido) return <Redirect href="/boas-vindas" />;
 
   const c = carreiraPorId(carreira);
-  const numeroDoModulo = trilhaDePortugues.findIndex((m) => m.id === modulo.id) + 1;
+  const materia = materiaDoModulo(modulo.id);
+  const trilha = materia.modulos;
+  const numeroDoModulo = trilha.findIndex((m) => m.id === modulo.id) + 1;
   // A Revisão rápida junta o que venceu em todos os módulos, não só no aberto.
-  const paraRevisar = vencidasDosModulos(trilhaDePortugues, vencidas(revisoes, new Date(agora)));
+  const paraRevisar = vencidasDosModulos(todosOsModulos, vencidas(revisoes, new Date(agora)));
   const questoesDaRevisao = Math.min(paraRevisar.length, QUESTOES_DA_REVISAO_RAPIDA);
   // Convite para guardar o progresso: só depois de a pessoa ter recebido valor (2 partes) e só para conta anônima.
   const convidarParaGuardar = nuvem === 'conectada' && conta?.anonima === true && concluidas >= 2;
@@ -201,9 +215,8 @@ export default function Trilha() {
   // Convite "Pular pra cá?" no nó dois à frente, quando existir.
   const noComConvite = concluidas + 2 < totalDePartes ? concluidas + 2 : null;
   // O botão da base: a lição de hoje, o farol ou, com o farol aceso, o próximo módulo.
-  const proximo = proximoModulo(trilhaDePortugues, modulo.id);
-  const proximoLiberado =
-    proximo !== null && moduloLiberado(trilhaDePortugues, modulos, trilhaDePortugues.indexOf(proximo));
+  const proximo = proximoModulo(trilha, modulo.id);
+  const proximoLiberado = proximo !== null && moduloLiberado(trilha, modulos, trilha.indexOf(proximo));
   const acao = acaoPrincipal({
     concluidas,
     totalDePartes,
@@ -322,7 +335,10 @@ export default function Trilha() {
         accessible={false}
         style={estilos.banner}>
         <View style={estilos.bannerTextos}>
-          <Text style={estilos.bannerPequeno}>{`Português · Módulo ${numeroDoModulo}${c ? ` · ${c.nome}` : ''}`}</Text>
+          <Text
+            style={
+              estilos.bannerPequeno
+            }>{`${materia.nomeCurto} · Módulo ${numeroDoModulo}${c ? ` · ${c.nome}` : ''}`}</Text>
           <Text style={estilos.bannerTitulo}>{nomeDoModulo}</Text>
           {/* Sempre uma linha, para o banner (e a trilha abaixo dele) ter a mesma altura. Diz o quanto falta
               para o farol, que fica no alto da trilha e nem sempre aparece na tela. */}
@@ -336,13 +352,25 @@ export default function Trilha() {
             }${modulosEmRevisao.has(modulo.id) ? ' · conteúdo em revisão' : ''}`}
           </Text>
         </View>
+        {materias.length > 1 ? (
+          <Pressable
+            onPress={() => {
+              haptico.leve();
+              setMateriasAbertas(true);
+            }}
+            accessibilityRole="button"
+            accessibilityLabel="Trocar matéria"
+            style={estilos.bannerBotao}>
+            <IconeMaterias tamanho={24} cor={cor.textoSobreMare} />
+          </Pressable>
+        ) : null}
         <Pressable
           onPress={() => {
             haptico.leve();
             setListaAberta(true);
           }}
           accessibilityRole="button"
-          accessibilityLabel="Ver os módulos de Português"
+          accessibilityLabel={`Ver os módulos de ${materia.nomeCurto}`}
           style={estilos.bannerBotao}>
           <IconeModulos tamanho={26} />
         </Pressable>
@@ -469,17 +497,17 @@ export default function Trilha() {
         <Animated.View entering={FadeIn.duration(duracao.transicao)} style={StyleSheet.absoluteFill}>
           <Pressable style={estilos.fundoCartao} onPress={() => setListaAberta(false)} accessibilityLabel="Fechar" />
           <Animated.View entering={FadeInDown.duration(220)} style={estilos.cartao}>
-            <Text style={estilos.cartaoTitulo}>Módulos de Português</Text>
+            <Text style={estilos.cartaoTitulo}>{`Módulos de ${materia.nomeCurto}`}</Text>
             <Text style={estilos.cartaoSub}>Na ordem do que mais cai nas provas.</Text>
             <View style={estilos.lista}>
-              {trilhaDePortugues.map((m, i) => {
-                const liberado = moduloLiberado(trilhaDePortugues, modulos, i);
+              {trilha.map((m, i) => {
+                const liberado = moduloLiberado(trilha, modulos, i);
                 const aceso = farolDoModuloAceso(modulos, m);
                 const feitos = progressoDe(modulos, m.id).concluidas;
                 const situacao = aceso
                   ? 'Farol aceso'
                   : !liberado
-                    ? `Abre quando o farol de ${trilhaDePortugues[i - 1].nome} acender`
+                    ? `Abre quando o farol de ${trilha[i - 1].nome} acender`
                     : feitos > 0
                       ? `${Math.min(feitos, m.partes.length)} de ${m.partes.length} partes`
                       : 'Pronto para começar';
@@ -490,7 +518,7 @@ export default function Trilha() {
                     onPress={() => {
                       if (!liberado) {
                         haptico.aviso();
-                        mostrarAviso(`Acenda o farol de ${trilhaDePortugues[i - 1].nome} para abrir este módulo.`);
+                        mostrarAviso(`Acenda o farol de ${trilha[i - 1].nome} para abrir este módulo.`);
                         return;
                       }
                       haptico.selecao();
@@ -520,6 +548,21 @@ export default function Trilha() {
                 );
               })}
             </View>
+          </Animated.View>
+        </Animated.View>
+      ) : null}
+
+      {materiasAbertas ? (
+        <Animated.View entering={FadeIn.duration(duracao.transicao)} style={StyleSheet.absoluteFill}>
+          <Pressable
+            style={estilos.fundoCartao}
+            onPress={() => setMateriasAbertas(false)}
+            accessibilityLabel="Fechar"
+          />
+          <Animated.View entering={FadeInDown.duration(220)} style={estilos.cartao}>
+            <Text style={estilos.cartaoTitulo}>Trocar matéria</Text>
+            <Text style={estilos.cartaoSub}>Escolha o que estudar hoje. Cada matéria guarda onde você parou.</Text>
+            <TrocarMateria aoEscolher={() => setMateriasAbertas(false)} />
           </Animated.View>
         </Animated.View>
       ) : null}

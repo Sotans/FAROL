@@ -16,7 +16,7 @@ import type { EstadoOpcao } from '@/componentes/Opcao';
 import { useProgresso } from '@/estado/progresso';
 import { quebrarEnunciado } from '@/licao/enunciado';
 import { questoesDeDemonstracao } from '@/conteudo/demonstracao';
-import { trilhaDePortugues } from '@/conteudo/trilha';
+import { todosOsModulos } from '@/conteudo/materias';
 import { montarBoasVindas, montarFarol, montarLicao, montarRevisaoRapida } from '@/licao/montar';
 import { ehDeEscolha, ehInterativa, rotuloTipo } from '@/licao/tipos';
 import { useLicao } from '@/licao/useLicao';
@@ -48,7 +48,7 @@ export default function Licao() {
     const agora = new Date();
     if (demonstracao) return questoesDeDemonstracao;
     if (boasVindas) return montarBoasVindas(modulo);
-    if (revisaoRapida) return montarRevisaoRapida(trilhaDePortugues, vencidas(revisoes, agora));
+    if (revisaoRapida) return montarRevisaoRapida(todosOsModulos, vencidas(revisoes, agora));
     if (farol) return montarFarol(modulo, agora.getTime());
     return montarLicao(modulo, concluidas, agora.getTime(), vencidas(revisoes, agora));
   });

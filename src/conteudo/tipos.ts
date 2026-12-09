@@ -14,7 +14,7 @@ export type Parte = {
 
 export type Modulo = {
   id: string;
-  materia: 'portugues' | 'constitucional';
+  materia: 'portugues' | 'raciocinioLogico' | 'constitucional' | 'administrativo';
   nome: string;
   /**
    * Peso do tema nas provas da matéria (0 a 1). Define a ordem dos módulos na trilha e a

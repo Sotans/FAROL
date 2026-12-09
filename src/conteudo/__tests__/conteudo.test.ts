@@ -1,4 +1,6 @@
 import { moduloCrase } from '@/conteudo/portugues/crase';
+import { questoesDeDemonstracao } from '@/conteudo/demonstracao';
+import { validarQuestoes } from '@/conteudo/validar';
 import { questoesDoDiagnostico } from '@/diagnostico/dados';
 import { QUESTOES_DO_FAROL } from '@/licao/montar';
 import { ehDeEscolha, type Questao, type QuestaoDeOrdenar, type QuestaoDePares } from '@/licao/tipos';
@@ -74,5 +76,31 @@ describe('conteúdo', () => {
   it('a incidência é um peso entre 0 e 1', () => {
     expect(moduloCrase.incidencia).toBeGreaterThan(0);
     expect(moduloCrase.incidencia).toBeLessThanOrEqual(1);
+  });
+});
+
+describe('proporção: as montagens aceitas dão o mesmo x', () => {
+  const base = questoesDeDemonstracao.find((q) => q.tipo === 'proporcao')!;
+
+  it('recusa montagens que levam a valores diferentes de x (a/b = c/x)', () => {
+    const q = {
+      ...base,
+      montagens: [
+        [4, 3, 12],
+        [3, 4, 12],
+      ],
+    } as typeof base;
+    expect(validarQuestoes([q]).join()).toContain('mesmo x');
+  });
+
+  it('aceita montagens equivalentes', () => {
+    const q = {
+      ...base,
+      montagens: [
+        [4, 3, 12],
+        [4, 12, 3],
+      ],
+    } as typeof base;
+    expect(validarQuestoes([q])).toEqual([]);
   });
 });
