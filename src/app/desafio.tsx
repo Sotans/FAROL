@@ -22,7 +22,7 @@ import { useDesafio } from '@/desafio/useDesafio';
 import { useProgresso } from '@/estado/progresso';
 import { quebrarEnunciado } from '@/licao/enunciado';
 import { montarDesafio } from '@/licao/montar';
-import { ehDeEscolha, ehInterativa, rotuloTipo } from '@/licao/tipos';
+import { alinhamentoDaResposta, ehDeEscolha, ehInterativa, rotuloTipo } from '@/licao/tipos';
 import { haptico } from '@/servicos/haptico';
 import { IconeFaisca, IconeFechar } from '@/icones';
 import { entradaComMola } from '@/tema/movimento';
@@ -153,8 +153,8 @@ export default function Desafio() {
           tom="mare"
         />
         <Text style={estilos.enunciado}>{quebrarEnunciado(q.enunciado)}</Text>
-        {/* As respostas ocupam o meio do espaço livre, entre o enunciado e o Confirmar. */}
-        <View style={estilos.areaDeResposta}>
+        {/* Escolha: respostas no meio do espaço livre. Arrastar e montar: logo abaixo do enunciado. */}
+        <View style={[estilos.areaDeResposta, alinhamentoDaResposta(q) === 'topo' ? estilos.respostaNoTopo : null]}>
           <Exercicio
             key={q.id}
             questao={q}
@@ -220,6 +220,7 @@ const estilos = StyleSheet.create({
   luzes: { paddingVertical: 6 },
   corpo: { flexGrow: 1, paddingHorizontal: 16, paddingTop: 16, paddingBottom: 24, gap: 22 },
   areaDeResposta: { flexGrow: 1, justifyContent: 'center', paddingVertical: 8 },
+  respostaNoTopo: { justifyContent: 'flex-start' },
   enunciado: { fontFamily: fonte.textoSemi, fontSize: tamanho.lg + 1, lineHeight: 31, color: cor.texto },
   rodapeFixo: { justifyContent: 'flex-end' },
   rodape: { paddingHorizontal: 16, paddingBottom: 16, paddingTop: 8 },

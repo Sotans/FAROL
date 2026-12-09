@@ -16,6 +16,7 @@ export {
 export {
   IconeAbaNoticias,
   IconeAbrirEscolha,
+  IconeDaMateria,
   IconeAbaRevisar,
   IconeAbaTrilha,
   IconeBaixar,

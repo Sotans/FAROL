@@ -2,7 +2,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { materiaDoModulo, materias } from '@/conteudo/materias';
 import { useProgresso } from '@/estado/progresso';
-import { IconeMaterias } from '@/icones';
+import { IconeDaMateria } from '@/icones';
 import { ondeParou, resumoDaMateria } from '@/perfil/resumo';
 import { haptico } from '@/servicos/haptico';
 import { cor, fonte, raio, tamanho } from '@/tema/tokens';
@@ -22,6 +22,7 @@ export function TrocarMateria({ aoEscolher }: { aoEscolher: () => void }) {
         const onde = ondeParou(m, modulos, modulo.id);
         const farois = `${r.acesos} de ${r.total} ${r.total === 1 ? 'farol aceso' : 'faróis acesos'}`;
         const emUso = m.id === atual;
+        const Icone = IconeDaMateria[m.id];
         return (
           <Pressable
             key={m.id}
@@ -35,7 +36,7 @@ export function TrocarMateria({ aoEscolher }: { aoEscolher: () => void }) {
             accessibilityLabel={`${m.nome}${emUso ? ', estudando agora' : ''}. ${onde}. ${farois}`}
             style={[estilos.item, emUso ? estilos.itemEmUso : null]}>
             <View style={estilos.icone}>
-              <IconeMaterias tamanho={24} cor={emUso ? cor.mareClaro : cor.textoSuave} />
+              <Icone tamanho={24} cor={emUso ? cor.mareClaro : cor.textoSuave} />
             </View>
             <View style={estilos.textos}>
               <View style={estilos.linhaDoNome}>

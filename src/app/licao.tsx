@@ -18,7 +18,7 @@ import { quebrarEnunciado } from '@/licao/enunciado';
 import { questoesDeDemonstracao } from '@/conteudo/demonstracao';
 import { todosOsModulos } from '@/conteudo/materias';
 import { montarBoasVindas, montarFarol, montarLicao, montarRevisaoRapida } from '@/licao/montar';
-import { ehDeEscolha, ehInterativa, rotuloTipo } from '@/licao/tipos';
+import { alinhamentoDaResposta, ehDeEscolha, ehInterativa, rotuloTipo } from '@/licao/tipos';
 import { useLicao } from '@/licao/useLicao';
 import { vencidas } from '@/revisao/agenda';
 import { haptico } from '@/servicos/haptico';
@@ -162,8 +162,8 @@ export default function Licao() {
           </Animated.View>
         ) : null}
 
-        {/* As respostas ocupam o meio do espaço livre, entre o enunciado e o Confirmar. */}
-        <View style={estilos.areaDeResposta}>
+        {/* Escolha: respostas no meio do espaço livre. Arrastar e montar: logo abaixo do enunciado. */}
+        <View style={[estilos.areaDeResposta, alinhamentoDaResposta(q) === 'topo' ? estilos.respostaNoTopo : null]}>
           <Exercicio
             key={q.id}
             questao={q}
@@ -289,6 +289,7 @@ const estilos = StyleSheet.create({
   dicaSemSaldo: { color: cor.textoSuave },
   corpo: { flexGrow: 1, paddingHorizontal: 16, paddingTop: 16, paddingBottom: 24, gap: 22 },
   areaDeResposta: { flexGrow: 1, justifyContent: 'center', paddingVertical: 8 },
+  respostaNoTopo: { justifyContent: 'flex-start' },
   enunciado: { fontFamily: fonte.textoSemi, fontSize: tamanho.lg + 1, lineHeight: 31, color: cor.texto },
   caixaDica: {
     flexDirection: 'row',
