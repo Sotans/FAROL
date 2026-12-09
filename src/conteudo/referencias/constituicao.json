@@ -8,7 +8,7 @@
       "situacao": "vigente"
     },
     "art5.I": {
-      "texto": "homens e mulheres são iguais em direitos e obrigações, nos termos desta <span xmlns=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988\">Constituição</span> ;",
+      "texto": "homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição;",
       "situacao": "vigente"
     },
     "art5.II": {
@@ -88,7 +88,7 @@
       "situacao": "vigente"
     },
     "art5.XXIV": {
-      "texto": "a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta <span xmlns=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988\">Constituição</span> ;",
+      "texto": "a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta Constituição;",
       "situacao": "vigente"
     },
     "art5.XXV": {
@@ -101,6 +101,14 @@
     },
     "art5.XXXIV": {
       "texto": "são a todos assegurados, independentemente do pagamento de taxas:",
+      "situacao": "vigente"
+    },
+    "art5.XXXIV.a": {
+      "texto": "o direito de petição aos poderes públicos em defesa de direitos ou contra ilegalidade ou abuso de poder;",
+      "situacao": "vigente"
+    },
+    "art5.XXXIV.b": {
+      "texto": "a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal;",
       "situacao": "vigente"
     },
     "art5.XXXV": {
@@ -139,6 +147,26 @@
       "texto": "não haverá penas:",
       "situacao": "vigente"
     },
+    "art5.XLVII.a": {
+      "texto": "de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX;",
+      "situacao": "vigente"
+    },
+    "art5.XLVII.b": {
+      "texto": "de caráter perpétuo;",
+      "situacao": "vigente"
+    },
+    "art5.XLVII.c": {
+      "texto": "de trabalhos forçados;",
+      "situacao": "vigente"
+    },
+    "art5.XLVII.d": {
+      "texto": "de banimento;",
+      "situacao": "vigente"
+    },
+    "art5.XLVII.e": {
+      "texto": "cruéis;",
+      "situacao": "vigente"
+    },
     "art5.LIV": {
       "texto": "ninguém será privado da liberdade ou de seus bens sem o devido processo legal;",
       "situacao": "vigente"
@@ -175,12 +203,28 @@
       "texto": "o mandado de segurança coletivo pode ser impetrado por:",
       "situacao": "vigente"
     },
+    "art5.LXX.a": {
+      "texto": "partido político com representação no Congresso Nacional;",
+      "situacao": "vigente"
+    },
+    "art5.LXX.b": {
+      "texto": "organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;",
+      "situacao": "vigente"
+    },
     "art5.LXXI": {
       "texto": "conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;",
       "situacao": "vigente"
     },
     "art5.LXXII": {
       "texto": "conceder-se-á habeas data:",
+      "situacao": "vigente"
+    },
+    "art5.LXXII.a": {
+      "texto": "para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público;",
+      "situacao": "vigente"
+    },
+    "art5.LXXII.b": {
+      "texto": "para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;",
       "situacao": "vigente"
     },
     "art5.LXXIII": {
@@ -192,7 +236,7 @@
       "situacao": "vigente"
     },
     "art5.p2": {
-      "texto": "Os direitos e garantias expressos nesta <span xmlns=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988\">Constituição</span> não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.",
+      "texto": "Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.",
       "situacao": "vigente"
     },
     "art5.p3": {
@@ -280,7 +324,7 @@
       "situacao": "vigente"
     },
     "art37.XX": {
-      "texto": "depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no <span xmlns:lx=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988!art37_cpt_inc19\">inciso anterior</span>, assim como a participação de qualquer delas em empresa privada;",
+      "texto": "depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;",
       "situacao": "vigente"
     },
     "art37.XXI": {
@@ -292,7 +336,7 @@
       "situacao": "vigente"
     },
     "art37.p2": {
-      "texto": "A não-observância do disposto nos <span xmlns:lx=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988!art37_cpt_inc2\">incisos II</span> e <span xmlns:lx=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988!art37_cpt_inc3\">III</span> implicará a nulidade do ato e a punição da autoridade responsável, nos termos da lei.",
+      "texto": "A não-observância do disposto nos incisos II e III implicará a nulidade do ato e a punição da autoridade responsável, nos termos da lei.",
       "situacao": "vigente"
     },
     "art37.p4": {
@@ -320,7 +364,7 @@
       "situacao": "vigente"
     },
     "art38.III": {
-      "texto": "investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do <span xmlns:lx=\"http://www.lexml.gov.br/1.0\" xlink:href=\"urn:lex:br:federal:constituicao:1988-10-05;1988!art38_cpt_inc2\">inciso anterior</span>;",
+      "texto": "investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do inciso anterior;",
       "situacao": "vigente"
     },
     "art39.caput": {

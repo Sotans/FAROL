@@ -37,6 +37,14 @@ describe('catálogo de matérias', () => {
     expect(moduloAoTrocarDeMateria('pt-crase', 'raciocinioLogico', {})).toBe('rl-proposicoes');
   });
 
+  it('as matérias com módulos, na ordem do catálogo', () => {
+    expect(materias.map((m) => m.id)).toEqual(['portugues', 'raciocinioLogico', 'constitucional']);
+  });
+
+  it('trocar para Constitucional sem progresso abre Direitos e garantias individuais', () => {
+    expect(moduloAoTrocarDeMateria('pt-crase', 'constitucional', {})).toBe('dc-direitos-individuais');
+  });
+
   it('módulo atual desconhecido, trocando para Português, cai no 1º módulo', () => {
     expect(moduloAoTrocarDeMateria('nao-existe', 'portugues', {})).toBe('pt-virgula');
   });

@@ -76,8 +76,10 @@ export function versaoVigente(versoes: Versao | Versao[]): { texto: string; situ
 /** Tira as notas de redação ("Redação dada por…", "Incluído pela…", "Vide…") e o rodapé da página. */
 export function limparTexto(texto: string): string {
   return texto
+    .replace(/<[^>]+>/g, '')
     .replace(/Proposições em tramitação/g, '')
     .replace(/\((?:Redação dada|Incluíd[oa]|Acrescentad[oa]|Revogad[oa]|Vide|Regulamento|Renumerad[oa])[^)]*\)/g, '')
     .replace(/\s+/g, ' ')
+    .replace(/\s+([;:,.])/g, '$1')
     .trim();
 }

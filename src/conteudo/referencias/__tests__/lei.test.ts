@@ -76,6 +76,14 @@ describe('limparTexto', () => {
     ).toBe('a casa é asilo inviolável');
   });
 
+  it('tira a marcação HTML e o espaço antes da pontuação', () => {
+    expect(
+      limparTexto(
+        'nos termos desta <span xmlns="http://www.lexml.gov.br/1.0" xlink:href="urn:lex:br:federal:constituicao:1988-10-05;1988">Constituição</span> ;',
+      ),
+    ).toBe('nos termos desta Constituição;');
+  });
+
   it('tira "Incluído" e "Vide" e junta espaços', () => {
     expect(
       limparTexto('é livre  a expressão (Incluído pela Emenda Constitucional nº 45, de 2004) (Vide ADIN 3392)'),
