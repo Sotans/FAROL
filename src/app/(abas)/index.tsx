@@ -14,6 +14,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import Svg, { Defs, LinearGradient, Polygon, Rect, Stop } from 'react-native-svg';
 
 import { carreiraPorId } from '@/carreiras/dados';
+import { diagnosticoCobre } from '@/diagnostico/dados';
 import { materiaDoModulo, materias, todosOsModulos } from '@/conteudo/materias';
 import { modulosEmRevisao } from '@/conteudo/trilha';
 import { AnelDaMetaQueEnche, LuzDaSequenciaQueAcende } from '@/componentes/animados/IconesAnimados';
@@ -43,11 +44,11 @@ import { vencidas } from '@/revisao/agenda';
 import { haptico } from '@/servicos/haptico';
 import { acaoPrincipal } from '@/trilha/acoes';
 import {
+  IconeAbrirEscolha,
   IconeBussola,
   IconeCadeado,
   IconeEscudo,
   IconeFarol,
-  IconeMaterias,
   IconeModulos,
   IconeRevisao,
   IconeSeta,
@@ -235,7 +236,7 @@ export default function Trilha() {
           sub: `${questoesDaRevisao} questões no ponto de revisar · +${limites.xpDaRevisao} XP`,
           onPress: () => router.push({ pathname: '/licao', params: { modo: 'revisao' } }),
         }
-      : !mapa
+      : !mapa && diagnosticoCobre(materia.id)
         ? {
             chave: 'mapa',
             icone: <IconeBussola tamanho={26} />,
@@ -335,10 +336,28 @@ export default function Trilha() {
         accessible={false}
         style={estilos.banner}>
         <View style={estilos.bannerTextos}>
-          <Text
-            style={
-              estilos.bannerPequeno
-            }>{`${materia.nomeCurto} · Módulo ${numeroDoModulo}${c ? ` · ${c.nome}` : ''}`}</Text>
+          {/* A matéria é o seletor: "Português ▾" abre o cartão "Trocar matéria". */}
+          <View style={estilos.bannerLinhaDaMateria}>
+            {materias.length > 1 ? (
+              <Pressable
+                onPress={() => {
+                  haptico.leve();
+                  setMateriasAbertas(true);
+                }}
+                hitSlop={{ top: 12, bottom: 12, left: 8, right: 8 }}
+                accessibilityRole="button"
+                accessibilityLabel={`Matéria: ${materia.nome}. Trocar matéria`}
+                style={({ pressed }) => [estilos.seletorDeMateria, pressed ? { opacity: 0.7 } : null]}>
+                <Text style={estilos.bannerPequeno}>{materia.nomeCurto}</Text>
+                <IconeAbrirEscolha tamanho={16} />
+              </Pressable>
+            ) : (
+              <Text style={estilos.bannerPequeno}>{materia.nomeCurto}</Text>
+            )}
+            <Text style={[estilos.bannerPequeno, estilos.bannerPequenoResto]} numberOfLines={1}>
+              {` · Módulo ${numeroDoModulo}${c ? ` · ${c.nome}` : ''}`}
+            </Text>
+          </View>
           <Text style={estilos.bannerTitulo}>{nomeDoModulo}</Text>
           {/* Sempre uma linha, para o banner (e a trilha abaixo dele) ter a mesma altura. Diz o quanto falta
               para o farol, que fica no alto da trilha e nem sempre aparece na tela. */}
@@ -352,18 +371,6 @@ export default function Trilha() {
             }${modulosEmRevisao.has(modulo.id) ? ' · conteúdo em revisão' : ''}`}
           </Text>
         </View>
-        {materias.length > 1 ? (
-          <Pressable
-            onPress={() => {
-              haptico.leve();
-              setMateriasAbertas(true);
-            }}
-            accessibilityRole="button"
-            accessibilityLabel="Trocar matéria"
-            style={estilos.bannerBotao}>
-            <IconeMaterias tamanho={24} cor={cor.textoSobreMare} />
-          </Pressable>
-        ) : null}
         <Pressable
           onPress={() => {
             haptico.leve();
@@ -557,7 +564,7 @@ export default function Trilha() {
           <Pressable
             style={estilos.fundoCartao}
             onPress={() => setMateriasAbertas(false)}
-            accessibilityLabel="Fechar"
+            accessibilityLabel="Fechar troca de matéria"
           />
           <Animated.View entering={FadeInDown.duration(220)} style={estilos.cartao}>
             <Text style={estilos.cartaoTitulo}>Trocar matéria</Text>
@@ -643,6 +650,19 @@ const estilos = StyleSheet.create({
     alignItems: 'center',
   },
   bannerTextos: { flex: 1 },
+  bannerLinhaDaMateria: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', maxWidth: '100%' },
+  seletorDeMateria: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 2,
+    marginLeft: -6,
+    paddingLeft: 6,
+    paddingRight: 4,
+    paddingVertical: 2,
+    borderRadius: raio.circulo,
+    backgroundColor: cor.mareSombra,
+  },
+  bannerPequenoResto: { flexShrink: 1 },
   bannerPequeno: { fontFamily: fonte.textoSemi, fontSize: tamanho.xs, color: cor.textoSobreMare },
   bannerTitulo: { fontFamily: fonte.titulo, fontSize: tamanho.lg, color: cor.textoSobreMare },
   bannerLinha: { fontFamily: fonte.textoSemi, fontSize: tamanho.xs, color: cor.textoSobreMare, marginTop: 2 },

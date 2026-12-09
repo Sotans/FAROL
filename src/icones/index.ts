@@ -15,6 +15,7 @@ export {
 } from './conquistas';
 export {
   IconeAbaNoticias,
+  IconeAbrirEscolha,
   IconeAbaRevisar,
   IconeAbaTrilha,
   IconeBaixar,

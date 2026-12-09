@@ -1,7 +1,7 @@
 import type { Materia } from '@/conteudo/materias';
 import type { Modulo } from '@/conteudo/tipos';
 import { modulosEmRevisao } from '@/conteudo/trilha';
-import { farolAceso, progressoDe, type ProgressoDosModulos } from '@/estado/modulos';
+import { farolAceso, moduloEmAndamento, progressoDe, type ProgressoDosModulos } from '@/estado/modulos';
 
 /** Quantos faróis a pessoa já acendeu na trilha. */
 export function faroisAcesos(trilha: readonly Modulo[], modulos: ProgressoDosModulos): number {
@@ -18,6 +18,21 @@ export function resumoDaMateria(
     total: m.modulos.length,
     emRevisao: m.modulos.some((x) => modulosEmRevisao.has(x.id)),
   };
+}
+
+/**
+ * Onde a pessoa parou numa matéria, para o cartão "Trocar matéria": o módulo aberto, se for desta matéria;
+ * senão, o que abre ao trocar para ela.
+ */
+export function ondeParou(m: Materia, modulos: ProgressoDosModulos, moduloAtual: string): string {
+  const modulo = m.modulos.find((x) => x.id === moduloAtual) ?? moduloEmAndamento(m.modulos, modulos);
+  const feitas = progressoDe(modulos, modulo.id).concluidas;
+  const onde = farolAceso(modulos, modulo)
+    ? 'farol aceso'
+    : feitas >= modulo.partes.length
+      ? 'falta o farol'
+      : `parte ${feitas + 1} de ${modulo.partes.length}`;
+  return `${modulo.nome} · ${onde}`;
 }
 
 export type Conquista = { id: string; titulo: string; descricao: string; alcancada: boolean };
