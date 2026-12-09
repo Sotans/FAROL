@@ -1,3 +1,5 @@
+import { moduloCrase } from '@/conteudo/portugues/crase';
+import type { Modulo } from '@/conteudo/tipos';
 import { trilhaDePortugues } from '@/conteudo/trilha';
 import { totalDeNos } from '@/estado/modulos';
 import { conquistas, faroisAcesos, formatarNumero } from '../resumo';
@@ -52,5 +54,15 @@ describe('formatarNumero', () => {
     expect(formatarNumero(0)).toBe('0');
     expect(formatarNumero(1240)).toBe('1.240');
     expect(formatarNumero(1234567)).toBe('1.234.567');
+  });
+});
+
+describe('faróis de várias matérias', () => {
+  it('conta os faróis acesos de todas as matérias', () => {
+    const outra = { ...moduloCrase, id: 'rl-teste', materia: 'raciocinioLogico' as const };
+    const aceso = (m: Modulo) => ({ concluidas: totalDeNos(m), dominadas: [] });
+    expect(faroisAcesos([moduloCrase, outra], { [moduloCrase.id]: aceso(moduloCrase), [outra.id]: aceso(outra) })).toBe(
+      2,
+    );
   });
 });

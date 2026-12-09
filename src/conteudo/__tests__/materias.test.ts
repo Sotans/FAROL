@@ -1,10 +1,4 @@
-import {
-  materiaDoModulo,
-  materias,
-  moduloAoTrocarDeMateria,
-  moduloPorId,
-  todosOsModulos,
-} from '@/conteudo/materias';
+import { materiaDoModulo, materias, moduloAoTrocarDeMateria, moduloPorId, todosOsModulos } from '@/conteudo/materias';
 import { proximoModulo } from '@/estado/modulos';
 
 describe('catálogo de matérias', () => {

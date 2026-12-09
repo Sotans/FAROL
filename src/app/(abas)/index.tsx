@@ -14,7 +14,8 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import Svg, { Defs, LinearGradient, Polygon, Rect, Stop } from 'react-native-svg';
 
 import { carreiraPorId } from '@/carreiras/dados';
-import { modulosEmRevisao, trilhaDePortugues } from '@/conteudo/trilha';
+import { materiaDoModulo, todosOsModulos } from '@/conteudo/materias';
+import { modulosEmRevisao } from '@/conteudo/trilha';
 import { AnelDaMetaQueEnche, LuzDaSequenciaQueAcende } from '@/componentes/animados/IconesAnimados';
 import { Aviso, useAviso } from '@/componentes/Aviso';
 import { Botao } from '@/componentes/Botao';
@@ -190,9 +191,11 @@ export default function Trilha() {
   if (!onboardingConcluido) return <Redirect href="/boas-vindas" />;
 
   const c = carreiraPorId(carreira);
-  const numeroDoModulo = trilhaDePortugues.findIndex((m) => m.id === modulo.id) + 1;
+  const materia = materiaDoModulo(modulo.id);
+  const trilha = materia.modulos;
+  const numeroDoModulo = trilha.findIndex((m) => m.id === modulo.id) + 1;
   // A Revisão rápida junta o que venceu em todos os módulos, não só no aberto.
-  const paraRevisar = vencidasDosModulos(trilhaDePortugues, vencidas(revisoes, new Date(agora)));
+  const paraRevisar = vencidasDosModulos(todosOsModulos, vencidas(revisoes, new Date(agora)));
   const questoesDaRevisao = Math.min(paraRevisar.length, QUESTOES_DA_REVISAO_RAPIDA);
   // Convite para guardar o progresso: só depois de a pessoa ter recebido valor (2 partes) e só para conta anônima.
   const convidarParaGuardar = nuvem === 'conectada' && conta?.anonima === true && concluidas >= 2;
@@ -201,9 +204,8 @@ export default function Trilha() {
   // Convite "Pular pra cá?" no nó dois à frente, quando existir.
   const noComConvite = concluidas + 2 < totalDePartes ? concluidas + 2 : null;
   // O botão da base: a lição de hoje, o farol ou, com o farol aceso, o próximo módulo.
-  const proximo = proximoModulo(trilhaDePortugues, modulo.id);
-  const proximoLiberado =
-    proximo !== null && moduloLiberado(trilhaDePortugues, modulos, trilhaDePortugues.indexOf(proximo));
+  const proximo = proximoModulo(trilha, modulo.id);
+  const proximoLiberado = proximo !== null && moduloLiberado(trilha, modulos, trilha.indexOf(proximo));
   const acao = acaoPrincipal({
     concluidas,
     totalDePartes,
@@ -322,7 +324,10 @@ export default function Trilha() {
         accessible={false}
         style={estilos.banner}>
         <View style={estilos.bannerTextos}>
-          <Text style={estilos.bannerPequeno}>{`Português · Módulo ${numeroDoModulo}${c ? ` · ${c.nome}` : ''}`}</Text>
+          <Text
+            style={
+              estilos.bannerPequeno
+            }>{`${materia.nomeCurto} · Módulo ${numeroDoModulo}${c ? ` · ${c.nome}` : ''}`}</Text>
           <Text style={estilos.bannerTitulo}>{nomeDoModulo}</Text>
           {/* Sempre uma linha, para o banner (e a trilha abaixo dele) ter a mesma altura. Diz o quanto falta
               para o farol, que fica no alto da trilha e nem sempre aparece na tela. */}
@@ -342,7 +347,7 @@ export default function Trilha() {
             setListaAberta(true);
           }}
           accessibilityRole="button"
-          accessibilityLabel="Ver os módulos de Português"
+          accessibilityLabel={`Ver os módulos de ${materia.nomeCurto}`}
           style={estilos.bannerBotao}>
           <IconeModulos tamanho={26} />
         </Pressable>
@@ -469,17 +474,17 @@ export default function Trilha() {
         <Animated.View entering={FadeIn.duration(duracao.transicao)} style={StyleSheet.absoluteFill}>
           <Pressable style={estilos.fundoCartao} onPress={() => setListaAberta(false)} accessibilityLabel="Fechar" />
           <Animated.View entering={FadeInDown.duration(220)} style={estilos.cartao}>
-            <Text style={estilos.cartaoTitulo}>Módulos de Português</Text>
+            <Text style={estilos.cartaoTitulo}>{`Módulos de ${materia.nomeCurto}`}</Text>
             <Text style={estilos.cartaoSub}>Na ordem do que mais cai nas provas.</Text>
             <View style={estilos.lista}>
-              {trilhaDePortugues.map((m, i) => {
-                const liberado = moduloLiberado(trilhaDePortugues, modulos, i);
+              {trilha.map((m, i) => {
+                const liberado = moduloLiberado(trilha, modulos, i);
                 const aceso = farolDoModuloAceso(modulos, m);
                 const feitos = progressoDe(modulos, m.id).concluidas;
                 const situacao = aceso
                   ? 'Farol aceso'
                   : !liberado
-                    ? `Abre quando o farol de ${trilhaDePortugues[i - 1].nome} acender`
+                    ? `Abre quando o farol de ${trilha[i - 1].nome} acender`
                     : feitos > 0
                       ? `${Math.min(feitos, m.partes.length)} de ${m.partes.length} partes`
                       : 'Pronto para começar';
@@ -490,7 +495,7 @@ export default function Trilha() {
                     onPress={() => {
                       if (!liberado) {
                         haptico.aviso();
-                        mostrarAviso(`Acenda o farol de ${trilhaDePortugues[i - 1].nome} para abrir este módulo.`);
+                        mostrarAviso(`Acenda o farol de ${trilha[i - 1].nome} para abrir este módulo.`);
                         return;
                       }
                       haptico.selecao();

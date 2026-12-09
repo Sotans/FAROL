@@ -3,7 +3,7 @@ import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Botao } from '@/componentes/Botao';
-import { trilhaDePortugues } from '@/conteudo/trilha';
+import { todosOsModulos } from '@/conteudo/materias';
 import { textoDeDias, useProgresso } from '@/estado/progresso';
 import { IconeAbaRevisar, IconeAbaTrilha, IconeRevisao } from '@/icones';
 import { QUESTOES_DA_REVISAO_RAPIDA, vencidasDosModulos } from '@/licao/montar';
@@ -44,7 +44,7 @@ const passosDoCiclo = [
 export default function Revisar() {
   const { revisoes } = useProgresso();
   const agora = new Date();
-  const paraRevisar = vencidasDosModulos(trilhaDePortugues, vencidas(revisoes, agora)).length;
+  const paraRevisar = vencidasDosModulos(todosOsModulos, vencidas(revisoes, agora)).length;
   const daSessao = Math.min(paraRevisar, QUESTOES_DA_REVISAO_RAPIDA);
   const proxima = proximaRevisao(revisoes, agora);
   const naSemana = vencemNosProximosDias(revisoes, agora, 7);

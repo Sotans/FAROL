@@ -1,4 +1,6 @@
 import { moduloCrase } from '@/conteudo/portugues/crase';
+import { todosOsModulos } from '@/conteudo/materias';
+import { moduloVirgula } from '@/conteudo/trilha';
 import {
   montarBoasVindas,
   montarDesafio,
@@ -159,5 +161,14 @@ describe('montarDesafio', () => {
   it('vem em dificuldade crescente', () => {
     const niveis = montarDesafio(modulo, 0, 4, 3).map((q) => q.nivel);
     expect(niveis).toEqual([...niveis].sort((a, b) => a - b));
+  });
+});
+
+describe('revisão rápida com o catálogo inteiro', () => {
+  it('junta vencidas de módulos diferentes e ignora id de módulo removido', () => {
+    const daVirgula = moduloVirgula.partes[0].questoes[0].id;
+    const daCrase = moduloCrase.partes[0].questoes[0].id;
+    const questoes = montarRevisaoRapida(todosOsModulos, [daVirgula, 'rl-removido-p1-01', daCrase]);
+    expect(questoes.map((q) => q.id).sort()).toEqual([daCrase, daVirgula].sort());
   });
 });
