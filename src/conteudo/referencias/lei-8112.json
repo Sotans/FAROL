@@ -1,0 +1,619 @@
+{
+  "fonte": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html",
+  "extraidoEm": "2026-12-09",
+  "atualizadoAte": "Lei nº 14.509, de 27/12/2022",
+  "dispositivos": {
+    "art5.caput": {
+      "texto": "São requisitos básicos para investidura em cargo público:",
+      "situacao": "vigente"
+    },
+    "art5.I": {
+      "texto": "a nacionalidade brasileira;",
+      "situacao": "vigente"
+    },
+    "art5.II": {
+      "texto": "o gozo dos direitos políticos;",
+      "situacao": "vigente"
+    },
+    "art5.III": {
+      "texto": "a quitação com as obrigações militares e eleitorais;",
+      "situacao": "vigente"
+    },
+    "art5.IV": {
+      "texto": "o nível de escolaridade exigido para o exercício do cargo;",
+      "situacao": "vigente"
+    },
+    "art5.p2": {
+      "texto": "Às pessoas portadoras de deficiência é assegurado o direito de se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a deficiência de que são portadoras; para tais pessoas serão reservadas até 20% (vinte por cento) das vagas oferecidas no concurso.",
+      "situacao": "vigente"
+    },
+    "art5.V": {
+      "texto": "a idade mínima de dezoito anos;",
+      "situacao": "vigente"
+    },
+    "art5.VI": {
+      "texto": "aptidão física e mental.",
+      "situacao": "vigente"
+    },
+    "art8.caput": {
+      "texto": "São formas de provimento de cargo público:",
+      "situacao": "vigente"
+    },
+    "art8.I": {
+      "texto": "nomeação;",
+      "situacao": "vigente"
+    },
+    "art8.II": {
+      "texto": "promoção;",
+      "situacao": "vigente"
+    },
+    "art8.IX": {
+      "texto": "recondução.",
+      "situacao": "vigente"
+    },
+    "art8.V": {
+      "texto": "readaptação;",
+      "situacao": "vigente"
+    },
+    "art8.VI": {
+      "texto": "reversão;",
+      "situacao": "vigente"
+    },
+    "art8.VII": {
+      "texto": "aproveitamento;",
+      "situacao": "vigente"
+    },
+    "art8.VIII": {
+      "texto": "reintegração;",
+      "situacao": "vigente"
+    },
+    "art9.caput": {
+      "texto": "A nomeação far-se-á:",
+      "situacao": "vigente"
+    },
+    "art9.I": {
+      "texto": "em caráter efetivo, quando se tratar de cargo isolado de provimento efetivo ou de carreira;",
+      "situacao": "vigente"
+    },
+    "art9.II": {
+      "texto": "em comissão, inclusive na condição de interino, para cargos de confiança vagos.",
+      "situacao": "vigente"
+    },
+    "art13.caput": {
+      "texto": "A posse dar-se-á pela assinatura do respectivo termo, no qual deverão constar as atribuições, os deveres, as responsabilidades e os direitos inerentes ao cargo ocupado, que não poderão ser alterados unilateralmente, por qualquer das partes, ressalvados os atos de ofício previstos em lei.",
+      "situacao": "vigente"
+    },
+    "art13.p1": {
+      "texto": "A posse ocorrerá no prazo de trinta dias contados da publicação do ato de provimento.",
+      "situacao": "vigente"
+    },
+    "art13.p3": {
+      "texto": "A posse poderá dar-se mediante procuração específica.",
+      "situacao": "vigente"
+    },
+    "art13.p4": {
+      "texto": "Só haverá posse nos casos de provimento de cargo por nomeação.",
+      "situacao": "vigente"
+    },
+    "art13.p5": {
+      "texto": "No ato da posse, o servidor apresentará declaração de bens e valores que constituem seu patrimônio e declaração quanto ao exercício ou não de outro cargo, emprego ou função pública.",
+      "situacao": "vigente"
+    },
+    "art13.p6": {
+      "texto": "Será tornado sem efeito o ato de provimento se a posse não ocorrer no prazo previsto no § 1º deste artigo.",
+      "situacao": "vigente"
+    },
+    "art15.caput": {
+      "texto": "Exercício é o efetivo desempenho das atribuições do cargo público ou da função de confiança.",
+      "situacao": "vigente"
+    },
+    "art15.p1": {
+      "texto": "É de quinze dias o prazo para o servidor empossado em cargo público entrar em exercício, contados da data da posse.",
+      "situacao": "vigente"
+    },
+    "art15.p2": {
+      "texto": "O servidor será exonerado do cargo ou será tornado sem efeito o ato de sua designação para função de confiança, se não entrar em exercício nos prazos previstos neste artigo, observado o disposto no art. 18.",
+      "situacao": "vigente"
+    },
+    "art20.caput": {
+      "texto": "Ao entrar em exercício, o servidor nomeado para cargo de provimento efetivo ficará sujeito a estágio probatório por período de 24 (vinte e quatro) meses, durante o qual a sua aptidão e capacidade serão objeto de avaliação para o desempenho do cargo, observados os seguinte fatores:",
+      "situacao": "decisaoJudicial"
+    },
+    "art20.I": {
+      "texto": "assiduidade;",
+      "situacao": "vigente"
+    },
+    "art20.II": {
+      "texto": "disciplina;",
+      "situacao": "vigente"
+    },
+    "art20.III": {
+      "texto": "capacidade de iniciativa;",
+      "situacao": "vigente"
+    },
+    "art20.IV": {
+      "texto": "produtividade;",
+      "situacao": "vigente"
+    },
+    "art20.p2": {
+      "texto": "O servidor não aprovado no estágio probatório será exonerado ou, se estável, reconduzido ao cargo anteriormente ocupado, observado o disposto no parágrafo único do art. 29.",
+      "situacao": "vigente"
+    },
+    "art20.V": {
+      "texto": "responsabilidade.",
+      "situacao": "vigente"
+    },
+    "art21.caput": {
+      "texto": "O servidor habilitado em concurso público e empossado em cargo de provimento efetivo adquirirá estabilidade no serviço público ao completar 2 (dois) anos de efetivo exercício.",
+      "situacao": "decisaoJudicial"
+    },
+    "art33.caput": {
+      "texto": "A vacância do cargo público decorrerá de:",
+      "situacao": "vigente"
+    },
+    "art33.I": {
+      "texto": "exoneração;",
+      "situacao": "vigente"
+    },
+    "art33.II": {
+      "texto": "demissão;",
+      "situacao": "vigente"
+    },
+    "art33.III": {
+      "texto": "promoção;",
+      "situacao": "vigente"
+    },
+    "art33.IX": {
+      "texto": "falecimento.",
+      "situacao": "vigente"
+    },
+    "art33.VI": {
+      "texto": "readaptação;",
+      "situacao": "vigente"
+    },
+    "art33.VII": {
+      "texto": "aposentadoria;",
+      "situacao": "vigente"
+    },
+    "art33.VIII": {
+      "texto": "posse em outro cargo inacumulável;",
+      "situacao": "vigente"
+    },
+    "art34.caput": {
+      "texto": "A exoneração de cargo efetivo dar-se-á a pedido do servidor, ou de ofício.",
+      "situacao": "vigente"
+    },
+    "art34.pu": {
+      "texto": "A exoneração de ofício dar-se-á:",
+      "situacao": "vigente"
+    },
+    "art34.pu.I": {
+      "texto": "quando não satisfeitas as condições do estágio probatório;",
+      "situacao": "vigente"
+    },
+    "art34.pu.II": {
+      "texto": "quando, tendo tomado posse, o servidor não entrar em exercício no prazo estabelecido.",
+      "situacao": "vigente"
+    },
+    "art35.caput": {
+      "texto": "A exoneração de cargo em comissão e a dispensa de função de confiança dar-se-á:",
+      "situacao": "vigente"
+    },
+    "art35.I": {
+      "texto": "a juízo da autoridade competente;",
+      "situacao": "vigente"
+    },
+    "art35.II": {
+      "texto": "a pedido do próprio servidor.",
+      "situacao": "vigente"
+    },
+    "art41.caput": {
+      "texto": "Remuneração é o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei.",
+      "situacao": "vigente"
+    },
+    "art41.p3": {
+      "texto": "O vencimento do cargo efetivo, acrescido das vantagens de caráter permanente, é irredutível.",
+      "situacao": "vigente"
+    },
+    "art41.p5": {
+      "texto": "Nenhum servidor receberá remuneração inferior ao salário mínimo.",
+      "situacao": "vigente"
+    },
+    "art49.caput": {
+      "texto": "Além do vencimento, poderão ser pagas ao servidor as seguintes vantagens:",
+      "situacao": "vigente"
+    },
+    "art49.I": {
+      "texto": "indenizações;",
+      "situacao": "vigente"
+    },
+    "art49.II": {
+      "texto": "gratificações;",
+      "situacao": "vigente"
+    },
+    "art49.III": {
+      "texto": "adicionais.",
+      "situacao": "vigente"
+    },
+    "art49.p1": {
+      "texto": "As indenizações não se incorporam ao vencimento ou provento para qualquer efeito.",
+      "situacao": "vigente"
+    },
+    "art49.p2": {
+      "texto": "As gratificações e os adicionais incorporam-se ao vencimento ou provento, nos casos e condições indicados em lei.",
+      "situacao": "vigente"
+    },
+    "art51.caput": {
+      "texto": "Constituem indenizações ao servidor:",
+      "situacao": "vigente"
+    },
+    "art51.I": {
+      "texto": "ajuda de custo;",
+      "situacao": "vigente"
+    },
+    "art51.II": {
+      "texto": "diárias;",
+      "situacao": "vigente"
+    },
+    "art51.III": {
+      "texto": "transporte;",
+      "situacao": "vigente"
+    },
+    "art51.IV": {
+      "texto": "auxílio-moradia.",
+      "situacao": "vigente"
+    },
+    "art77.caput": {
+      "texto": "O servidor fará jus a trinta dias de férias, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço, ressalvadas as hipóteses em que haja legislação específica.",
+      "situacao": "vigente"
+    },
+    "art77.p1": {
+      "texto": "Para o primeiro período aquisitivo de férias serão exigidos 12 (doze) meses de exercício.",
+      "situacao": "vigente"
+    },
+    "art77.p3": {
+      "texto": "As férias poderão ser parceladas em até três etapas, desde que assim requeridas pelo servidor, e no interesse da administração pública..",
+      "situacao": "vigente"
+    },
+    "art81.caput": {
+      "texto": "Conceder-se-á ao servidor licença:",
+      "situacao": "vigente"
+    },
+    "art81.I": {
+      "texto": "por motivo de doença em pessoa da família;",
+      "situacao": "vigente"
+    },
+    "art81.II": {
+      "texto": "por motivo de afastamento do cônjuge ou companheiro;",
+      "situacao": "vigente"
+    },
+    "art81.III": {
+      "texto": "para o serviço militar;",
+      "situacao": "vigente"
+    },
+    "art81.IV": {
+      "texto": "para atividade política;",
+      "situacao": "vigente"
+    },
+    "art81.V": {
+      "texto": "para capacitação;",
+      "situacao": "vigente"
+    },
+    "art81.VI": {
+      "texto": "para tratar de interesses particulares;",
+      "situacao": "vigente"
+    },
+    "art81.VII": {
+      "texto": "para desempenho de mandato classista.",
+      "situacao": "vigente"
+    },
+    "art116.caput": {
+      "texto": "São deveres do servidor:",
+      "situacao": "vigente"
+    },
+    "art116.I": {
+      "texto": "exercer com zelo e dedicação as atribuições do cargo;",
+      "situacao": "vigente"
+    },
+    "art116.II": {
+      "texto": "ser leal às instituições a que servir;",
+      "situacao": "vigente"
+    },
+    "art116.III": {
+      "texto": "observar as normas legais e regulamentares;",
+      "situacao": "vigente"
+    },
+    "art116.IV": {
+      "texto": "cumprir as ordens superiores, exceto quando manifestamente ilegais;",
+      "situacao": "vigente"
+    },
+    "art116.IX": {
+      "texto": "manter conduta compatível com a moralidade administrativa;",
+      "situacao": "vigente"
+    },
+    "art116.V": {
+      "texto": "atender com presteza:",
+      "situacao": "vigente"
+    },
+    "art116.VI": {
+      "texto": "levar as irregularidades de que tiver ciência em razão do cargo ao conhecimento da autoridade superior ou, quando houver suspeita de envolvimento desta, ao conhecimento de outra autoridade competente para apuração;",
+      "situacao": "vigente"
+    },
+    "art116.VII": {
+      "texto": "zelar pela economia do material e a conservação do patrimônio público;",
+      "situacao": "vigente"
+    },
+    "art116.VIII": {
+      "texto": "guardar sigilo sobre assunto da repartição;",
+      "situacao": "vigente"
+    },
+    "art116.X": {
+      "texto": "ser assíduo e pontual ao serviço;",
+      "situacao": "vigente"
+    },
+    "art116.XI": {
+      "texto": "tratar com urbanidade as pessoas;",
+      "situacao": "vigente"
+    },
+    "art116.XII": {
+      "texto": "representar contra ilegalidade, omissão ou abuso de poder.",
+      "situacao": "vigente"
+    },
+    "art117.caput": {
+      "texto": "Ao servidor é proibido:",
+      "situacao": "vigente"
+    },
+    "art117.I": {
+      "texto": "ausentar-se do serviço durante o expediente, sem prévia autorização do chefe imediato;",
+      "situacao": "vigente"
+    },
+    "art117.II": {
+      "texto": "retirar, sem prévia anuência da autoridade competente, qualquer documento ou objeto da repartição;",
+      "situacao": "vigente"
+    },
+    "art117.III": {
+      "texto": "recusar fé a documentos públicos;",
+      "situacao": "vigente"
+    },
+    "art117.IV": {
+      "texto": "opor resistência injustificada ao andamento de documento e processo ou execução de serviço;",
+      "situacao": "vigente"
+    },
+    "art117.IX": {
+      "texto": "valer-se do cargo para lograr proveito pessoal ou de outrem, em detrimento da dignidade da função pública;",
+      "situacao": "vigente"
+    },
+    "art117.V": {
+      "texto": "promover manifestação de apreço ou desapreço no recinto da repartição;",
+      "situacao": "vigente"
+    },
+    "art117.VI": {
+      "texto": "cometer a pessoa estranha à repartição, fora dos casos previstos em lei, o desempenho de atribuição que seja de sua responsabilidade ou de seu subordinado;",
+      "situacao": "vigente"
+    },
+    "art117.VII": {
+      "texto": "coagir ou aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical, ou a partido político;",
+      "situacao": "vigente"
+    },
+    "art117.VIII": {
+      "texto": "manter sob sua chefia imediata, em cargo ou função de confiança, cônjuge, companheiro ou parente até o segundo grau civil;",
+      "situacao": "vigente"
+    },
+    "art117.X": {
+      "texto": "participar de gerência ou administração de sociedade privada, personificada ou não personificada, exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário;",
+      "situacao": "vigente"
+    },
+    "art117.XI": {
+      "texto": "atuar, como procurador ou intermediário, junto a repartições públicas, salvo quando se tratar de benefícios previdenciários ou assistenciais de parentes até o segundo grau, e de cônjuge ou companheiro;",
+      "situacao": "vigente"
+    },
+    "art117.XII": {
+      "texto": "receber propina, comissão, presente ou vantagem de qualquer espécie, em razão de suas atribuições;",
+      "situacao": "vigente"
+    },
+    "art117.XIII": {
+      "texto": "aceitar comissão, emprego ou pensão de estado estrangeiro;",
+      "situacao": "vigente"
+    },
+    "art117.XIV": {
+      "texto": "praticar usura sob qualquer de suas formas;",
+      "situacao": "vigente"
+    },
+    "art117.XIX": {
+      "texto": "recusar-se a atualizar seus dados cadastrais quando solicitado.",
+      "situacao": "vigente"
+    },
+    "art117.XV": {
+      "texto": "proceder de forma desidiosa;",
+      "situacao": "vigente"
+    },
+    "art117.XVI": {
+      "texto": "utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares;",
+      "situacao": "vigente"
+    },
+    "art117.XVII": {
+      "texto": "cometer a outro servidor atribuições estranhas ao cargo que ocupa, exceto em situações de emergência e transitórias;",
+      "situacao": "vigente"
+    },
+    "art117.XVIII": {
+      "texto": "exercer quaisquer atividades que sejam incompatíveis com o exercício do cargo ou função e com o horário de trabalho;",
+      "situacao": "vigente"
+    },
+    "art118.caput": {
+      "texto": "Ressalvados os casos previstos na Constituição, é vedada a acumulação remunerada de cargos públicos.",
+      "situacao": "vigente"
+    },
+    "art118.p2": {
+      "texto": "A acumulação de cargos, ainda que lícita, fica condicionada à comprovação da compatibilidade de horários.",
+      "situacao": "vigente"
+    },
+    "art127.caput": {
+      "texto": "São penalidades disciplinares:",
+      "situacao": "vigente"
+    },
+    "art127.I": {
+      "texto": "advertência;",
+      "situacao": "vigente"
+    },
+    "art127.II": {
+      "texto": "suspensão;",
+      "situacao": "vigente"
+    },
+    "art127.III": {
+      "texto": "demissão;",
+      "situacao": "vigente"
+    },
+    "art127.IV": {
+      "texto": "cassação de aposentadoria ou disponibilidade;",
+      "situacao": "vigente"
+    },
+    "art127.V": {
+      "texto": "destituição de cargo em comissão;",
+      "situacao": "vigente"
+    },
+    "art127.VI": {
+      "texto": "destituição de função comissionada.",
+      "situacao": "vigente"
+    },
+    "art129.caput": {
+      "texto": "A advertência será aplicada por escrito, nos casos de violação de proibição constante do art. 117, incisos I a VIII e XIX, e de inobservância de dever funcional previsto em lei, regulamentação ou norma interna, que não justifique imposição de penalidade mais grave..",
+      "situacao": "vigente"
+    },
+    "art130.caput": {
+      "texto": "A suspensão será aplicada em caso de reincidência das faltas punidas com advertência e de violação das demais proibições que não tipifiquem infração sujeita a penalidade de demissão, não podendo exceder de 90 (noventa) dias.",
+      "situacao": "vigente"
+    },
+    "art132.caput": {
+      "texto": "A demissão será aplicada nos seguintes casos:",
+      "situacao": "vigente"
+    },
+    "art132.I": {
+      "texto": "crime contra a administração pública;",
+      "situacao": "vigente"
+    },
+    "art132.II": {
+      "texto": "abandono de cargo;",
+      "situacao": "vigente"
+    },
+    "art132.III": {
+      "texto": "inassiduidade habitual;",
+      "situacao": "vigente"
+    },
+    "art132.IV": {
+      "texto": "improbidade administrativa;",
+      "situacao": "vigente"
+    },
+    "art132.IX": {
+      "texto": "revelação de segredo do qual se apropriou em razão do cargo;",
+      "situacao": "vigente"
+    },
+    "art132.V": {
+      "texto": "incontinência pública e conduta escandalosa, na repartição;",
+      "situacao": "vigente"
+    },
+    "art132.VI": {
+      "texto": "insubordinação grave em serviço;",
+      "situacao": "vigente"
+    },
+    "art132.VII": {
+      "texto": "ofensa física, em serviço, a servidor ou a particular, salvo em legítima defesa própria ou de outrem;",
+      "situacao": "vigente"
+    },
+    "art132.VIII": {
+      "texto": "aplicação irregular de dinheiros públicos;",
+      "situacao": "vigente"
+    },
+    "art132.X": {
+      "texto": "lesão aos cofres públicos e dilapidação do patrimônio nacional;",
+      "situacao": "vigente"
+    },
+    "art132.XI": {
+      "texto": "corrupção;",
+      "situacao": "vigente"
+    },
+    "art132.XII": {
+      "texto": "acumulação ilegal de cargos, empregos ou funções públicas;",
+      "situacao": "vigente"
+    },
+    "art132.XIII": {
+      "texto": "transgressão dos incisos IX a XVI do art. 117.",
+      "situacao": "vigente"
+    },
+    "art134.caput": {
+      "texto": "Será cassada a aposentadoria ou a disponibilidade do inativo que houver praticado, na atividade, falta punível com a demissão.",
+      "situacao": "vigente"
+    },
+    "art135.caput": {
+      "texto": "A destituição de cargo em comissão exercido por não ocupante de cargo efetivo será aplicada nos casos de infração sujeita às penalidades de suspensão e de demissão.",
+      "situacao": "vigente"
+    },
+    "art137.caput": {
+      "texto": "A demissão ou a destituição de cargo em comissão, por infringência do art. 117, incisos IX e XI, incompatibiliza o ex-servidor para nova investidura em cargo público federal, pelo prazo de 5 (cinco) anos.",
+      "situacao": "vigente"
+    },
+    "art137.pu": {
+      "texto": "Não poderá retornar ao serviço público federal o servidor que for demitido ou destituído do cargo em comissão por infringência do art. 132, incisos I, IV, VIII, X e XI.",
+      "situacao": "decisaoJudicial"
+    },
+    "art142.caput": {
+      "texto": "A ação disciplinar prescreverá:",
+      "situacao": "vigente"
+    },
+    "art142.I": {
+      "texto": "em 5 (cinco) anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão;",
+      "situacao": "vigente"
+    },
+    "art142.II": {
+      "texto": "em 2 (dois) anos, quanto à suspensão;",
+      "situacao": "vigente"
+    },
+    "art142.III": {
+      "texto": "em 180 (cento e oitenta) dias, quanto á advertência.",
+      "situacao": "vigente"
+    },
+    "art142.p1": {
+      "texto": "O prazo de prescrição começa a correr da data em que o fato se tornou conhecido.",
+      "situacao": "vigente"
+    },
+    "art142.p3": {
+      "texto": "A abertura de sindicância ou a instauração de processo disciplinar interrompe a prescrição, até a decisão final proferida por autoridade competente.",
+      "situacao": "vigente"
+    },
+    "art143.caput": {
+      "texto": "A autoridade que tiver ciência de irregularidade no serviço público é obrigada a promover a sua apuração imediata, mediante sindicância ou processo administrativo disciplinar, assegurada ao acusado ampla defesa.",
+      "situacao": "vigente"
+    },
+    "art145.caput": {
+      "texto": "Da sindicância poderá resultar:",
+      "situacao": "vigente"
+    },
+    "art145.I": {
+      "texto": "arquivamento do processo;",
+      "situacao": "vigente"
+    },
+    "art145.II": {
+      "texto": "aplicação de penalidade de advertência ou suspensão de até 30 (trinta) dias;",
+      "situacao": "vigente"
+    },
+    "art145.III": {
+      "texto": "instauração de processo disciplinar.",
+      "situacao": "vigente"
+    },
+    "art145.pu": {
+      "texto": "O prazo para conclusão da sindicância não excederá 30 (trinta) dias, podendo ser prorrogado por igual período, a critério da autoridade superior.",
+      "situacao": "vigente"
+    },
+    "art147.caput": {
+      "texto": "Como medida cautelar e a fim de que o servidor não venha a influir na apuração da irregularidade, a autoridade instauradora do processo disciplinar poderá determinar o seu afastamento do exercício do cargo, pelo prazo de até 60 (sessenta) dias, sem prejuízo da remuneração.",
+      "situacao": "vigente"
+    },
+    "art149.caput": {
+      "texto": "O processo disciplinar será conduzido por comissão composta de três servidores estáveis designados pela autoridade competente, observado o disposto no § 3º do art. 143, que indicará, dentre eles, o seu presidente, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado.",
+      "situacao": "vigente"
+    },
+    "art152.caput": {
+      "texto": "O prazo para a conclusão do processo disciplinar não excederá 60 (sessenta) dias, contados da data de publicação do ato que constituir a comissão, admitida a sua prorrogação por igual prazo, quando as circunstâncias o exigirem.",
+      "situacao": "vigente"
+    }
+  }
+}
