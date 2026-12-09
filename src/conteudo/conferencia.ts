@@ -1,4 +1,28 @@
-import type { Referencia } from './referencias/lei';
+import type { Dispositivo } from './referencias/lei';
+
+type UmaReferencia = { dispositivos: Record<string, Dispositivo> };
+/** Referências por prefixo de lei: `cf`, `8112`, `8429`. */
+export type Referencias = Record<string, UmaReferencia>;
+
+function ehUmaSo(ref: UmaReferencia | Referencias): ref is UmaReferencia {
+  return typeof (ref as UmaReferencia).dispositivos === 'object' && !('cf' in ref);
+}
+
+/**
+ * `8429:art9.caput` busca na referência `8429`; chave sem prefixo é da Constituição (`cf`),
+ * ou da referência única, quando só uma é passada.
+ */
+function acharDispositivo(
+  chave: string,
+  ref: UmaReferencia | Referencias,
+): Dispositivo | 'leiDesconhecida' | undefined {
+  const i = chave.indexOf(':');
+  const prefixo = i < 0 ? 'cf' : chave.slice(0, i);
+  const resto = i < 0 ? chave : chave.slice(i + 1);
+  if (ehUmaSo(ref)) return i < 0 || prefixo === 'cf' ? ref.dispositivos[resto] : 'leiDesconhecida';
+  const lei = ref[prefixo];
+  return lei ? lei.dispositivos[resto] : 'leiDesconhecida';
+}
 
 /**
  * Confere uma questão de Direito contra o texto oficial da lei guardado no repositório
@@ -28,7 +52,7 @@ function textoDe(valor: unknown): string {
   return '';
 }
 
-export function conferirQuestao(q: Record<string, unknown>, ref: Referencia, onde: string): string[] {
+export function conferirQuestao(q: Record<string, unknown>, ref: UmaReferencia | Referencias, onde: string): string[] {
   const problemas: string[] = [];
   const diga = (msg: string) => problemas.push(`${onde}: ${msg}`);
 
@@ -39,8 +63,9 @@ export function conferirQuestao(q: Record<string, unknown>, ref: Referencia, ond
   }
   const leis: string[] = [];
   for (const chave of base) {
-    const d = ref.dispositivos[chave];
-    if (!d) diga(`a base cita ${chave}, que não está na referência`);
+    const d = acharDispositivo(chave, ref);
+    if (d === 'leiDesconhecida') diga(`a base cita ${chave}, de uma lei desconhecida`);
+    else if (!d) diga(`a base cita ${chave}, que não está na referência`);
     else if (d.situacao === 'revogado') diga(`${chave} está revogado`);
     else if (d.situacao === 'decisaoJudicial')
       diga(`${chave} foi alterado por decisão judicial; precisa de decisão do fundador`);

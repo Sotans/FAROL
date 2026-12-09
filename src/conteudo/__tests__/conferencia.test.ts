@@ -158,3 +158,48 @@ describe('conferirQuestao: certo ou errado com correção', () => {
     expect(conferirQuestao(q, ref, 'q')).toEqual([]);
   });
 });
+
+describe('conferirQuestao: base com várias leis', () => {
+  const lei8429 = {
+    dispositivos: {
+      'art9.caput': {
+        texto: 'Constitui ato de improbidade administrativa importando em enriquecimento ilícito auferir vantagem.',
+        situacao: 'vigente' as const,
+      },
+    },
+  };
+  const refs = { cf: ref, '8429': lei8429 };
+
+  it('chave com prefixo acha o dispositivo da lei', () => {
+    const q = { tipo: 'certoErrado', base: ['8429:art9.caput'] };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([]);
+  });
+
+  it('chave sem prefixo é da Constituição', () => {
+    const q = { tipo: 'certoErrado', base: ['art5.XI'] };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([]);
+  });
+
+  it('prefixo de lei desconhecida é problema', () => {
+    const q = { tipo: 'certoErrado', base: ['9999:art1.caput'] };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([expect.stringContaining('lei desconhecida')]);
+  });
+
+  it('citação de uma das leis passa com a base misturando cf: e 8429:', () => {
+    const q = {
+      tipo: 'certoErrado',
+      base: ['cf:art5.p1', '8429:art9.caput'],
+      explicacao: 'A lei diz "importando em enriquecimento ilícito auferir vantagem".',
+    };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([]);
+  });
+
+  it('citação que não está em nenhuma das leis da base é problema', () => {
+    const q = {
+      tipo: 'certoErrado',
+      base: ['cf:art5.p1', '8429:art9.caput'],
+      explicacao: 'A lei diz "importando em lesão ao erário sempre".',
+    };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([expect.stringContaining('não está na lei')]);
+  });
+});
