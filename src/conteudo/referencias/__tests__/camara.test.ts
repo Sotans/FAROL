@@ -1,0 +1,108 @@
+import {
+  DECISOES_CONHECIDAS,
+  atualizadoAte,
+  dispositivosDaPagina,
+  lerDispositivo,
+  situacaoPelasNotas,
+  textoSemNotas,
+} from '../camara';
+
+const p = (conteudo: string) =>
+  `<p align="justify" style="text-indent: 2cm">\n<font size="3" style="font-size: 12pt">${conteudo}</font></p>\n`;
+const nota = (texto: string) => `</font><font color="#0000ff"><font size="3"><i>${texto}</i></font></font>`;
+
+const PAGINA = [
+  p('Art. 1º Esta Lei institui o Regime Jurídico.'),
+  p('Parágrafo único. Texto do parágrafo único.'),
+  p('Art. 9º Constitui ato de improbidade:'),
+  p('I - receber, para si ou para outrem, dinheiro;'),
+  p('a) alínea do inciso;'),
+  p('Art. 17. A ação seguirá o procedimento comum.'),
+  p('§ 6º A petição inicial observará o seguinte:'),
+  p(`§ 6º-B A petição inicial será rejeitada. ${nota('(Parágrafo acrescido pela Lei nº 14.230, de 25/10/2021)')}`),
+  p('Art. 17-B. O Ministério Público poderá celebrar acordo:'),
+  p('§ 3º Para fins de apuração do valor do dano.'),
+  p(
+    `Art. 20. Ao entrar em exercício, o servidor ficará sujeito a estágio probatório por período de 24 (vinte e quatro) meses: ${nota('(Vide art. 6º da Emenda Constitucional nº 19, de 4/6/1998)')}`,
+  ),
+  p('Art. 132. A demissão será aplicada nos seguintes casos:'),
+  p('IV - improbidade administrativa;'),
+  p('Art. 142. A ação disciplinar prescreverá:'),
+  p('§ 1º O prazo de prescrição começa a correr da data em que o fato se tornou conhecido.'),
+  p(`§ 2º ${nota('(Revogado pela Lei nº 14.230, de 25/10/2021)')}`),
+  p(`Art. 23. Ação nova. ${nota('(Artigo com redação dada pela Lei nº 15.269, de 24/11/2025)')}`),
+].join('');
+
+describe('dispositivosDaPagina', () => {
+  const d = dispositivosDaPagina(PAGINA);
+
+  it('acha caput, parágrafo único, inciso, alínea e parágrafo numerado', () => {
+    expect(textoSemNotas(d['art1.caput'])).toBe('Esta Lei institui o Regime Jurídico.');
+    expect(textoSemNotas(d['art1.pu'])).toBe('Texto do parágrafo único.');
+    expect(textoSemNotas(d['art9.I'])).toBe('receber, para si ou para outrem, dinheiro;');
+    expect(textoSemNotas(d['art9.I.a'])).toBe('alínea do inciso;');
+    expect(textoSemNotas(d['art132.IV'])).toBe('improbidade administrativa;');
+    expect(textoSemNotas(d['art142.p1'])).toBe(
+      'O prazo de prescrição começa a correr da data em que o fato se tornou conhecido.',
+    );
+  });
+
+  it('artigo e parágrafo com letra viram chaves próprias', () => {
+    expect(textoSemNotas(d['art17B.caput'])).toBe('O Ministério Público poderá celebrar acordo:');
+    expect(textoSemNotas(d['art17B.p3'])).toBe('Para fins de apuração do valor do dano.');
+    expect(textoSemNotas(d['art17.p6B'])).toBe('A petição inicial será rejeitada.');
+    expect(textoSemNotas(d['art17.p6'])).toBe('A petição inicial observará o seguinte:');
+    expect(textoSemNotas(d['art17.caput'])).toBe('A ação seguirá o procedimento comum.');
+    expect(d['art17.p3']).toBeUndefined();
+  });
+
+  it('dispositivo só com a nota de revogação fica revogado', () => {
+    expect(situacaoPelasNotas(d['art142.p2'])).toBe('revogado');
+    expect(textoSemNotas(d['art142.p2'])).toBe('');
+  });
+});
+
+describe('situacaoPelasNotas', () => {
+  it('revogado', () => {
+    expect(situacaoPelasNotas('§ 1º (Revogado pela Lei nº 14.230, de 25/10/2021)')).toBe('revogado');
+  });
+  it('referência a ADI é decisão judicial', () => {
+    expect(situacaoPelasNotas('texto (Vide ADIs nºs 7.042 e 7.043/2021 )')).toBe('decisaoJudicial');
+  });
+  it('acréscimo por lei é vigente', () => {
+    expect(situacaoPelasNotas('texto (Parágrafo acrescido pela Lei nº 14.230, de 25/10/2021)')).toBe('vigente');
+  });
+  it('"Vide" de emenda constitucional não é decisão judicial', () => {
+    expect(situacaoPelasNotas('meses: (Vide art. 6º da Emenda Constitucional nº 19, de 4/6/1998)')).toBe('vigente');
+  });
+});
+
+describe('textoSemNotas', () => {
+  it('tira notas de redação, acréscimo e "Vide", e o espaço antes da pontuação', () => {
+    expect(
+      textoSemNotas(
+        'O sistema tutelará a probidade . (“Caput” do artigo com redação dada pela Lei nº 14.230, de 25/10/2021) (Vide ADIs nºs 7.042 e 7.043/2021 )',
+      ),
+    ).toBe('O sistema tutelará a probidade.');
+    expect(textoSemNotas('o dano; (Inciso acrescido pela Lei nº 14.230, de 25/10/2021)')).toBe('o dano;');
+  });
+});
+
+describe('lerDispositivo', () => {
+  it('a lista de decisões conhecidas vale mesmo sem nota na página', () => {
+    expect(DECISOES_CONHECIDAS['8429']['art12.p1']).toMatch(/ADI 7236/);
+    expect(lerDispositivo('8429', 'art12.p1', 'texto sem nota').situacao).toBe('decisaoJudicial');
+  });
+  it('sem decisão e sem nota, vigente e sem notas no texto', () => {
+    expect(lerDispositivo('8112', 'art132.IV', 'improbidade administrativa;')).toEqual({
+      texto: 'improbidade administrativa;',
+      situacao: 'vigente',
+    });
+  });
+});
+
+describe('atualizadoAte', () => {
+  it('a lei de data mais recente citada nas notas', () => {
+    expect(atualizadoAte(PAGINA)).toBe('Lei nº 15.269, de 24/11/2025');
+  });
+});

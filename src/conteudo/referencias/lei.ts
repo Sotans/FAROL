@@ -14,6 +14,14 @@ export type Referencia = {
   dispositivos: Record<string, Dispositivo>;
 };
 
+/** Referência de uma lei ordinária lida da Câmara: `atualizadoAte` é a lei mais recente citada nas notas. */
+export type ReferenciaDeLei = {
+  fonte: string;
+  extraidoEm: string;
+  atualizadoAte: string;
+  dispositivos: Record<string, Dispositivo>;
+};
+
 const ROMANOS: Record<string, number> = { I: 1, V: 5, X: 10, L: 50, C: 100 };
 
 function deRomano(r: string): number {
