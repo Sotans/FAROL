@@ -36,7 +36,8 @@ L.push(
 function questao(q, n) {
   const cab = `**${n}.** [${q.tipo}, nível ${q.nivel}: ${nomeDoNivel[q.nivel]}]`;
   const o = [];
-  if (q.tipo === 'certoErrado') o.push(`${cab} Certo ou errado? ${q.afirmacao}`, '', `- Gabarito: **${q.certo ? 'CERTO' : 'ERRADO'}**`);
+  if (q.tipo === 'certoErrado')
+    o.push(`${cab} Certo ou errado? ${q.afirmacao}`, '', `- Gabarito: **${q.certo ? 'CERTO' : 'ERRADO'}**`);
   else if (q.tipo === 'identificarErro')
     o.push(
       `${cab} Toque no trecho com erro:`,
@@ -45,8 +46,10 @@ function questao(q, n) {
       '',
       '- Gabarito: o trecho em negrito',
     );
-  else if (q.tipo === 'ordenar') o.push(`${cab} ${q.enunciado}`, '', `- Ordem certa: ${q.itens.map((t) => `"${t}"`).join(' → ')}`);
-  else if (q.tipo === 'ligarPares') o.push(`${cab} ${q.enunciado}`, '', ...q.pares.map(([a, b]) => `- ${a} → **${b}**`));
+  else if (q.tipo === 'ordenar')
+    o.push(`${cab} ${q.enunciado}`, '', `- Ordem certa: ${q.itens.map((t) => `"${t}"`).join(' → ')}`);
+  else if (q.tipo === 'ligarPares')
+    o.push(`${cab} ${q.enunciado}`, '', ...q.pares.map(([a, b]) => `- ${a} → **${b}**`));
   else o.push(`${cab} ${q.enunciado}`, '', ...q.opcoes.map((t, i) => (i === q.correta ? `- **${t}** ✓` : `- ${t}`)));
   o.push(`- Explicação: ${q.explicacao}`, `- Dica: ${q.dica}`);
   if (q.armadilha) o.push(`- Armadilha: ${q.armadilha}`);
