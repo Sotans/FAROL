@@ -4,6 +4,7 @@ import moduloImprobidadeRascunho from './rascunhos/da-improbidade.json';
 import moduloLei8112Rascunho from './rascunhos/da-lei-8112.json';
 import moduloLicitacoesRascunho from './rascunhos/da-licitacoes.json';
 import moduloPoderesRascunho from './rascunhos/da-poderes.json';
+import moduloProcessoRascunho from './rascunhos/da-processo.json';
 import type { Modulo } from './tipos';
 
 /**
@@ -21,10 +22,13 @@ export const moduloAtos = carregarRascunho(moduloAtosRascunho);
 
 export const moduloPoderes = carregarRascunho(moduloPoderesRascunho);
 
+export const moduloProcesso = carregarRascunho(moduloProcessoRascunho);
+
 export const trilhaDeAdministrativo: readonly Modulo[] = [
   moduloLei8112,
   moduloImprobidade,
   moduloLicitacoes,
   moduloAtos,
   moduloPoderes,
+  moduloProcesso,
 ];
