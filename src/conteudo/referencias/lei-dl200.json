@@ -1,0 +1,67 @@
+{
+  "fonte": "https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-200-25-fevereiro-1967-376033-normaatualizada-pe.html",
+  "extraidoEm": "2026-12-10",
+  "atualizadoAte": "Lei nº 10.683, de 28/5/2003",
+  "dispositivos": {
+    "art4.caput": {
+      "texto": "A Administração Federal compreende:",
+      "situacao": "vigente"
+    },
+    "art4.I": {
+      "texto": "A Administração Direta, que se constitui dos serviços integrados na estrutura administrativa da Presidência da República e dos Ministérios.",
+      "situacao": "vigente"
+    },
+    "art4.II": {
+      "texto": "A Administração Indireta, que compreende as seguintes categorias de entidades, dotadas de personalidade jurídica própria:",
+      "situacao": "vigente"
+    },
+    "art4.II.a": {
+      "texto": "Autarquias;",
+      "situacao": "vigente"
+    },
+    "art4.II.b": {
+      "texto": "Empresas Públicas;",
+      "situacao": "vigente"
+    },
+    "art4.II.c": {
+      "texto": "Sociedades de Economia Mista.",
+      "situacao": "vigente"
+    },
+    "art4.II.d": {
+      "texto": "Fundações Públicas.",
+      "situacao": "vigente"
+    },
+    "art4.pu": {
+      "texto": "As entidades compreendidas na Administração Indireta vinculam-se ao Ministério em cuja área de competência estiver enquadrada sua principal atividade.",
+      "situacao": "vigente"
+    },
+    "art5.caput": {
+      "texto": "Para os fins desta lei, considera-se:",
+      "situacao": "vigente"
+    },
+    "art5.I": {
+      "texto": "Autarquia - o serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da Administração Pública, que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada.",
+      "situacao": "vigente"
+    },
+    "art5.II": {
+      "texto": "Empresa Pública - a entidade dotada de personalidade jurídica de direito privado, com patrimônio próprio e capital exclusivo da União, criado por lei para a exploração de atividade econômica que o Governo seja levado a exercer por força de contingência ou de conveniência administrativa podendo revestir-se de qualquer das formas admitidas em direito.",
+      "situacao": "decisaoJudicial"
+    },
+    "art5.III": {
+      "texto": "Sociedade de Economia Mista - a entidade dotada de personalidade jurídica de direito privado, criada por lei para a exploração de atividade econômica, sob a forma de sociedade anônima, cujas ações com direito a voto pertençam em sua maioria, à União ou a entidade da Administração Indireta.",
+      "situacao": "decisaoJudicial"
+    },
+    "art5.IV": {
+      "texto": "Fundação Pública - a entidade dotada de personalidade jurídica de direito privado, sem fins lucrativos, criada em virtude de autorização legislativa, para o desenvolvimento de atividades que não exijam execução por órgãos ou entidades de direito público, com autonomia administrativa, patrimônio próprio gerido pelos respectivos órgãos de direção, e funcionamento custeado por recursos da União e de outras fontes.",
+      "situacao": "vigente"
+    },
+    "art5.p1": {
+      "texto": "No caso do inciso III, quando a atividade for submetida a regime de monopólio estatal, a maioria acionária caberá apenas à União, em caráter permanente.",
+      "situacao": "vigente"
+    },
+    "art5.p3": {
+      "texto": "As entidades de que trata o inciso IV deste artigo adquirem personalidade jurídica com a inscrição da escritura pública de sua constituição no Registro Civil de Pessoas Jurídicas, não se lhes aplicando as demais disposições do Código Civil concernentes às fundações.",
+      "situacao": "vigente"
+    }
+  }
+}

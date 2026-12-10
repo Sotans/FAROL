@@ -422,6 +422,22 @@
     "art84.VI.b": {
       "texto": "extinção de funções ou cargos públicos, quando vagos;",
       "situacao": "vigente"
+    },
+    "art173.p1": {
+      "texto": "A lei estabelecerá o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias que explorem atividade econômica de produção ou comercialização de bens ou de prestação de serviços, dispondo sobre:",
+      "situacao": "vigente"
+    },
+    "art173.p1.I": {
+      "texto": "sua função social e formas de fiscalização pelo Estado e pela sociedade;",
+      "situacao": "vigente"
+    },
+    "art173.p1.II": {
+      "texto": "a sujeição ao regime jurídico próprio das empresas privadas, inclusive quanto aos direitos e obrigações civis, comerciais, trabalhistas e tributários;",
+      "situacao": "vigente"
+    },
+    "art173.p2": {
+      "texto": "As empresas públicas e as sociedades de economia mista não poderão gozar de privilégios fiscais não extensivos às do setor privado.",
+      "situacao": "vigente"
     }
   }
 }

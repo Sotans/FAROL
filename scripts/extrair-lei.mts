@@ -23,6 +23,8 @@ const PAGINAS: Record<LeiDaCamara, string> = {
   '14133': 'https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html',
   '9784': 'https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html',
   '5172': 'https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html',
+  dl200:
+    'https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-200-25-fevereiro-1967-376033-normaatualizada-pe.html',
 };
 
 /** Ordena por artigo (com a letra: 17, 17-A, 17-B, 18) e depois pelo resto da chave. */

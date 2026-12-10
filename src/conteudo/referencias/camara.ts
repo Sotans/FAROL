@@ -5,7 +5,7 @@
  */
 import type { Dispositivo, Situacao } from './lei';
 
-export type LeiDaCamara = '8112' | '8429' | '14133' | '9784' | '5172';
+export type LeiDaCamara = '8112' | '8429' | '14133' | '9784' | '5172' | 'dl200';
 
 /**
  * Decisões do STF que a página da Câmara não anota. Forçam `decisaoJudicial`: o dispositivo não
@@ -28,6 +28,11 @@ export const DECISOES_CONHECIDAS: Record<LeiDaCamara, Record<string, string>> = 
   '14133': {},
   '9784': {},
   '5172': {},
+  dl200: {
+    'art5.II':
+      'Superado pela CF, art. 37, XIX (EC 19/1998), e pela Lei 13.303/2016: a lei autoriza a criação, e o capital pode ser de qualquer ente',
+    'art5.III': 'Superado pela CF, art. 37, XIX (EC 19/1998), e pela Lei 13.303/2016: a lei autoriza a criação',
+  },
 };
 
 const ENTIDADES: Record<string, string> = { nbsp: ' ', amp: '&', quot: '"', lt: '<', gt: '>', ordm: 'º', sect: '§' };
@@ -96,7 +101,7 @@ export function dispositivosDaPagina(html: string): Record<string, string> {
 }
 
 const NOTA =
-  /\([^()]*?(?:redação dada|acrescid|incluíd|revogad|renumerad|vide\b|vetad|alterad|inconstitucional|suspens)[^()]*\)/gi;
+  /\([^()]*?(?:redação dada|acrescid|incluíd|revogad|renumerad|vide\b|vetad|alterad|inconstitucional|suspens|transformad)[^()]*\)/gi;
 
 function notas(bruto: string): string[] {
   return bruto.match(NOTA) ?? [];
