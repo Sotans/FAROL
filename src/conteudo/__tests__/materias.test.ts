@@ -64,7 +64,7 @@ describe('catálogo de matérias', () => {
     expect(moduloAoTrocarDeMateria('pt-crase', 'administrativo', {})).toBe('da-lei-8112');
   });
 
-  it('Administrativo tem os oito primeiros módulos do mapa, na ordem', () => {
+  it('Administrativo tem os nove módulos do mapa, na ordem', () => {
     expect(materias.find((m) => m.id === 'administrativo')!.modulos.map((m) => m.id)).toEqual([
       'da-lei-8112',
       'da-improbidade',
@@ -74,6 +74,7 @@ describe('catálogo de matérias', () => {
       'da-processo',
       'da-organizacao',
       'da-responsabilidade',
+      'da-controle',
     ]);
   });
 

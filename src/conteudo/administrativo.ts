@@ -7,6 +7,7 @@ import moduloPoderesRascunho from './rascunhos/da-poderes.json';
 import moduloProcessoRascunho from './rascunhos/da-processo.json';
 import moduloOrganizacaoRascunho from './rascunhos/da-organizacao.json';
 import moduloResponsabilidadeRascunho from './rascunhos/da-responsabilidade.json';
+import moduloControleRascunho from './rascunhos/da-controle.json';
 import type { Modulo } from './tipos';
 
 /**
@@ -27,6 +28,7 @@ export const moduloPoderes = carregarRascunho(moduloPoderesRascunho);
 export const moduloProcesso = carregarRascunho(moduloProcessoRascunho);
 export const moduloOrganizacao = carregarRascunho(moduloOrganizacaoRascunho);
 export const moduloResponsabilidade = carregarRascunho(moduloResponsabilidadeRascunho);
+export const moduloControle = carregarRascunho(moduloControleRascunho);
 
 export const trilhaDeAdministrativo: readonly Modulo[] = [
   moduloLei8112,
@@ -37,4 +39,5 @@ export const trilhaDeAdministrativo: readonly Modulo[] = [
   moduloProcesso,
   moduloOrganizacao,
   moduloResponsabilidade,
+  moduloControle,
 ];
