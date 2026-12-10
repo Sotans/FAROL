@@ -61,6 +61,19 @@ describe('rascunhos de Direito Administrativo', () => {
     expect(arquivos).toContain('da-responsabilidade.json');
   });
 
+  it('existe o rascunho de Controle da administração', () => {
+    expect(arquivos).toContain('da-controle.json');
+  });
+
+  it.each(arquivos)('%s: não ensina que o Judiciário revoga ato administrativo', (arquivo) => {
+    const juizRevoga = /(judiciário|juiz)[^.]*revog/i;
+    const erradas = todas(ler(arquivo))
+      .filter(([, q]) => !(q.tipo === 'certoErrado' && q.certo === false))
+      .filter(([, q]) => textos(q).some((t) => juizRevoga.test(t)))
+      .map(([onde]) => onde);
+    expect(erradas).toEqual([]);
+  });
+
   it.each(arquivos)('%s: não ensina risco integral como regra geral', (arquivo) => {
     const riscoIntegralRegra = /risco integral[^.]*regra geral|regra geral[^.]*risco integral/i;
     const erradas = todas(ler(arquivo))

@@ -184,6 +184,96 @@ Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questõ
   - Resposta: Atestado
   - Explicação: Atos enunciativos certificam ou atestam um fato ou dão uma opinião: certidão, atestado e parecer.
 
+## Controle da administração (`da-controle`)
+
+### Parte 1: Conceito e classificações
+
+- [ ] `da-controle p1-1` (classificacao): O controle exercido por um Poder sobre os atos de outro Poder é:
+  - Resposta: Externo
+  - Explicação: Controle externo vem de fora da estrutura controlada, como o do Congresso sobre o Executivo. Interno é o de dentro do mesmo Poder.
+
+- [ ] `da-controle p1-2` (classificacao): O controle de legalidade verifica se o ato está conforme a lei; o controle de mérito, se é conveniente e oportuno.
+  - Resposta: Certo
+  - Explicação: Legalidade é conformidade com o direito. Mérito é a escolha de conveniência e oportunidade, própria de quem tem a competência.
+
+- [ ] `da-controle p1-3` (classificacao): Controle prévio ou posterior? Arraste.
+  - Resposta: Autorização do Senado para empréstimo externo de um estado → Prévio; Aprovação de minuta de edital pela assessoria jurídica → Prévio; Julgamento de contas pelo Tribunal de Contas → Posterior; Anulação de ato ilegal já praticado → Posterior
+  - Explicação: Prévio vem antes do ato e condiciona sua validade ou eficácia. Posterior revê o que já foi feito, para confirmar, corrigir ou desfazer.
+
+- [ ] `da-controle p1-5` (classificacao): O controle exercido pelo superior hierárquico sobre os atos do subordinado é:
+  - Resposta: Interno e hierárquico
+  - Explicação: Dentro da mesma pessoa jurídica, o superior controla o subordinado de forma ampla, de ofício, por legalidade e mérito.
+
+- [ ] `da-controle p1-6` (classificacao): O controle finalístico (tutela) sobre as entidades da administração indireta pressupõe hierarquia.
+  - Resposta: Errado
+  - Explicação: A tutela é controle de vinculação, sem hierarquia, e só nos limites da lei. O controle hierárquico é o que se dá entre órgãos.
+
+- [ ] `da-controle p1-9` (controle-social): O controle exercido pelo cidadão, como na ação popular ou na denúncia ao Tribunal de Contas, é chamado de controle social ou popular.
+  - Resposta: Certo
+  - Explicação: Além dos Poderes, a sociedade controla a Administração por instrumentos que a Constituição lhe dá.
+
+### Parte 2: Controle administrativo
+
+- [ ] `da-controle p2-7` (recurso-improprio): O recurso dirigido ao ministério contra decisão de uma autarquia vinculada chama-se:
+  - Resposta: Recurso hierárquico impróprio
+  - Explicação: É impróprio porque não há hierarquia entre autarquia e ministério. Só cabe quando a lei o prevê expressamente.
+
+### Parte 4: Tribunal de Contas
+
+- [ ] `da-controle p4-10` (tc-natureza): O Tribunal de Contas é órgão auxiliar do Legislativo no controle externo, mas não é subordinado a ele.
+  - Resposta: Certo
+  - Explicação: A doutrina e o STF reconhecem ao Tribunal de Contas autonomia: auxilia o Congresso, com competências próprias, sem hierarquia.
+
+### Parte 6: Controle judicial
+
+- [ ] `da-controle p6-2` (controle-judicial): No Brasil vigora a jurisdição una: as decisões administrativas podem ser revistas pelo Poder Judiciário.
+  - Resposta: Certo
+  - Explicação: Não há contencioso administrativo com coisa julgada própria, como na França. A última palavra é do Judiciário.
+
+- [ ] `da-controle p6-3` (controle-judicial): O controle judicial do ato administrativo é de legalidade; a escolha de mérito (conveniência e oportunidade) fica com a Administração.
+  - Resposta: Certo
+  - Explicação: O controle judicial verifica a conformidade com o direito. Substituir a escolha legítima do administrador violaria a separação dos Poderes.
+
+- [ ] `da-controle p6-7` (controle-judicial): Um prefeito escolheu, entre duas opções legais e razoáveis, construir uma praça em vez de uma quadra. Um morador pede na Justiça que se troque a escolha. O pedido:
+  - Resposta: Não deve ser acolhido: o controle judicial não substitui escolha legítima de mérito
+  - Explicação: Sem ilegalidade, desvio de finalidade ou falta de razoabilidade, o mérito é do administrador.
+
+- [ ] `da-controle p6-8` (mandado-seguranca): Pela Lei 12.016, o direito de impetrar mandado de segurança se extingue em cento e vinte dias, contados da ciência do ato impugnado.
+  - Resposta: Certo
+  - Explicação: É o prazo decadencial do art. 23 da Lei 12.016/2009. Passado o prazo, resta a via ordinária.
+
+- [ ] `da-controle p6-9` (controle-judicial): O controle judicial alcança o ato discricionário quando há desvio de finalidade ou falta de razoabilidade.
+  - Resposta: Certo
+  - Explicação: Discricionariedade não é arbítrio. Desvio de finalidade, motivos falsos e desproporção são vícios de legalidade em sentido amplo.
+
+### Farol
+
+- [ ] `da-controle farol-6` (controle-judicial): Em respeito à separação dos Poderes, o Poder Judiciário não pode anular ato administrativo discricionário.
+  - Resposta: Errado
+  - Explicação: O ato discricionário também se sujeita ao controle de legalidade, inclusive de motivos, finalidade e razoabilidade.
+
+### Jurisprudência
+
+- [ ] `da-controle p2-2` (sumula-473): Pela Súmula 473 do STF, a Administração pode anular seus atos ilegais e revogar os inconvenientes, ressalvada a apreciação judicial.
+  - Resposta: Certo
+  - Explicação: A Súmula 473 resume a autotutela: anulação por ilegalidade, revogação por conveniência, respeitados os direitos adquiridos.
+
+- [ ] `da-controle p2-9` (sumula-346): Pela Súmula 346 do STF, a Administração Pública pode declarar a nulidade dos seus próprios atos.
+  - Resposta: Certo
+  - Explicação: A Súmula 346 é a origem da autotutela; a Súmula 473 a completou, com a revogação e a ressalva da via judicial.
+
+- [ ] `da-controle p4-5` (sv-3): Pela Súmula Vinculante 3, o TCU assegura contraditório e ampla defesa quando a decisão puder anular ato que beneficie o interessado, exceto na apreciação inicial de aposentadoria, reforma e pensão.
+  - Resposta: Certo
+  - Explicação: A SV 3 exige contraditório quando o Tribunal pode desfazer ato favorável, mas dispensa no registro inicial da aposentadoria, ato complexo.
+
+- [ ] `da-controle farol-1` (sumula-473): Pela Súmula 473 do STF, a anulação de ato ilegal pela Administração depende de autorização judicial.
+  - Resposta: Errado
+  - Explicação: A autotutela dispensa o Judiciário: a Administração anula seus atos ilegais por conta própria, ressalvada a apreciação judicial depois.
+
+- [ ] `da-controle farol-9` (sv-3): Pela Súmula Vinculante 3, o TCU deve garantir contraditório antes de negar registro à aposentadoria, mesmo na apreciação inicial.
+  - Resposta: Errado
+  - Explicação: A SV 3 excetua justamente a apreciação da legalidade do ato inicial de aposentadoria, reforma e pensão.
+
 ## Organização administrativa (`da-organizacao`)
 
 ### Parte 1: Centralização, descentralização e desconcentração
