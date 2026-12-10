@@ -42,9 +42,9 @@ function resposta(q: Questao): string {
 }
 
 const linhas: string[] = [
-  '# Questões de doutrina para revisar',
+  '# Questões de doutrina e jurisprudência para revisar',
   '',
-  'Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questões têm na base uma chave `doutrina:<tema>` ou `jurisprudencia:<tema>` e não passam pela conferência contra a letra da lei (desenho em `docs/superpowers/specs/2026-12-10-atos-administrativos-design.md`). Cada uma precisa da conferência do fundador antes de o módulo sair de "em revisão".',
+  'Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questões têm na base uma chave `doutrina:<tema>` ou `jurisprudencia:<tema>` e não passam pela conferência contra a letra da lei (cada módulo tem seu desenho em `docs/superpowers/specs/`; a regra das duas camadas vem de `2026-12-10-atos-administrativos-design.md`). Cada uma precisa da conferência do fundador antes de o módulo sair de "em revisão".',
 ];
 
 let total = 0;

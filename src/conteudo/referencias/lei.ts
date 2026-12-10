@@ -1,6 +1,6 @@
 /**
  * Funções para ler a lei do jeito que a API do Senado (normas.leg.br) a entrega.
- * Usadas pelo script `scripts/extrair-constituicao.ts` e pela conferência das questões.
+ * Usadas pelo script `scripts/extrair-constituicao.mts` e pela conferência das questões.
  * Só sintaxe que o Node consegue apagar (sem enum, sem namespace): o script roda direto no Node.
  */
 
