@@ -1,4 +1,5 @@
 import { carregarRascunho } from './rascunho';
+import moduloAtosRascunho from './rascunhos/da-atos.json';
 import moduloImprobidadeRascunho from './rascunhos/da-improbidade.json';
 import moduloLei8112Rascunho from './rascunhos/da-lei-8112.json';
 import moduloLicitacoesRascunho from './rascunhos/da-licitacoes.json';
@@ -15,4 +16,11 @@ export const moduloImprobidade = carregarRascunho(moduloImprobidadeRascunho);
 
 export const moduloLicitacoes = carregarRascunho(moduloLicitacoesRascunho);
 
-export const trilhaDeAdministrativo: readonly Modulo[] = [moduloLei8112, moduloImprobidade, moduloLicitacoes];
+export const moduloAtos = carregarRascunho(moduloAtosRascunho);
+
+export const trilhaDeAdministrativo: readonly Modulo[] = [
+  moduloLei8112,
+  moduloImprobidade,
+  moduloLicitacoes,
+  moduloAtos,
+];

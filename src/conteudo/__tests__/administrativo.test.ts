@@ -7,6 +7,7 @@ import constituicao from '../referencias/constituicao.json';
 import lei14133 from '../referencias/lei-14133.json';
 import lei8112 from '../referencias/lei-8112.json';
 import lei8429 from '../referencias/lei-8429.json';
+import lei9784 from '../referencias/lei-9784.json';
 
 /**
  * Cada questão de Direito Administrativo (rascunhos da-*) conferida contra o texto oficial das leis
@@ -14,7 +15,13 @@ import lei8429 from '../referencias/lei-8429.json';
  */
 const pasta = path.join(__dirname, '..', 'rascunhos');
 const arquivos = readdirSync(pasta).filter((a) => /^da-.*\.json$/.test(a));
-const referencias = { cf: constituicao, '8112': lei8112, '8429': lei8429, '14133': lei14133 } as Referencias;
+const referencias = {
+  cf: constituicao,
+  '8112': lei8112,
+  '8429': lei8429,
+  '14133': lei14133,
+  '9784': lei9784,
+} as Referencias;
 
 type Questao = Record<string, unknown>;
 type Rascunho = { id: string; partes: { questoes: Questao[] }[]; farol: Questao[] };
@@ -44,7 +51,9 @@ describe('rascunhos de Direito Administrativo', () => {
 
   it.each(arquivos)('%s: toda chave da base diz de que lei é', (arquivo) => {
     const semPrefixo = todas(ler(arquivo)).flatMap(([onde, q]) =>
-      ((q.base as string[]) ?? []).filter((b) => !/^(cf|8112|8429|14133):/.test(b)).map((b) => `${onde}: ${b}`),
+      ((q.base as string[]) ?? [])
+        .filter((b) => !/^(cf|8112|8429|14133|9784|doutrina):/.test(b))
+        .map((b) => `${onde}: ${b}`),
     );
     expect(semPrefixo).toEqual([]);
   });
@@ -73,6 +82,15 @@ describe('rascunhos de Direito Administrativo', () => {
       .filter(([, q]) => !(q.base as string[]).every((b) => b.startsWith('cf:')))
       .map(([onde, q]) => `${onde}: ${String(q.enunciado)}`);
     expect(erradas).toEqual([]);
+  });
+
+  it.each(arquivos)('%s: toda questão de doutrina está na lista do fundador (doc 21)', (arquivo) => {
+    const lista = readFileSync(path.join(__dirname, '..', '..', '..', 'docs', '21-doutrina-para-revisar.md'), 'utf8');
+    const fora = todas(ler(arquivo))
+      .filter(([, q]) => (q.base as string[]).some((b) => b.startsWith('doutrina:')))
+      .filter(([onde]) => !lista.includes(`\`${onde}\``))
+      .map(([onde]) => onde);
+    expect(fora).toEqual([]);
   });
 
   it.each(arquivos)('%s: passa no validador dos módulos', (arquivo) => {

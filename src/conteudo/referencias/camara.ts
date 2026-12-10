@@ -5,7 +5,7 @@
  */
 import type { Dispositivo, Situacao } from './lei';
 
-export type LeiDaCamara = '8112' | '8429' | '14133';
+export type LeiDaCamara = '8112' | '8429' | '14133' | '9784';
 
 /**
  * Decisões do STF que a página da Câmara não anota. Forçam `decisaoJudicial`: o dispositivo não
@@ -26,6 +26,7 @@ export const DECISOES_CONHECIDAS: Record<LeiDaCamara, Record<string, string>> = 
     'art23C.caput': 'ADI 7236 (liminar de 27/12/2022): conferir com o fundador',
   },
   '14133': {},
+  '9784': {},
 };
 
 const ENTIDADES: Record<string, string> = { nbsp: ' ', amp: '&', quot: '"', lt: '<', gt: '>', ordm: 'º', sect: '§' };

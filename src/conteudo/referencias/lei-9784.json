@@ -1,0 +1,123 @@
+{
+  "fonte": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html",
+  "extraidoEm": "2026-12-10",
+  "atualizadoAte": "Lei nº 11.417, de 19/12/2006",
+  "dispositivos": {
+    "art2.caput": {
+      "texto": "A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.",
+      "situacao": "vigente"
+    },
+    "art2.pu.VII": {
+      "texto": "indicação dos pressupostos de fato e de direito que determinarem a decisão;",
+      "situacao": "vigente"
+    },
+    "art11.caput": {
+      "texto": "A competência é irrenunciável e se exerce pelos órgãos administrativos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos.",
+      "situacao": "vigente"
+    },
+    "art12.caput": {
+      "texto": "Um órgão administrativo e seu titular poderão, se não houver impedimento legal, delegar parte da sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente, em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial.",
+      "situacao": "vigente"
+    },
+    "art13.caput": {
+      "texto": "Não podem ser objeto de delegação:",
+      "situacao": "vigente"
+    },
+    "art13.I": {
+      "texto": "a edição de atos de caráter normativo;",
+      "situacao": "vigente"
+    },
+    "art13.II": {
+      "texto": "a decisão de recursos administrativos;",
+      "situacao": "vigente"
+    },
+    "art13.III": {
+      "texto": "as matérias de competência exclusiva do órgão ou autoridade.",
+      "situacao": "vigente"
+    },
+    "art14.caput": {
+      "texto": "O ato de delegação e sua revogação deverão ser publicados no meio oficial.",
+      "situacao": "vigente"
+    },
+    "art14.p1": {
+      "texto": "O ato de delegação especificará as matérias e poderes transferidos, os limites da atuação do delegado, a duração e os objetivos da delegação e o recurso cabível, podendo conter ressalva de exercício da atribuição delegada.",
+      "situacao": "vigente"
+    },
+    "art14.p2": {
+      "texto": "O ato de delegação é revogável a qualquer tempo pela autoridade delegante.",
+      "situacao": "vigente"
+    },
+    "art14.p3": {
+      "texto": "As decisões adotadas por delegação devem mencionar explicitamente esta qualidade e considerar-se-ão editadas pelo delegado.",
+      "situacao": "vigente"
+    },
+    "art15.caput": {
+      "texto": "Será permitida, em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior.",
+      "situacao": "vigente"
+    },
+    "art17.caput": {
+      "texto": "Inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante a autoridade de menor grau hierárquico para decidir.",
+      "situacao": "vigente"
+    },
+    "art50.caput": {
+      "texto": "Os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando:",
+      "situacao": "vigente"
+    },
+    "art50.I": {
+      "texto": "neguem, limitem ou afetem direitos ou interesses;",
+      "situacao": "vigente"
+    },
+    "art50.II": {
+      "texto": "imponham ou agravem deveres, encargos ou sanções;",
+      "situacao": "vigente"
+    },
+    "art50.III": {
+      "texto": "decidam processos administrativos de concurso ou seleção pública;",
+      "situacao": "vigente"
+    },
+    "art50.IV": {
+      "texto": "dispensem ou declarem a inexigibilidade de processo licitatório;",
+      "situacao": "vigente"
+    },
+    "art50.p1": {
+      "texto": "A motivação deve ser explícita, clara e congruente, podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, neste caso, serão parte integrante do ato.",
+      "situacao": "vigente"
+    },
+    "art50.V": {
+      "texto": "decidam recursos administrativos;",
+      "situacao": "vigente"
+    },
+    "art50.VI": {
+      "texto": "decorram de reexame de ofício;",
+      "situacao": "vigente"
+    },
+    "art50.VII": {
+      "texto": "deixem de aplicar jurisprudência firmada sobre a questão ou discrepem de pareceres, laudos, propostas e relatórios oficiais;",
+      "situacao": "vigente"
+    },
+    "art50.VIII": {
+      "texto": "importem anulação, revogação, suspensão ou convalidação de ato administrativo.",
+      "situacao": "vigente"
+    },
+    "art53.caput": {
+      "texto": "A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+      "situacao": "vigente"
+    },
+    "art54.caput": {
+      "texto": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+      "situacao": "vigente"
+    },
+    "art54.p1": {
+      "texto": "No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento.",
+      "situacao": "vigente"
+    },
+    "art54.p2": {
+      "texto": "Considera-se exercício do direito de anular qualquer medida de autoridade administrativa que importe impugnação à validade do ato.",
+      "situacao": "vigente"
+    },
+    "art55.caput": {
+      "texto": "Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração.",
+      "situacao": "vigente"
+    }
+  }
+}

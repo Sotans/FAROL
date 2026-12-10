@@ -112,6 +112,12 @@ describe('lerDispositivo', () => {
       situacao: 'vigente',
     });
   });
+  it('Lei 9.784: dispositivo sem nota fica vigente', () => {
+    expect(lerDispositivo('9784', 'art54.caput', 'O direito da Administração de anular decai em cinco anos.')).toEqual({
+      texto: 'O direito da Administração de anular decai em cinco anos.',
+      situacao: 'vigente',
+    });
+  });
   it('sem decisão e sem nota, vigente e sem notas no texto', () => {
     expect(lerDispositivo('8112', 'art132.IV', 'improbidade administrativa;')).toEqual({
       texto: 'improbidade administrativa;',
