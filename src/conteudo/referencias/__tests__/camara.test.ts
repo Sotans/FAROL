@@ -47,6 +47,18 @@ describe('dispositivosDaPagina', () => {
     );
   });
 
+  it('alínea logo abaixo de parágrafo vira chave do parágrafo', () => {
+    const pagina = [
+      p('Art. 5º Para os fins desta lei:'),
+      p('§ 2º Considera-se, para os fins do parágrafo anterior:'),
+      p('a) primeira hipótese;'),
+      p('b) segunda hipótese.'),
+    ].join('');
+    const e = dispositivosDaPagina(pagina);
+    expect(textoSemNotas(e['art5.p2.a'])).toBe('primeira hipótese;');
+    expect(textoSemNotas(e['art5.p2.b'])).toBe('segunda hipótese.');
+  });
+
   it('artigo e parágrafo com letra viram chaves próprias', () => {
     expect(textoSemNotas(d['art17B.caput'])).toBe('O Ministério Público poderá celebrar acordo:');
     expect(textoSemNotas(d['art17B.p3'])).toBe('Para fins de apuração do valor do dano.');

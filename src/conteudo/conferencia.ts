@@ -1,7 +1,7 @@
 import type { Dispositivo } from './referencias/lei';
 
 type UmaReferencia = { dispositivos: Record<string, Dispositivo> };
-/** Referências por prefixo de lei: `cf`, `8112`, `8429`. */
+/** Referências por prefixo de lei: `cf`, `8112`, `8429`, `14133`, `9784`, `5172` e `dl200`. */
 export type Referencias = Record<string, UmaReferencia>;
 
 function ehUmaSo(ref: UmaReferencia | Referencias): ref is UmaReferencia {
@@ -23,12 +23,6 @@ function acharDispositivo(
   const lei = ref[prefixo];
   return lei ? lei.dispositivos[resto] : 'leiDesconhecida';
 }
-
-/**
- * Confere uma questão de Direito contra o texto oficial da lei guardado no repositório
- * (docs/superpowers/specs/2026-12-09-constitucional-design.md, seção 5.3).
- * Recebe a questão como está no rascunho em JSON, com `base` e, se for o caso, `literal`.
- */
 
 /** Minúsculas, aspas retas, "§1º" como "§ 1º", espaços simples e sem pontuação no fim. */
 export function normalizar(texto: string): string {
@@ -55,6 +49,11 @@ function textoDe(valor: unknown): string {
 /** Marcas da base que não apontam para texto de lei: `doutrina:<tema>` e `jurisprudencia:<tema>`. */
 const MARCAS_SEM_LEI = ['doutrina', 'jurisprudencia'];
 
+/**
+ * Confere uma questão de Direito contra o texto oficial da lei guardado no repositório
+ * (docs/superpowers/specs/2026-12-09-constitucional-design.md, seção 5.3).
+ * Recebe a questão como está no rascunho em JSON, com `base` e, se for o caso, `literal`.
+ */
 export function conferirQuestao(q: Record<string, unknown>, ref: UmaReferencia | Referencias, onde: string): string[] {
   const problemas: string[] = [];
   const diga = (msg: string) => problemas.push(`${onde}: ${msg}`);
