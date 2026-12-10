@@ -3,6 +3,7 @@ import path from 'path';
 
 import { conferirQuestao, type Referencias } from '../conferencia';
 import { carregarRascunho } from '../rascunho';
+import { ensina } from '../testes/ensina';
 import constituicao from '../referencias/constituicao.json';
 import lei14133 from '../referencias/lei-14133.json';
 import lei5172 from '../referencias/lei-5172.json';
@@ -68,17 +69,26 @@ describe('rascunhos de Direito Administrativo', () => {
   it.each(arquivos)('%s: não ensina que o Judiciário revoga ato administrativo', (arquivo) => {
     const juizRevoga = /(judiciário|juiz)[^.]*revog/i;
     const erradas = todas(ler(arquivo))
-      .filter(([, q]) => !(q.tipo === 'certoErrado' && q.certo === false))
-      .filter(([, q]) => textos(q).some((t) => juizRevoga.test(t)))
+      .filter(([, q]) => ensina(q, juizRevoga))
       .map(([onde]) => onde);
     expect(erradas).toEqual([]);
   });
 
+  it.each(arquivos)(
+    '%s: não ensina que o Tribunal de Contas julga as contas do Presidente (CF, art. 71, I)',
+    (arquivo) => {
+      const tcJulgaPresidente = /(Tribunal de Contas|TCU)[^.]*\bjulga[^.]*contas[^.]*Presidente/i;
+      const erradas = todas(ler(arquivo))
+        .filter(([, q]) => ensina(q, tcJulgaPresidente))
+        .map(([onde]) => onde);
+      expect(erradas).toEqual([]);
+    },
+  );
+
   it.each(arquivos)('%s: não ensina risco integral como regra geral', (arquivo) => {
     const riscoIntegralRegra = /risco integral[^.]*regra geral|regra geral[^.]*risco integral/i;
     const erradas = todas(ler(arquivo))
-      .filter(([, q]) => !(q.tipo === 'certoErrado' && q.certo === false))
-      .filter(([, q]) => textos(q).some((t) => riscoIntegralRegra.test(t)))
+      .filter(([, q]) => ensina(q, riscoIntegralRegra))
       .map(([onde]) => onde);
     expect(erradas).toEqual([]);
   });
@@ -86,8 +96,7 @@ describe('rascunhos de Direito Administrativo', () => {
   it.each(arquivos)('%s: não ensina que estatal é criada por lei (CF, art. 37, XIX: a lei autoriza)', (arquivo) => {
     const criadaPorLei = /(empresas? públicas?|economia mista)[^.]*criad[ao]s? por lei/i;
     const erradas = todas(ler(arquivo))
-      .filter(([, q]) => !(q.tipo === 'certoErrado' && q.certo === false))
-      .filter(([, q]) => textos(q).some((t) => criadaPorLei.test(t)))
+      .filter(([, q]) => ensina(q, criadaPorLei))
       .map(([onde]) => onde);
     expect(erradas).toEqual([]);
   });
