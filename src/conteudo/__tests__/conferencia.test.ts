@@ -247,3 +247,41 @@ describe('conferirQuestao: questões de doutrina', () => {
     expect(conferirQuestao(q, refs, 'q')).toEqual([expect.stringContaining('doutrina sem tema')]);
   });
 });
+
+describe('conferirQuestao: questões de jurisprudência', () => {
+  const refs = { cf: ref };
+
+  it('chave jurisprudencia:<tema> é aceita sem texto de lei', () => {
+    const q = {
+      tipo: 'certoErrado',
+      base: ['jurisprudencia:tema-532'],
+      afirmacao: 'O poder de polícia pode ser delegado a empresa estatal em certas condições.',
+    };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([]);
+  });
+
+  it('jurisprudencia: sem tema é problema', () => {
+    const q = { tipo: 'certoErrado', base: ['jurisprudencia:'] };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([expect.stringContaining('jurisprudencia sem tema')]);
+  });
+
+  it('lacuna com base só de jurisprudência não reproduz lei nenhuma', () => {
+    const q = {
+      tipo: 'lacunaLei',
+      base: ['jurisprudencia:tema-532'],
+      texto: 'A delegação é ___.',
+      opcoes: ['possível', 'vedada'],
+      correta: 0,
+    };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([expect.stringContaining('não reproduz a lei')]);
+  });
+
+  it('questão só de jurisprudência não pode citar trecho entre aspas', () => {
+    const q = {
+      tipo: 'certoErrado',
+      base: ['jurisprudencia:tema-532'],
+      explicacao: 'O STF disse "é constitucional a delegação do poder de polícia".',
+    };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([expect.stringContaining('não está na lei')]);
+  });
+});

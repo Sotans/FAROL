@@ -1,6 +1,6 @@
 # Questões de doutrina para revisar
 
-Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questões têm na base uma chave `doutrina:<tema>` e não passam pela conferência contra a letra da lei (desenho em `docs/superpowers/specs/2026-12-10-atos-administrativos-design.md`). Cada uma precisa da conferência do fundador antes de o módulo sair de "em revisão".
+Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questões têm na base uma chave `doutrina:<tema>` ou `jurisprudencia:<tema>` e não passam pela conferência contra a letra da lei (desenho em `docs/superpowers/specs/2026-12-10-atos-administrativos-design.md`). Cada uma precisa da conferência do fundador antes de o módulo sair de "em revisão".
 
 ## Atos administrativos (`da-atos`)
 
@@ -183,3 +183,185 @@ Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questõ
 - [ ] `da-atos farol-11` (especies): Qual destes é ato enunciativo?
   - Resposta: Atestado
   - Explicação: Atos enunciativos certificam ou atestam um fato ou dão uma opinião: certidão, atestado e parecer.
+
+## Poderes administrativos (`da-poderes`)
+
+### Parte 1: Vinculado, discricionário e abuso de poder
+
+- [ ] `da-poderes p1-1` (vinculado-discricionario): Ato vinculado ou discricionário? Arraste.
+  - Resposta: Aposentar compulsoriamente o servidor que atingiu a idade-limite → Vinculado; Dar licença para construir a quem cumpre todas as exigências → Vinculado; Autorizar o uso de uma praça para uma feira → Discricionário; Nomear alguém para cargo em comissão → Discricionário
+  - Explicação: No ato vinculado, a lei fixa tudo e não há escolha. No discricionário, a lei deixa ao administrador avaliar conveniência e oportunidade.
+
+- [ ] `da-poderes p1-2` (discricionario): No ato discricionário, a margem de escolha do administrador está em:
+  - Resposta: Conveniência e oportunidade, dentro dos limites da lei
+  - Explicação: Discricionariedade é liberdade de escolha dentro da lei: o administrador avalia conveniência e oportunidade, mas nunca sai dos limites legais.
+
+- [ ] `da-poderes p1-3` (discricionario): Discricionariedade e arbitrariedade são a mesma coisa: o administrador pode sair da lei se o interesse público pedir.
+  - Resposta: Errado
+  - Explicação: Discricionariedade é liberdade dentro da lei. Agir fora da lei é arbitrariedade, e o ato é ilegal.
+
+- [ ] `da-poderes p1-4` (controle-judicial): O Judiciário pode anular ato discricionário ilegal, mas não pode trocar a escolha de mérito do administrador pela sua.
+  - Resposta: Certo
+  - Explicação: O Judiciário controla a legalidade, inclusive razoabilidade e proporcionalidade, mas não substitui o juízo de conveniência e oportunidade.
+
+- [ ] `da-poderes p1-5` (abuso-de-poder): Um chefe remove um servidor para uma cidade distante como castigo por uma crítica feita em reunião. Que vício há na remoção?
+  - Resposta: Desvio de finalidade: a remoção foi usada como punição
+  - Explicação: A remoção serve ao interesse do serviço, não para punir. Usar um ato para fim diferente do previsto em lei é desvio de finalidade.
+
+- [ ] `da-poderes p1-6` (abuso-de-poder): O abuso de poder pode acontecer:
+  - Resposta: Por ação ou por omissão
+  - Explicação: O abuso pode ser comissivo ou omissivo: quem tinha o dever de agir e não age também abusa do poder.
+
+- [ ] `da-poderes p1-8` (poder-dever): Para a doutrina, os poderes administrativos são poderes-deveres: a autoridade não pode deixar de usá-los quando a lei exige.
+  - Resposta: Certo
+  - Explicação: O poder é dado para atender ao interesse público. Por isso é irrenunciável e o seu exercício é obrigatório quando a situação o exige.
+
+### Parte 2: Hierárquico
+
+- [ ] `da-poderes p2-1` (hierarquico): O poder hierárquico permite à autoridade superior:
+  - Resposta: Dar ordens, fiscalizar, rever atos, delegar e avocar competências dos subordinados
+  - Explicação: O poder hierárquico organiza a estrutura interna: distribui funções, dá ordens, fiscaliza, revê atos, delega e avoca.
+
+- [ ] `da-poderes p2-2` (hierarquico): Não há hierarquia entre a União e uma autarquia federal: entre elas há controle finalístico, não subordinação.
+  - Resposta: Certo
+  - Explicação: Hierarquia existe dentro da mesma pessoa jurídica. Entre o ente político e a autarquia há vinculação e controle (tutela), não hierarquia.
+
+### Parte 3: Disciplinar
+
+- [ ] `da-poderes p3-1` (disciplinar): O poder disciplinar alcança servidores e também particulares com vínculo especial com a Administração, como empresas contratadas.
+  - Resposta: Certo
+  - Explicação: O poder disciplinar alcança quem tem vínculo específico com a Administração. Particular sem vínculo responde ao poder de polícia.
+
+- [ ] `da-poderes p3-2` (disciplinar, policia): A vigilância sanitária multa um restaurante. A prefeitura multa a empresa que ela contratou e que atrasou a obra. Que poderes fundamentam as duas multas, nesta ordem?
+  - Resposta: Poder de polícia e poder disciplinar
+  - Explicação: O restaurante não tem vínculo com a Administração: é poder de polícia. A contratada tem vínculo especial, e a sanção vem do poder disciplinar.
+
+- [ ] `da-poderes p3-6` (disciplinar): A punição disciplinar impede que o servidor seja processado criminalmente pelo mesmo fato.
+  - Resposta: Errado
+  - Explicação: As esferas administrativa, civil e penal são, em regra, independentes. A mesma conduta pode gerar sanção nas três.
+
+- [ ] `da-poderes p3-7` (disciplinar): A doutrina reconhece certa discricionariedade na escolha e na gradação da pena, mas o dever de apurar a falta é vinculado.
+  - Resposta: Certo
+  - Explicação: A autoridade não escolhe se apura: é obrigada. Na dosimetria, considera a gravidade, os danos e os antecedentes, dentro do que a lei permite.
+
+- [ ] `da-poderes p3-9` (disciplinar, hierarquico): O poder disciplinar se relaciona com o hierárquico, mas não se confunde com ele: alcança também quem não é subordinado, como contratados.
+  - Resposta: Certo
+  - Explicação: Para os servidores, o poder disciplinar decorre da hierarquia. Mas ele vai além dela, pois alcança particulares com vínculo especial.
+
+### Parte 4: Regulamentar
+
+- [ ] `da-poderes p4-2` (regulamentar): O decreto regulamentar pode criar obrigações que a lei não prevê, desde que seja para executar a lei.
+  - Resposta: Errado
+  - Explicação: O regulamento de execução detalha a lei, mas não inova: não cria direitos nem obrigações que ela não prevê.
+
+- [ ] `da-poderes p4-7` (regulamentar): Uma lei cria um benefício e manda o Executivo regulamentá-lo. O decreto detalha o pedido e acrescenta um limite de idade que a lei não prevê. O decreto é:
+  - Resposta: Ilegal na parte do limite de idade, porque inova na ordem jurídica
+  - Explicação: O regulamento não pode criar requisito que a lei não criou. Nessa parte, o decreto extrapola o poder regulamentar e é ilegal.
+
+- [ ] `da-poderes p4-8` (decreto-autonomo): Para a maioria da doutrina, depois da EC 32/2001, o decreto autônomo no Brasil:
+  - Resposta: Existe só nas hipóteses do art. 84, VI, da Constituição
+  - Explicação: A EC 32/2001 deu ao art. 84, VI, a redação atual. A maioria da doutrina vê ali os únicos casos de decreto autônomo, que retira força da Constituição.
+
+- [ ] `da-poderes p4-9` (regulamentar): Agências reguladoras exercem poder normativo técnico, mas suas normas ficam abaixo da lei e não podem contrariá-la.
+  - Resposta: Certo
+  - Explicação: As agências editam normas técnicas no setor que regulam, nos limites da lei que as criou. Não podem contrariar a lei nem inovar fora dela.
+
+### Parte 5: Poder de polícia: conceito e atributos
+
+- [ ] `da-poderes p5-3` (atributos-policia): É atributo do poder de polícia? Arraste.
+  - Resposta: Discricionariedade → É atributo; Autoexecutoriedade → É atributo; Coercibilidade → É atributo; Hierarquia → Não é; Gratuidade → Não é
+  - Explicação: Os atributos clássicos são discricionariedade, autoexecutoriedade e coercibilidade. Hierarquia é outro poder; e a polícia pode ser cobrada por taxa.
+
+- [ ] `da-poderes p5-4` (atributos-policia): Fiscais da prefeitura interditam na hora um prédio com risco de desabar, sem esperar ordem judicial. Que atributo do poder de polícia aparece aí?
+  - Resposta: Autoexecutoriedade
+  - Explicação: Autoexecutoriedade permite à Administração executar suas decisões por meios próprios, sem o Judiciário, quando a lei autoriza ou há urgência.
+
+- [ ] `da-poderes p5-5` (atributos-policia): Todo ato de polícia é autoexecutório: se a multa não for paga, a Administração pode tomar o dinheiro à força, sem o Judiciário.
+  - Resposta: Errado
+  - Explicação: A multa não é autoexecutória. Se o particular não paga, a cobrança forçada depende de execução fiscal no Judiciário.
+
+- [ ] `da-poderes p5-6` (policia-administrativa): Qual é a diferença entre polícia administrativa e polícia judiciária?
+  - Resposta: A administrativa recai sobre bens, direitos e atividades; a judiciária prepara a repressão penal de pessoas
+  - Explicação: A polícia administrativa age sobre bens, direitos e atividades, sob o Direito Administrativo. A judiciária apura infrações penais para a Justiça.
+
+- [ ] `da-poderes p5-8` (policia-sentido): Em sentido amplo, o poder de polícia inclui as leis que limitam direitos; em sentido estrito, só a atividade da Administração.
+  - Resposta: Certo
+  - Explicação: Em sentido amplo, abrange a atividade do Legislativo e do Executivo. Em sentido estrito, só os atos da Administração, como licenças, fiscalizações e multas.
+
+- [ ] `da-poderes p5-9` (atributos-policia): No poder de polícia, licença e autorização diferem porque:
+  - Resposta: A licença é vinculada; a autorização é discricionária e precária
+  - Explicação: Cumpridos os requisitos, a licença tem de ser dada: é vinculada. A autorização depende de conveniência e pode ser revogada a qualquer tempo.
+
+### Parte 6: Poder de polícia: ciclo e delegação
+
+- [ ] `da-poderes p6-1` (ciclo-de-policia): Segundo a doutrina majoritária, quais são as fases do ciclo de polícia?
+  - Resposta: Ordem, consentimento, fiscalização e sanção
+  - Explicação: O ciclo de polícia tem quatro fases: ordem (a norma), consentimento (licença ou autorização), fiscalização e sanção.
+
+- [ ] `da-poderes p6-2` (ciclo-de-policia): Uma lei municipal proíbe som alto depois das 22h. Em que fase do ciclo de polícia ela está?
+  - Resposta: Ordem de polícia
+  - Explicação: A ordem de polícia é a norma que limita a atividade. Ela vem da lei e é o ponto de partida do ciclo.
+
+- [ ] `da-poderes p6-3` (ciclo-de-policia): Toda atuação de polícia passa, necessariamente, pelas quatro fases do ciclo.
+  - Resposta: Errado
+  - Explicação: Ordem e fiscalização estão sempre presentes. Consentimento e sanção nem sempre: há atividades que dispensam licença, e nem toda fiscalização acha infração.
+
+- [ ] `da-poderes p6-7` (delegacao-policia): Particular sem vínculo com a Administração pode fazer atos materiais de apoio à polícia, como operar radares, sem praticar o ato de polícia.
+  - Resposta: Certo
+  - Explicação: A doutrina admite que particular execute atos materiais preparatórios ou posteriores, como operar radares. Decidir e punir continuam com o Estado.
+
+- [ ] `da-poderes p6-9` (policia-autarquia): Autarquia pode exercer poder de polícia, porque é pessoa jurídica de direito público.
+  - Resposta: Certo
+  - Explicação: Autarquias, como agências reguladoras e conselhos de fiscalização profissional, são de direito público e podem exercer poder de polícia.
+
+### Farol
+
+- [ ] `da-poderes farol-1` (abuso-de-poder): Um secretário municipal, competente para multar, aplica multa a um vizinho com quem brigou, sem que houvesse infração. Que vício há?
+  - Resposta: Desvio de finalidade
+  - Explicação: O secretário tinha competência, mas usou o poder para fim pessoal. Isso é desvio de finalidade, espécie de abuso de poder.
+
+- [ ] `da-poderes farol-3` (hierarquico): Sobre a revisão hierárquica, é correto afirmar:
+  - Resposta: O superior pode anular atos ilegais e revogar atos inconvenientes do subordinado, nos limites da lei
+  - Explicação: Rever atos do subordinado é próprio da hierarquia. Ela não alcança autarquias, que são pessoas jurídicas distintas e só sofrem controle finalístico.
+
+- [ ] `da-poderes farol-4` (disciplinar, policia): Um servidor municipal, de folga, estaciona em local proibido e é multado pela prefeitura onde ele mesmo trabalha. Que poder fundamenta a multa?
+  - Resposta: Poder de polícia: ele foi multado como qualquer cidadão
+  - Explicação: A infração não tem relação com o cargo. Ele foi multado como particular, pelo poder de polícia, não pelo disciplinar.
+
+- [ ] `da-poderes farol-8` (atributos-policia): Um fiscal multa um comerciante e, como ele não paga, manda a guarda municipal retirar o dinheiro do caixa da loja. A conduta é:
+  - Resposta: Ilegal: a multa não é autoexecutória e a cobrança forçada depende de execução fiscal
+  - Explicação: A multa é imposta pela Administração, mas não se cobra à força por meios próprios. A cobrança forçada exige execução fiscal.
+
+- [ ] `da-poderes farol-9` (disciplinar): A autoridade que deixa de apurar falta de subordinado de que teve ciência pode ser responsabilizada, porque o poder disciplinar é poder-dever.
+  - Resposta: Certo
+  - Explicação: O art. 143 da Lei 8.112 obriga a apuração imediata. Omitir-se pode configurar infração administrativa e até condescendência criminosa.
+
+- [ ] `da-poderes farol-10` (vinculado-discricionario): Ato vinculado pode ser revogado por conveniência e oportunidade.
+  - Resposta: Errado
+  - Explicação: Revogação recai sobre atos discricionários. Ato vinculado, como a licença, não se revoga por conveniência; pode ser anulado ou cassado.
+
+- [ ] `da-poderes farol-11` (ciclo-de-policia): Na fase de consentimento, a licença é ato vinculado e a autorização é ato discricionário.
+  - Resposta: Certo
+  - Explicação: O consentimento de polícia se dá por licença, vinculada, ou por autorização, discricionária e precária.
+
+### Jurisprudência
+
+- [ ] `da-poderes p6-4` (tema-532): Para o STF, a lei pode delegar poder de polícia a estatal de direito privado que presta só serviço público próprio do Estado, sem concorrência.
+  - Resposta: Certo
+  - Explicação: É a tese do Tema 532: a delegação, por lei, a estatal de capital majoritariamente público, que presta serviço próprio do Estado em regime não concorrencial.
+
+- [ ] `da-poderes p6-5` (tema-532): Uma lei municipal delega à empresa pública de trânsito, de capital majoritariamente público e sem concorrência, a aplicação de multas. Pela tese do STF no Tema 532, a delegação é:
+  - Resposta: Constitucional, pois a estatal presta serviço próprio do Estado em regime não concorrencial
+  - Explicação: O STF admite delegar a sanção de polícia a estatal de direito privado da Administração indireta, por lei, se cumpridas as condições do Tema 532.
+
+- [ ] `da-poderes p6-6` (tema-532, ciclo-de-policia): Pela tese do STF no Tema 532, a fase pode ser delegada à estatal? Arraste.
+  - Resposta: Consentimento → Pode delegar; Fiscalização → Pode delegar; Sanção → Pode delegar; Ordem de polícia → Não pode delegar
+  - Explicação: O STF admitiu delegar consentimento, fiscalização e sanção. A ordem de polícia, que é a própria criação da norma, fica com o legislador.
+
+- [ ] `da-poderes p6-8` (tema-532): Pela tese do Tema 532, a lei pode dar a uma concessionária privada de rodovia o poder de multar motoristas.
+  - Resposta: Errado
+  - Explicação: A tese exige pessoa jurídica de direito privado da Administração indireta, de capital majoritariamente público. Concessionária privada não é Administração.
+
+- [ ] `da-poderes farol-7` (tema-532): A tese do Tema 532 do STF exige que a delegação do poder de polícia à estatal seja feita por lei.
+  - Resposta: Certo
+  - Explicação: A tese admite a delegação por meio de lei. Contrato ou ato administrativo sozinho não basta.

@@ -5,7 +5,7 @@
  *   node scripts/extrair-lei.mts 8112 art13.p1 art132.IV
  *
  * A API do Senado só tem a ficha da 8.112 e da 8.429; por isso a fonte é a Câmara (doc 20).
- * A 14.133 e a 9.784 vêm da mesma fonte, para usar um leitor só.
+ * A 14.133, a 9.784 e o CTN (5.172) vêm da mesma fonte, para usar um leitor só.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
@@ -22,6 +22,7 @@ const PAGINAS: Record<LeiDaCamara, string> = {
   '8429': 'https://www2.camara.leg.br/legin/fed/lei/1992/lei-8429-2-junho-1992-357452-normaatualizada-pl.html',
   '14133': 'https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html',
   '9784': 'https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html',
+  '5172': 'https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5172-25-outubro-1966-358971-normaatualizada-pl.html',
 };
 
 /** Ordena por artigo (com a letra: 17, 17-A, 17-B, 18) e depois pelo resto da chave. */

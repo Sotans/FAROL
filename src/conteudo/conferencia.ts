@@ -52,6 +52,9 @@ function textoDe(valor: unknown): string {
   return '';
 }
 
+/** Marcas da base que não apontam para texto de lei: `doutrina:<tema>` e `jurisprudencia:<tema>`. */
+const MARCAS_SEM_LEI = ['doutrina', 'jurisprudencia'];
+
 export function conferirQuestao(q: Record<string, unknown>, ref: UmaReferencia | Referencias, onde: string): string[] {
   const problemas: string[] = [];
   const diga = (msg: string) => problemas.push(`${onde}: ${msg}`);
@@ -63,9 +66,11 @@ export function conferirQuestao(q: Record<string, unknown>, ref: UmaReferencia |
   }
   const leis: string[] = [];
   for (const chave of base) {
-    // Questão de doutrina: não há texto de lei para conferir. Vai para a lista do fundador (doc 21).
-    if (chave.startsWith('doutrina:')) {
-      if (!chave.slice('doutrina:'.length).trim()) diga(`a base cita ${chave}: doutrina sem tema`);
+    // Questão de doutrina ou de jurisprudência: não há texto de lei para conferir. Vai para a lista
+    // do fundador (doc 21).
+    const marca = MARCAS_SEM_LEI.find((m) => chave.startsWith(`${m}:`));
+    if (marca) {
+      if (!chave.slice(marca.length + 1).trim()) diga(`a base cita ${chave}: ${marca} sem tema`);
       continue;
     }
     const d = acharDispositivo(chave, ref);

@@ -5,7 +5,7 @@
  */
 import type { Dispositivo, Situacao } from './lei';
 
-export type LeiDaCamara = '8112' | '8429' | '14133' | '9784';
+export type LeiDaCamara = '8112' | '8429' | '14133' | '9784' | '5172';
 
 /**
  * Decisões do STF que a página da Câmara não anota. Forçam `decisaoJudicial`: o dispositivo não
@@ -27,6 +27,7 @@ export const DECISOES_CONHECIDAS: Record<LeiDaCamara, Record<string, string>> = 
   },
   '14133': {},
   '9784': {},
+  '5172': {},
 };
 
 const ENTIDADES: Record<string, string> = { nbsp: ' ', amp: '&', quot: '"', lt: '<', gt: '>', ordm: 'º', sect: '§' };
@@ -126,8 +127,9 @@ export function atualizadoAte(html: string): string {
   const texto = paragrafos(html).join(' ');
   let melhor = '';
   let data = '';
-  for (const m of texto.matchAll(/Lei nº ([\d.]+), de (\d{2})\/(\d{2})\/(\d{4})/g)) {
-    const chave = `${m[4]}${m[3]}${m[2]}`;
+  // Lei ordinária ou complementar; o CTN escreve a data com um algarismo ("4/9/2026", "1º/12/1967").
+  for (const m of texto.matchAll(/Lei (?:Complementar )?nº ([\d.]+), de (\d{1,2})º?\/(\d{1,2})\/(\d{4})/g)) {
+    const chave = `${m[4]}${m[3].padStart(2, '0')}${m[2].padStart(2, '0')}`;
     if (chave > data) {
       data = chave;
       melhor = m[0];
