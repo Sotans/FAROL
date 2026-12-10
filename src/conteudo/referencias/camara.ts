@@ -93,8 +93,8 @@ export function dispositivosDaPagina(html: string): Record<string, string> {
     } else if ((m = linha.match(INCISO))) {
       inciso = [artigo, paragrafo, m[1]].filter(Boolean).join('.');
       guardar(inciso, m[2]);
-    } else if ((m = linha.match(ALINEA)) && inciso) {
-      guardar(`${inciso}.${m[1]}`, m[2]);
+    } else if ((m = linha.match(ALINEA)) && (inciso || paragrafo)) {
+      guardar(`${inciso || `${artigo}.${paragrafo}`}.${m[1]}`, m[2]);
     }
   }
   return saida;

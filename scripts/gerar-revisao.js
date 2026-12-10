@@ -50,6 +50,25 @@ function questao(q, n) {
     o.push(`${cab} ${q.enunciado}`, '', `- Ordem certa: ${q.itens.map((t) => `"${t}"`).join(' → ')}`);
   else if (q.tipo === 'ligarPares')
     o.push(`${cab} ${q.enunciado}`, '', ...q.pares.map(([a, b]) => `- ${a} → **${b}**`));
+  else if (q.tipo === 'classificar')
+    o.push(`${cab} ${q.enunciado}`, '', ...q.itens.map((it) => `- ${it.texto} → **${q.colunas[it.coluna]}**`));
+  else if (q.tipo === 'certoErradoCorrige')
+    o.push(
+      `${cab} ${q.enunciado}`,
+      '',
+      q.trechos.map((t, i) => (i === q.errado ? `**[${t}]**` : `[${t}]`)).join(' '),
+      '',
+      `- Correção: **${q.correcoes[q.correcao]}**`,
+      `- Outras opções: ${q.correcoes.filter((_, i) => i !== q.correcao).join('; ')}`,
+    );
+  else if (q.tipo === 'lacunaLei' || q.tipo === 'casoConcreto')
+    o.push(
+      `${cab} ${q.enunciado}`,
+      '',
+      `> ${q.tipo === 'lacunaLei' ? q.texto : q.contexto}`,
+      '',
+      ...q.opcoes.map((t, i) => (i === q.correta ? `- **${t}** ✓` : `- ${t}`)),
+    );
   else o.push(`${cab} ${q.enunciado}`, '', ...q.opcoes.map((t, i) => (i === q.correta ? `- **${t}** ✓` : `- ${t}`)));
   o.push(`- Explicação: ${q.explicacao}`, `- Dica: ${q.dica}`);
   if (q.armadilha) o.push(`- Armadilha: ${q.armadilha}`);
