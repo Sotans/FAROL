@@ -203,3 +203,47 @@ describe('conferirQuestao: base com várias leis', () => {
     expect(conferirQuestao(q, refs, 'q')).toEqual([expect.stringContaining('não está na lei')]);
   });
 });
+
+describe('conferirQuestao: questões de doutrina', () => {
+  const lei9784 = {
+    dispositivos: {
+      'art53.caput': {
+        texto: 'A Administração deve anular seus próprios atos, quando eivados de vício de legalidade.',
+        situacao: 'vigente' as const,
+      },
+    },
+  };
+  const refs = { cf: ref, '9784': lei9784 };
+
+  it('chave doutrina:<tema> é aceita sem texto de lei', () => {
+    const q = {
+      tipo: 'certoErrado',
+      base: ['doutrina:atributos'],
+      afirmacao: 'O ato goza de presunção de legitimidade.',
+    };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([]);
+  });
+
+  it('questão só de doutrina não pode citar trecho entre aspas', () => {
+    const q = {
+      tipo: 'certoErrado',
+      base: ['doutrina:atributos'],
+      explicacao: 'A doutrina diz "o ato se presume legítimo até prova em contrário".',
+    };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([expect.stringContaining('não está na lei')]);
+  });
+
+  it('doutrina misturada com lei: a citação precisa estar na lei citada', () => {
+    const q = {
+      tipo: 'certoErrado',
+      base: ['doutrina:extincao', '9784:art53.caput'],
+      explicacao: 'O art. 53 manda "anular seus próprios atos, quando eivados".',
+    };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([]);
+  });
+
+  it('doutrina: sem tema é problema', () => {
+    const q = { tipo: 'certoErrado', base: ['doutrina:'] };
+    expect(conferirQuestao(q, refs, 'q')).toEqual([expect.stringContaining('doutrina sem tema')]);
+  });
+});

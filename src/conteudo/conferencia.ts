@@ -63,6 +63,11 @@ export function conferirQuestao(q: Record<string, unknown>, ref: UmaReferencia |
   }
   const leis: string[] = [];
   for (const chave of base) {
+    // Questão de doutrina: não há texto de lei para conferir. Vai para a lista do fundador (doc 21).
+    if (chave.startsWith('doutrina:')) {
+      if (!chave.slice('doutrina:'.length).trim()) diga(`a base cita ${chave}: doutrina sem tema`);
+      continue;
+    }
     const d = acharDispositivo(chave, ref);
     if (d === 'leiDesconhecida') diga(`a base cita ${chave}, de uma lei desconhecida`);
     else if (!d) diga(`a base cita ${chave}, que não está na referência`);

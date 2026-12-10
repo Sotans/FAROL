@@ -41,7 +41,7 @@ Critério: o que mais cai nas três carreiras e **pode ser conferido contra a le
 1. **Servidor público (Lei 8.112):** alto nas três carreiras, todo em letra de lei, e continua o módulo de Administração Pública de Constitucional.
 2. **Improbidade administrativa (Lei 8.429):** "questão certa" (F3), refeita pela Lei 14.230/2021: é onde a letra da lei mais pega quem estudou pelo texto antigo.
 3. **Licitações e contratos (Lei 14.133):** o tema mais cobrado no geral (F3, F5, F7). Feito, em revisão (`da-licitacoes`, seção 4.1); o texto vem da Câmara, como o das outras leis.
-4. **Atos administrativos:** doutrina; precisa da regra de conferência própria.
+4. **Atos administrativos:** feito, em revisão (`da-atos`, seção 4.2), em duas camadas: o que tem base na Lei 9.784 passa pela conferência; o que é doutrina fica marcado e vai para a lista do doc 21.
 5. **Poderes administrativos.**
 6. **Processo administrativo (Lei 9.784).**
 7. **Organização administrativa.**
@@ -93,6 +93,19 @@ Desenho em `docs/superpowers/specs/2026-12-09-licitacoes-design.md`. Sete partes
 | 6. Contratos: duração e alterações     | Até 5 anos, prorrogação até 10, alteração unilateral, 25% e 50%                             | `art105` a `art107`, `art124`, `art125`            |
 | 7. Infrações e sanções                 | Quatro sanções, impedimento até 3 anos, inidoneidade de 3 a 6, multa                        | `art155`, `art156`                                 |
 
+## 4.2. Módulo 4: Atos administrativos
+
+Desenho em `docs/superpowers/specs/2026-12-10-atos-administrativos-design.md`. Seis partes e o farol, 65 questões: 23 só com base na Lei 9.784 (prefixo `9784:`) e 42 com doutrina (prefixo `doutrina:<tema>`; algumas também citam a lei, e essa parte é conferida), listadas no doc 21 para a conferência do fundador.
+
+| Parte                                | O que cobra                                                                            | Base                                           |
+| ------------------------------------ | -------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| 1. Elementos do ato                  | Os cinco elementos, o que é vinculado, mérito, desvio de finalidade e excesso de poder | `doutrina:elementos`                           |
+| 2. Atributos                         | Presunção de legitimidade, imperatividade, autoexecutoriedade, tipicidade              | `doutrina:atributos`                           |
+| 3. Classificações e espécies         | Vinculado e discricionário; simples, complexo e composto; as cinco espécies            | `doutrina:classificacoes`, `doutrina:especies` |
+| 4. Competência: delegação e avocação | Competência irrenunciável, o que não se delega, avocação excepcional                   | `9784:art11` a `art17`                         |
+| 5. Motivação                         | Quando a lei exige motivação, como deve ser, motivos determinantes                     | `9784:art50`; `doutrina:motivos-determinantes` |
+| 6. Extinção                          | Anulação, revogação, decadência de cinco anos, convalidação                            | `9784:art53` a `art55`; `doutrina:extincao`    |
+
 ## 5. Dúvidas para o fundador
 
 1. **Incidência:** os números da seção 2 são estimativas; vale conferir com provas recentes, como no doc 15.
@@ -104,3 +117,4 @@ Desenho em `docs/superpowers/specs/2026-12-09-licitacoes-design.md`. Sete partes
 7. ~~**Diagnóstico:**~~ resolvido: o diagnóstico tem 3 questões de Administrativo (docs/superpowers/specs/2026-12-09-diagnostico-administrativo-design.md). Conferir se os três assuntos (agente público, requisitos da Lei 8.112, improbidade só com dolo) medem bem o ponto de partida.
 8. **Valores da dispensa (Lei 14.133, art. 75, I e II):** um decreto atualiza os valores todo ano. O módulo de Licitações cobra só a regra (obras e engenharia com o dobro do limite de compras; duplicação para consórcio e agência executiva), e um teste reprova questão `da-*` com "100.000" ou "50.000". Conferir se vale cobrar o valor do decreto do ano.
 9. **Emergência e calamidade (Lei 14.133, art. 75, VIII):** a página da Câmara marca o inciso com decisão judicial, e ele ficou fora do módulo. Conferir a decisão.
+10. **Doutrina em Atos administrativos:** 42 questões não têm texto de lei para conferir. Cada uma está no doc 21 com resposta e explicação; o módulo só sai de "em revisão" depois dessa conferência. Pontos com divergência: o exemplo de ato complexo (decreto com referendo de Ministro) e quais vícios se convalidam.

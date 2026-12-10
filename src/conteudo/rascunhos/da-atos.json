@@ -1,0 +1,988 @@
+{
+  "id": "da-atos",
+  "materia": "administrativo",
+  "nome": "Atos administrativos",
+  "incidencia": 0.15,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/20-mapa-direito-administrativo.md, seções 1 e 4.2",
+    "Lei 9.784/1999, texto atualizado da Câmara dos Deputados",
+    "Doutrina usada pelas bancas (Di Pietro, Hely Lopes Meirelles, Carvalho Filho) nas questões marcadas doutrina:; lista em docs/21-doutrina-para-revisar.md",
+    "docs/superpowers/specs/2026-12-10-atos-administrativos-design.md"
+  ],
+  "duvidas": [
+    "Incidência 0,15 é hipótese (doc 20, seção 2).",
+    "Questões de doutrina (base doutrina:) não passam pela conferência contra a lei: conferir cada uma na lista do doc 21.",
+    "Exemplo de ato complexo (decreto com referendo de Ministro) segue o que as bancas costumam usar; há divergência na doutrina.",
+    "Vícios sanáveis: o módulo segue a posição majoritária (competência não exclusiva e forma não essencial)."
+  ],
+  "partes": [
+    {
+      "nome": "Elementos do ato",
+      "nuance": "Competência, finalidade, forma, motivo e objeto; o que é vinculado e o que pode ser mérito; desvio de finalidade e excesso de poder.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É elemento (requisito) do ato administrativo? Arraste.",
+          "colunas": ["É elemento", "Não é elemento"],
+          "itens": [
+            {
+              "texto": "Competência",
+              "coluna": 0
+            },
+            {
+              "texto": "Finalidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Forma",
+              "coluna": 0
+            },
+            {
+              "texto": "Motivo",
+              "coluna": 0
+            },
+            {
+              "texto": "Objeto",
+              "coluna": 0
+            },
+            {
+              "texto": "Imperatividade",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Os cinco elementos são competência, finalidade, forma, motivo e objeto. Imperatividade é atributo, não elemento.",
+          "dica": "Atributo é outra coisa.",
+          "base": ["doutrina:elementos"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Qual elemento do ato responde à pergunta: por que o ato foi praticado?",
+          "opcoes": ["Objeto", "Motivo", "Forma", "Competência"],
+          "correta": 1,
+          "explicacao": "Motivo é a situação de fato e de direito que leva ao ato. Objeto é o efeito que o ato produz; finalidade, o interesse público visado.",
+          "dica": "Por quê = motivo.",
+          "base": ["doutrina:elementos"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Para a doutrina majoritária, competência, finalidade e forma são elementos sempre vinculados.",
+          "certo": true,
+          "explicacao": "Competência, finalidade e forma são definidas pela lei. O mérito, quando existe, está no motivo e no objeto.",
+          "dica": "Onde mora a escolha do administrador?",
+          "base": ["doutrina:elementos"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Qual elemento do ato está viciado?",
+          "contexto": "Um prefeito desapropria o terreno de um adversário político só para prejudicá-lo, alegando interesse público.",
+          "opcoes": [
+            "A competência: houve excesso de poder",
+            "A forma: faltou publicação",
+            "A finalidade: houve desvio de finalidade (desvio de poder)",
+            "Nenhum: desapropriar é ato discricionário"
+          ],
+          "correta": 2,
+          "explicacao": "Usar a competência para fim diferente do interesse público é desvio de finalidade, também chamado desvio de poder.",
+          "dica": "O problema é o objetivo do ato.",
+          "base": ["doutrina:elementos"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Que vício é esse?",
+          "contexto": "Um chefe de seção aplica uma suspensão que a lei reserva ao diretor do órgão.",
+          "opcoes": [
+            "Desvio de finalidade",
+            "Vício de motivo",
+            "Vício de objeto",
+            "Excesso de poder, vício de competência"
+          ],
+          "correta": 3,
+          "explicacao": "Quem age além da competência que a lei lhe deu comete excesso de poder. Excesso e desvio são as duas espécies de abuso de poder.",
+          "dica": "Quem podia aplicar?",
+          "base": ["doutrina:elementos"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O mérito do ato administrativo, quando existe, está no motivo e no objeto.",
+          "certo": true,
+          "explicacao": "Nos atos discricionários, a lei deixa ao administrador avaliar a conveniência e a oportunidade do motivo e do objeto. Isso é o mérito.",
+          "dica": "São os dois elementos que podem variar.",
+          "base": ["doutrina:elementos"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "O objeto do ato administrativo é:",
+          "opcoes": [
+            "O efeito jurídico imediato que o ato produz",
+            "O interesse público que o ato busca",
+            "O agente que pratica o ato",
+            "O fato que levou ao ato"
+          ],
+          "correta": 0,
+          "explicacao": "Objeto, ou conteúdo, é o efeito imediato do ato: conceder, punir, nomear. Finalidade é o efeito mediato, o interesse público.",
+          "dica": "O que o ato faz.",
+          "base": ["doutrina:elementos"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Abuso de poder é gênero, do qual excesso de poder e desvio de finalidade são espécies.",
+          "certo": true,
+          "explicacao": "Excesso de poder vicia a competência; desvio de finalidade vicia a finalidade. Os dois são abuso de poder.",
+          "dica": "Um é gênero, os outros espécies.",
+          "base": ["doutrina:elementos"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Vinculado ou pode ser discricionário? Arraste.",
+          "colunas": ["Sempre vinculado", "Pode ser discricionário"],
+          "itens": [
+            {
+              "texto": "Competência",
+              "coluna": 0
+            },
+            {
+              "texto": "Finalidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Forma",
+              "coluna": 0
+            },
+            {
+              "texto": "Motivo",
+              "coluna": 1
+            },
+            {
+              "texto": "Objeto",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Competência, finalidade e forma vêm da lei. Motivo e objeto podem deixar margem de escolha ao administrador.",
+          "dica": "Mérito está em dois deles.",
+          "base": ["doutrina:elementos"]
+        }
+      ]
+    },
+    {
+      "nome": "Atributos",
+      "nuance": "Presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade: o que cada um significa e quais atos não têm.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É atributo do ato administrativo? Arraste.",
+          "colunas": ["É atributo", "Não é atributo"],
+          "itens": [
+            {
+              "texto": "Presunção de legitimidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Imperatividade",
+              "coluna": 0
+            },
+            {
+              "texto": "Autoexecutoriedade",
+              "coluna": 0
+            },
+            {
+              "texto": "Tipicidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Finalidade",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Os atributos são presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade. Finalidade é elemento.",
+          "dica": "Elemento não é atributo.",
+          "base": ["doutrina:atributos"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A presunção de legitimidade é relativa: admite prova em contrário, que cabe a quem alega o vício.",
+          "certo": true,
+          "explicacao": "É presunção relativa (iuris tantum). O ato vale até que se prove o vício, e o ônus da prova é de quem o contesta.",
+          "dica": "Dá para provar o contrário?",
+          "base": ["doutrina:atributos"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Qual atributo permite à Administração impor obrigações ao particular, sem a concordância dele?",
+          "opcoes": ["Presunção de legitimidade", "Imperatividade", "Tipicidade", "Autoexecutoriedade"],
+          "correta": 1,
+          "explicacao": "Imperatividade é a imposição unilateral de obrigações a terceiros, independentemente da concordância deles.",
+          "dica": "Impor = imperatividade.",
+          "base": ["doutrina:atributos"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Que atributo permite isso?",
+          "contexto": "A vigilância sanitária encontra alimento estragado num restaurante e o apreende na hora, sem ordem judicial.",
+          "opcoes": ["Imperatividade", "Tipicidade", "Autoexecutoriedade", "Presunção de veracidade"],
+          "correta": 2,
+          "explicacao": "Autoexecutoriedade permite à Administração executar seus atos por meios próprios, sem precisar do Judiciário, quando a lei autoriza ou há urgência.",
+          "dica": "Executar sem juiz.",
+          "base": ["doutrina:atributos"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Todos os atos administrativos têm imperatividade.",
+          "certo": false,
+          "explicacao": "Atos negociais, como licença e autorização, e atos enunciativos, como certidões, não impõem obrigação: não têm imperatividade.",
+          "dica": "Pense numa licença.",
+          "base": ["doutrina:atributos"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A cobrança de multa administrativa não paga é autoexecutória: a Administração pode tomar os bens do devedor por conta própria.",
+          "certo": false,
+          "explicacao": "A multa é imposta pela Administração, mas a cobrança forçada depende de execução fiscal no Judiciário. Não é autoexecutória.",
+          "dica": "Quem penhora bens?",
+          "base": ["doutrina:atributos"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "A presunção de legitimidade alcança:",
+          "opcoes": [
+            "Só os atos discricionários",
+            "Só os atos que impõem obrigações",
+            "Só os atos publicados no Diário Oficial",
+            "Todos os atos administrativos"
+          ],
+          "correta": 3,
+          "explicacao": "É o único atributo presente em todos os atos: decorre de a Administração só poder agir conforme a lei.",
+          "dica": "É o atributo universal.",
+          "base": ["doutrina:atributos"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Tipicidade significa que o ato deve corresponder a uma figura definida previamente pela lei.",
+          "certo": true,
+          "explicacao": "É o atributo apontado por Di Pietro: para cada fim, a lei prevê um ato típico, o que impede atos inominados que restrinjam direitos.",
+          "dica": "Tipo vem de modelo legal.",
+          "base": ["doutrina:atributos"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Como fica o auto?",
+          "contexto": "Um contribuinte diz que o auto de infração que recebeu é falso, mas não apresenta prova.",
+          "opcoes": [
+            "Continua valendo: o ato se presume legítimo e verdadeiro até prova em contrário",
+            "Perde a validade com a simples contestação",
+            "Fica suspenso até a Administração provar que é verdadeiro",
+            "Só vale depois de confirmado pelo Judiciário"
+          ],
+          "correta": 0,
+          "explicacao": "Pela presunção de legitimidade e veracidade, o ato produz efeitos até que se prove o vício, e a prova cabe a quem contesta.",
+          "dica": "Quem tem de provar?",
+          "base": ["doutrina:atributos"]
+        }
+      ]
+    },
+    {
+      "nome": "Classificações e espécies",
+      "nuance": "Vinculado e discricionário; simples, complexo e composto; e as espécies: normativos, ordinatórios, negociais, enunciativos e punitivos.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "No ato vinculado, a lei define todos os elementos, sem margem de escolha para o administrador.",
+          "certo": true,
+          "explicacao": "No ato vinculado, preenchidos os requisitos, a Administração é obrigada a praticá-lo. No discricionário, há margem de conveniência e oportunidade.",
+          "dica": "Vinculado é preso à lei.",
+          "base": ["doutrina:classificacoes"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "O ato que resulta da manifestação de dois ou mais órgãos, cujas vontades se fundem num ato único, é:",
+          "opcoes": ["Composto", "Complexo", "Simples", "Coletivo"],
+          "correta": 1,
+          "explicacao": "No ato complexo, as vontades se somam e formam um só ato. No composto, há um ato principal e outro que o aprova ou confirma.",
+          "dica": "Vontades fundidas.",
+          "base": ["doutrina:classificacoes"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "No ato composto, a vontade de um órgão produz o ato e outro órgão apenas o aprova, ratifica ou dá o visto.",
+          "certo": true,
+          "explicacao": "O composto tem um ato principal e um acessório, como a aprovação ou o visto. É diferente do complexo, em que as vontades se fundem.",
+          "dica": "Um faz, outro confirma.",
+          "base": ["doutrina:classificacoes"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Qual é a espécie de cada ato? Arraste.",
+          "colunas": ["Negocial", "Enunciativo"],
+          "itens": [
+            {
+              "texto": "Licença para construir",
+              "coluna": 0
+            },
+            {
+              "texto": "Autorização de uso de bem público",
+              "coluna": 0
+            },
+            {
+              "texto": "Certidão",
+              "coluna": 1
+            },
+            {
+              "texto": "Parecer",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Negociais atendem a um pedido do particular, como licença e autorização. Enunciativos certificam ou opinam, como certidão e parecer.",
+          "dica": "Um concede, o outro informa.",
+          "base": ["doutrina:especies"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "A negativa é válida?",
+          "contexto": "Um cidadão cumpre todos os requisitos da lei para obter licença para construir, mas a prefeitura nega, dizendo que prefere não liberar obras no bairro.",
+          "opcoes": [
+            "Sim: a licença é ato discricionário",
+            "Sim, se a prefeitura publicar a negativa",
+            "Não: a licença é ato vinculado; cumpridos os requisitos, ela deve ser concedida",
+            "Só se o cidadão não recorrer"
+          ],
+          "correta": 2,
+          "explicacao": "Licença é ato negocial vinculado e, em regra, definitivo. Diferente da autorização, que é discricionária e precária.",
+          "dica": "Licença ou autorização?",
+          "base": ["doutrina:especies", "doutrina:classificacoes"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A autorização é ato discricionário e precário: a Administração pode revogá-la a qualquer tempo, em regra sem indenizar.",
+          "certo": true,
+          "explicacao": "Autorização atende a interesse predominante do particular, a critério da Administração, e pode ser desfeita quando deixar de ser conveniente.",
+          "dica": "Precária quer dizer instável.",
+          "base": ["doutrina:especies"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Portarias, circulares e ordens de serviço, que organizam o funcionamento interno, são atos:",
+          "opcoes": ["Normativos", "Punitivos", "Negociais", "Ordinatórios"],
+          "correta": 3,
+          "explicacao": "Atos ordinatórios disciplinam o funcionamento da Administração e a conduta dos agentes. Normativos, como decretos e regulamentos, têm comando geral.",
+          "dica": "Ordem interna.",
+          "base": ["doutrina:especies"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "Qual é a espécie de cada ato? Arraste.",
+          "colunas": ["Normativo", "Punitivo"],
+          "itens": [
+            {
+              "texto": "Decreto regulamentar",
+              "coluna": 0
+            },
+            {
+              "texto": "Regimento",
+              "coluna": 0
+            },
+            {
+              "texto": "Multa",
+              "coluna": 1
+            },
+            {
+              "texto": "Interdição de estabelecimento",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Normativos trazem comandos gerais, como decretos e regimentos. Punitivos aplicam sanções, como multa e interdição.",
+          "dica": "Um regula, outro pune.",
+          "base": ["doutrina:especies"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O ato discricionário está livre de controle do Judiciário em todos os seus aspectos.",
+          "certo": false,
+          "explicacao": "O Judiciário controla a legalidade de qualquer ato, inclusive do discricionário: competência, forma, finalidade e os limites da lei. Só não substitui o mérito.",
+          "dica": "O que o juiz não pode rever?",
+          "base": ["doutrina:classificacoes"]
+        }
+      ]
+    },
+    {
+      "nome": "Competência: delegação e avocação",
+      "nuance": "Competência irrenunciável, delegação mesmo sem hierarquia, o que não se delega e a avocação excepcional (Lei 9.784, arts. 11 a 17).",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A competência é ___ e se exerce pelos órgãos administrativos a que foi atribuída como própria",
+          "opcoes": ["irrenunciável", "renunciável", "transferível"],
+          "correta": 0,
+          "explicacao": "A competência é irrenunciável. O que a lei admite é delegar ou avocar, nos casos legais.",
+          "dica": "O agente não pode abrir mão.",
+          "base": ["9784:art11.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Pode ser objeto de delegação? Arraste.",
+          "colunas": ["Não pode delegar", "Pode delegar"],
+          "itens": [
+            {
+              "texto": "Edição de atos normativos",
+              "coluna": 0
+            },
+            {
+              "texto": "Decisão de recursos administrativos",
+              "coluna": 0
+            },
+            {
+              "texto": "Matéria de competência exclusiva",
+              "coluna": 0
+            },
+            {
+              "texto": "Assinatura de contratos de rotina",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 13 proíbe delegar atos normativos, decisão de recursos e matérias de competência exclusiva. O resto pode ser delegado, se não houver impedimento.",
+          "dica": "Lembre a sigla CE-NO-RE: exclusiva, normativos, recursos.",
+          "base": ["9784:art13.caput", "9784:art13.I", "9784:art13.II", "9784:art13.III"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A delegação de competência só é possível para órgão ou titular hierarquicamente subordinado.",
+          "certo": false,
+          "explicacao": "O art. 12 admite delegar a outros órgãos ou titulares \"ainda que estes não lhe sejam hierarquicamente subordinados\".",
+          "dica": "Releia o fim do caput.",
+          "base": ["9784:art12.caput"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 2,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["O ato de delegação é", "irrevogável durante o prazo fixado", "pela autoridade delegante."],
+          "errado": 1,
+          "correcoes": ["revogável só pelo superior hierárquico", "revogável a qualquer tempo"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O § 2º do art. 14: o ato de delegação é revogável a qualquer tempo pela autoridade delegante.",
+          "dica": "Quem delegou pode retomar?",
+          "base": ["9784:art14.p2"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "As decisões tomadas por delegação consideram-se editadas pelo delegado.",
+          "certo": true,
+          "explicacao": "O § 3º do art. 14 manda mencionar a delegação e considera a decisão editada pelo delegado. É ele quem responde.",
+          "dica": "Quem assinou?",
+          "base": ["9784:art14.p3"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 3,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Será permitida, em caráter ___ e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior",
+          "opcoes": ["ordinário", "permanente", "excepcional"],
+          "correta": 2,
+          "explicacao": "Avocar é o superior chamar para si a competência do inferior: só em caráter excepcional, temporário e justificado.",
+          "dica": "Não é a regra.",
+          "base": ["9784:art15.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Pode?",
+          "contexto": "Um diretor quer decidir um processo que a lei atribui a um chefe de divisão subordinado a ele.",
+          "opcoes": [
+            "Sim, sempre, porque é superior",
+            "Não, nunca",
+            "Só se o chefe de divisão renunciar à competência",
+            "Só em caráter excepcional e temporário, por motivos relevantes justificados: é a avocação"
+          ],
+          "correta": 3,
+          "explicacao": "A avocação depende de hierarquia e é exceção (art. 15). E a competência é irrenunciável: o chefe não pode simplesmente abrir mão.",
+          "dica": "Superior chamando para si.",
+          "base": ["9784:art15.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O ato de delegação e sua revogação devem ser publicados no meio oficial.",
+          "certo": true,
+          "explicacao": "É o caput do art. 14.",
+          "dica": "Publicidade.",
+          "base": ["9784:art14.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Se não houver competência legal específica, o processo administrativo começa perante:",
+          "opcoes": [
+            "A autoridade de menor grau hierárquico para decidir",
+            "A autoridade máxima do órgão",
+            "O Ministério Público",
+            "Qualquer autoridade, à escolha do interessado"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 17 manda iniciar o processo perante a autoridade de menor grau hierárquico para decidir, quando a lei não indicar outra.",
+          "dica": "Começa por baixo.",
+          "base": ["9784:art17.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Motivação",
+      "nuance": "Quando a Lei 9.784 exige motivação, como ela deve ser e a teoria dos motivos determinantes.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Pela Lei 9.784, os atos que neguem, limitem ou afetem direitos devem ser motivados, com indicação dos fatos e dos fundamentos jurídicos.",
+          "certo": true,
+          "explicacao": "É o art. 50, I. A motivação explica os fatos e o direito que levaram à decisão.",
+          "dica": "Quem perde um direito precisa saber por quê.",
+          "base": ["9784:art50.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "O art. 50 exige motivação? Arraste.",
+          "colunas": ["Exige motivação", "Não está no art. 50"],
+          "itens": [
+            {
+              "texto": "Ato que impõe sanção",
+              "coluna": 0
+            },
+            {
+              "texto": "Ato que dispensa licitação",
+              "coluna": 0
+            },
+            {
+              "texto": "Decisão de recurso administrativo",
+              "coluna": 0
+            },
+            {
+              "texto": "Ato que anula ou revoga outro ato",
+              "coluna": 0
+            },
+            {
+              "texto": "Ato de mero expediente sem efeito para ninguém",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 50 lista, entre outros, atos que imponham sanções, dispensem licitação, decidam recursos e anulem, revoguem ou convalidem atos.",
+          "dica": "Quem é afetado pelo ato?",
+          "base": [
+            "9784:art50.caput",
+            "9784:art50.I",
+            "9784:art50.II",
+            "9784:art50.IV",
+            "9784:art50.V",
+            "9784:art50.VIII"
+          ]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A motivação deve ser explícita, clara e ___",
+          "opcoes": ["sigilosa", "facultativa", "congruente"],
+          "correta": 2,
+          "explicacao": "A motivação deve ser explícita, clara e congruente. Pode remeter a pareceres anteriores, que passam a integrar o ato.",
+          "dica": "Coerente com a decisão.",
+          "base": ["9784:art50.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A motivação pode consistir em declaração de concordância com os fundamentos de um parecer anterior.",
+          "certo": true,
+          "explicacao": "É a motivação \"aliunde\", admitida pelo § 1º do art. 50: o parecer passa a integrar o ato.",
+          "dica": "A lei admite remissão.",
+          "base": ["9784:art50.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Pela teoria dos motivos determinantes, o motivo declarado vincula a validade do ato: se for falso, o ato é nulo.",
+          "certo": true,
+          "explicacao": "O administrador fica preso ao motivo que declarou. Se o motivo não existe ou é falso, o ato cai.",
+          "dica": "O motivo dito amarra o ato.",
+          "base": ["doutrina:motivos-determinantes"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 4,
+          "enunciado": "Como fica a exoneração?",
+          "contexto": "Um servidor ocupante de cargo em comissão é exonerado, e o ato diz que foi por falta de recursos. Uma semana depois, outra pessoa é nomeada para o mesmo cargo.",
+          "opcoes": [
+            "É válida, porque cargo em comissão é de livre exoneração",
+            "É válida, porque a exoneração não precisava de motivo",
+            "Pode ser anulada: o motivo declarado se mostrou falso",
+            "Só o Tribunal de Contas pode rever"
+          ],
+          "correta": 2,
+          "explicacao": "A exoneração de cargo em comissão dispensa motivo, mas, se o motivo for declarado, ele vincula. Motivo falso torna o ato inválido.",
+          "dica": "O motivo foi dito.",
+          "base": ["doutrina:motivos-determinantes"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 2,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["decidam", "pedidos de informação;"],
+          "errado": 1,
+          "correcoes": ["consultas internas;", "recursos administrativos;"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O art. 50, V, exige motivação para os atos que decidam recursos administrativos.",
+          "dica": "Quem recorre quer saber por que perdeu.",
+          "base": ["9784:art50.V"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Deixar de aplicar jurisprudência firmada sobre a questão exige:",
+          "opcoes": [
+            "Motivação, com indicação dos fatos e fundamentos",
+            "Autorização judicial",
+            "Parecer do Ministério Público",
+            "Nada: a jurisprudência não vincula a Administração"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 50, VII, exige motivação quando o ato deixa de aplicar jurisprudência firmada ou discorda de pareceres e laudos oficiais.",
+          "dica": "Divergir exige explicar.",
+          "base": ["9784:art50.VII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Motivo e motivação são a mesma coisa.",
+          "certo": false,
+          "explicacao": "Motivo é a situação de fato e de direito que leva ao ato. Motivação é a exposição escrita desse motivo.",
+          "dica": "Um é o fato, o outro o texto.",
+          "base": ["doutrina:motivos-determinantes"]
+        }
+      ]
+    },
+    {
+      "nome": "Extinção: anulação, revogação e convalidação",
+      "nuance": "Anular por ilegalidade, revogar por conveniência, os efeitos de cada um, a decadência de cinco anos e os vícios que se convalidam.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A Administração deve ___ seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade",
+          "opcoes": ["anular", "revogar", "convalidar"],
+          "correta": 0,
+          "explicacao": "Ato ilegal a Administração deve anular. Ato legal que deixou de ser conveniente ela pode revogar, respeitados os direitos adquiridos.",
+          "dica": "Vício de legalidade.",
+          "base": ["9784:art53.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Anulação ou revogação? Arraste.",
+          "colunas": ["Anulação", "Revogação"],
+          "itens": [
+            {
+              "texto": "Motivo: ilegalidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Pode ser feita pelo Judiciário",
+              "coluna": 0
+            },
+            {
+              "texto": "Efeitos retroativos (ex tunc)",
+              "coluna": 0
+            },
+            {
+              "texto": "Motivo: conveniência e oportunidade",
+              "coluna": 1
+            },
+            {
+              "texto": "Efeitos daqui para frente (ex nunc)",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Anula-se o ato ilegal, com efeito retroativo, pela Administração ou pelo Judiciário. Revoga-se o ato legal inconveniente, sem retroagir, só pela Administração.",
+          "dica": "Ilegal ou inconveniente?",
+          "base": ["doutrina:extincao", "9784:art53.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "decai em ___ anos, contados da data em que foram praticados, salvo comprovada má-fé",
+          "opcoes": ["dez", "cinco", "dois"],
+          "correta": 1,
+          "explicacao": "A Administração tem cinco anos para anular atos favoráveis ao destinatário, salvo má-fé comprovada.",
+          "dica": "Meia década.",
+          "base": ["9784:art54.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Se o beneficiário agiu de má-fé, o prazo de cinco anos não impede a anulação do ato.",
+          "certo": true,
+          "explicacao": "O art. 54 ressalva a \"comprovada má-fé\". Com ela, a decadência de cinco anos não se aplica.",
+          "dica": "Releia o fim do caput.",
+          "base": ["9784:art54.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 4,
+          "enunciado": "A Administração ainda pode anular?",
+          "contexto": "Um servidor recebe todo mês uma gratificação concedida por engano. O primeiro pagamento foi há seis anos, e não houve má-fé.",
+          "opcoes": [
+            "Sim: a cada pagamento o prazo recomeça",
+            "Sim: ato ilegal pode ser anulado a qualquer tempo",
+            "Só o Judiciário pode anular",
+            "Não: o prazo de cinco anos conta do primeiro pagamento e já passou"
+          ],
+          "correta": 3,
+          "explicacao": "Com efeitos patrimoniais contínuos, a decadência conta da percepção do primeiro pagamento (art. 54, § 1º).",
+          "dica": "De quando conta?",
+          "base": ["9784:art54.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Atos com defeitos sanáveis podem ser convalidados pela Administração quando não houver lesão ao interesse público nem prejuízo a terceiros.",
+          "certo": true,
+          "explicacao": "É o art. 55. Convalidar é corrigir o vício e manter o ato, com efeitos desde o início.",
+          "dica": "Corrigir em vez de anular.",
+          "base": ["9784:art55.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 4,
+          "enunciado": "O vício pode ser convalidado? Arraste.",
+          "colunas": ["Em regra, sanável", "Em regra, insanável"],
+          "itens": [
+            {
+              "texto": "Competência não exclusiva",
+              "coluna": 0
+            },
+            {
+              "texto": "Forma não essencial",
+              "coluna": 0
+            },
+            {
+              "texto": "Desvio de finalidade",
+              "coluna": 1
+            },
+            {
+              "texto": "Motivo inexistente",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Para a doutrina, só vícios de competência (não exclusiva) e de forma (não essencial) são sanáveis. Finalidade, motivo e objeto não se convalidam.",
+          "dica": "O que dá para refazer?",
+          "base": ["doutrina:extincao", "9784:art55.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O Judiciário pode revogar um ato administrativo do Executivo por considerá-lo inconveniente.",
+          "certo": false,
+          "explicacao": "Revogação é juízo de mérito, exclusivo da Administração que praticou o ato. O Judiciário anula atos ilegais, mas não revoga atos de outro Poder.",
+          "dica": "Conveniência é de quem?",
+          "base": ["doutrina:extincao"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Qual destes atos não pode ser revogado?",
+          "opcoes": [
+            "Um ato vinculado",
+            "Uma autorização de uso de bem público",
+            "Uma portaria que fixa horário de atendimento",
+            "Uma autorização para evento em praça pública"
+          ],
+          "correta": 0,
+          "explicacao": "Ato vinculado não tem mérito a reavaliar, então não se revoga. Também não se revogam atos que já geraram direitos adquiridos ou já exauriram seus efeitos.",
+          "dica": "Onde não há escolha, não há revogação.",
+          "base": ["doutrina:extincao"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Qual é o vício?",
+      "contexto": "Um delegado de polícia remove um subordinado para cidade distante como castigo por uma falta, sem processo disciplinar.",
+      "opcoes": [
+        "Excesso de poder",
+        "Desvio de finalidade: a remoção foi usada como punição",
+        "Vício de forma apenas",
+        "Nenhum: remoção é discricionária"
+      ],
+      "correta": 1,
+      "explicacao": "A remoção serve ao interesse do serviço. Usá-la para punir desvia a finalidade do ato, mesmo que o delegado tenha competência para remover.",
+      "dica": "A remoção serve para quê?",
+      "base": ["doutrina:elementos"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Uma licença para construir tem imperatividade, porque obriga o particular a construir.",
+      "certo": false,
+      "explicacao": "A licença atende a um pedido do particular e não lhe impõe obrigação: atos negociais não têm imperatividade.",
+      "dica": "Quem pediu a licença?",
+      "base": ["doutrina:atributos", "doutrina:especies"]
+    },
+    {
+      "tipo": "classificar",
+      "nivel": 4,
+      "enunciado": "Delegação: pode ou não pode? Arraste.",
+      "colunas": ["Não pode", "Pode"],
+      "itens": [
+        {
+          "texto": "Delegar a decisão de recurso",
+          "coluna": 0
+        },
+        {
+          "texto": "Delegar a edição de regulamento",
+          "coluna": 0
+        },
+        {
+          "texto": "Delegar a órgão não subordinado, sem impedimento legal",
+          "coluna": 1
+        },
+        {
+          "texto": "Avocar, em caráter excepcional e justificado",
+          "coluna": 1
+        }
+      ],
+      "explicacao": "Recursos e atos normativos não se delegam (art. 13). A delegação vale mesmo sem hierarquia (art. 12), e a avocação é admitida como exceção (art. 15).",
+      "dica": "Lembre as três proibições.",
+      "base": ["9784:art13.caput", "9784:art13.I", "9784:art13.II", "9784:art13.III", "9784:art15.caput"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 4,
+      "enunciado": "Sobre anulação e revogação, é correto afirmar:",
+      "opcoes": [
+        "As duas podem ser feitas pelo Judiciário",
+        "A revogação retroage à data do ato",
+        "A anulação tem efeitos retroativos; a revogação respeita os direitos adquiridos",
+        "A anulação não tem prazo para atos favoráveis, nem sem má-fé"
+      ],
+      "correta": 2,
+      "explicacao": "A anulação retroage e, para atos favoráveis, decai em cinco anos sem má-fé. A revogação não retroage, respeita direitos adquiridos e é só da Administração.",
+      "dica": "Compare efeito e prazo.",
+      "base": ["doutrina:extincao", "9784:art53.caput", "9784:art54.caput"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "O ato que convalida outro ato administrativo precisa ser motivado.",
+      "certo": true,
+      "explicacao": "O art. 50, VIII, inclui a convalidação entre os atos que exigem motivação, ao lado da anulação, da revogação e da suspensão.",
+      "dica": "Corrigir também se explica.",
+      "base": ["9784:art50.caput", "9784:art50.VIII"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Pela classificação mais citada nas provas, que ato é esse?",
+      "contexto": "Um decreto precisa da assinatura do Presidente e do referendo de um Ministro para existir.",
+      "opcoes": [
+        "Composto: o Ministro só dá o visto",
+        "Simples: só o Presidente decide",
+        "Coletivo: decidido por um colegiado",
+        "Complexo: as duas vontades formam um ato só"
+      ],
+      "correta": 3,
+      "explicacao": "É o exemplo clássico das bancas de ato complexo: vontades de órgãos diferentes se fundem num único ato.",
+      "dica": "O ato só existe com as duas assinaturas.",
+      "base": ["doutrina:classificacoes"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "A presunção de legitimidade impede o Judiciário de anular o ato.",
+      "certo": false,
+      "explicacao": "A presunção é relativa: transfere a prova a quem contesta, mas não impede o controle judicial da legalidade.",
+      "dica": "Relativa quer dizer que cede.",
+      "base": ["doutrina:atributos"]
+    },
+    {
+      "tipo": "lacunaLei",
+      "nivel": 3,
+      "enunciado": "Complete com a palavra da lei.",
+      "texto": "O ato de delegação é revogável ___ pela autoridade delegante.",
+      "opcoes": ["só ao fim do prazo", "a qualquer tempo", "só com autorização superior"],
+      "correta": 1,
+      "explicacao": "A delegação não transfere a titularidade da competência: o delegante pode revogá-la a qualquer tempo.",
+      "dica": "Quem delegou continua dono da competência.",
+      "base": ["9784:art14.p2"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "O que a autoridade competente pode fazer?",
+      "contexto": "Um ato foi assinado por servidor sem competência, numa matéria que não é exclusiva da autoridade competente. Não houve prejuízo a ninguém.",
+      "opcoes": [
+        "Revogar o ato por inconveniência",
+        "Convalidar o ato, ratificando-o",
+        "Nada: o ato é inexistente",
+        "Só pedir a anulação ao Judiciário"
+      ],
+      "correta": 1,
+      "explicacao": "Vício de competência não exclusiva é sanável: a autoridade competente pode ratificar o ato, se não houver lesão ao interesse público nem a terceiros (art. 55).",
+      "dica": "É um vício sanável.",
+      "base": ["doutrina:extincao", "9784:art55.caput"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Se a lei dispensa a motivação, o motivo que o administrador declarar por escrito não vincula o ato.",
+      "certo": false,
+      "explicacao": "Mesmo quando a motivação é dispensada, o motivo declarado vincula: é a teoria dos motivos determinantes.",
+      "dica": "Declarou, ficou preso.",
+      "base": ["doutrina:motivos-determinantes"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Qual destes é ato enunciativo?",
+      "opcoes": ["Licença", "Multa", "Atestado", "Decreto"],
+      "correta": 2,
+      "explicacao": "Atos enunciativos certificam ou atestam um fato ou dão uma opinião: certidão, atestado e parecer.",
+      "dica": "Ele só informa.",
+      "base": ["doutrina:especies"]
+    }
+  ]
+}
