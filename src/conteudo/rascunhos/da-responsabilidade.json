@@ -1,0 +1,885 @@
+{
+  "id": "da-responsabilidade",
+  "materia": "administrativo",
+  "nome": "Responsabilidade civil do Estado",
+  "incidencia": 0.12,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/20-mapa-direito-administrativo.md, seções 1 e 4.6",
+    "Constituição, arts. 37, § 6º, 5º, LXXV, e 21, XXIII, d",
+    "Lei 8.112/1990, arts. 121 a 126, texto atualizado da Câmara dos Deputados",
+    "Doutrina e jurisprudência do STF nas questões marcadas doutrina: e jurisprudencia:; lista em docs/21-doutrina-para-revisar.md",
+    "docs/superpowers/specs/2026-12-10-responsabilidade-civil-design.md"
+  ],
+  "duvidas": [
+    "Incidência 0,12 é hipótese; o doc 20 sugere alta em tribunais (F4).",
+    "Código Civil, art. 43, e Decreto 20.910/1932 (prescrição em cinco anos) entraram como doutrina, sem texto de lei na base.",
+    "Teses do STF marcadas jurisprudencia: (Temas 362, 592, 777, 897 e 940; RE 591.874; RE 109.615); conferir no doc 21.",
+    "Omissão: o módulo segue a doutrina tradicional (subjetiva na genérica) e o STF (objetiva na específica). Conferir."
+  ],
+  "partes": [
+    {
+      "nome": "Teorias e evolução",
+      "nuance": "Da irresponsabilidade ao risco administrativo: o que a vítima precisa provar em cada teoria.",
+      "questoes": [
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Para danos causados pela ação de seus agentes, a Constituição de 1988 adota, em regra, a teoria:",
+          "opcoes": ["Do risco integral", "Do risco administrativo", "Da culpa civil", "Da irresponsabilidade"],
+          "correta": 1,
+          "explicacao": "O art. 37, § 6º, traz responsabilidade objetiva na modalidade risco administrativo: dispensa prova de culpa, mas admite excludentes.",
+          "dica": "Objetiva, mas com excludentes.",
+          "base": ["doutrina:teorias"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Na teoria do risco administrativo, a vítima precisa provar a culpa do agente público.",
+          "certo": false,
+          "explicacao": "No risco administrativo basta provar conduta, dano e nexo causal. A culpa do agente só importa no regresso do Estado contra ele.",
+          "dica": "Objetiva ou subjetiva?",
+          "base": ["doutrina:teorias"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "As pessoas jurídicas de direito público e as de direito privado ___ responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros",
+          "opcoes": [
+            "exploradoras de atividade econômica",
+            "controladas pelo Estado",
+            "prestadoras de serviços públicos"
+          ],
+          "correta": 2,
+          "explicacao": "O § 6º alcança as pessoas de direito público e as de direito privado que prestam serviço público, como concessionárias.",
+          "dica": "Que privadas entram?",
+          "base": ["cf:art37.p6"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Risco administrativo ou risco integral? Arraste.",
+          "colunas": ["Risco administrativo", "Risco integral"],
+          "itens": [
+            {
+              "texto": "Admite excludentes, como culpa exclusiva da vítima",
+              "coluna": 0
+            },
+            {
+              "texto": "Aplica-se aos danos causados por agentes no serviço",
+              "coluna": 0
+            },
+            {
+              "texto": "Não admite excludentes",
+              "coluna": 1
+            },
+            {
+              "texto": "Aceito pela doutrina para o dano nuclear",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "As duas dispensam culpa. A diferença está nas excludentes: o risco administrativo as admite; o risco integral, não.",
+          "dica": "Cabe excludente?",
+          "base": ["doutrina:teorias", "doutrina:risco-integral"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Na teoria da culpa administrativa, a vítima prova a falta do serviço: ele não funcionou, funcionou mal ou atrasou.",
+          "certo": true,
+          "explicacao": "É a faute du service: não se exige culpa de um agente identificado, mas a vítima prova a falha do serviço.",
+          "dica": "O que se prova?",
+          "base": ["doutrina:teorias"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pela teoria da irresponsabilidade, típica dos Estados absolutistas:",
+          "opcoes": [
+            "O Estado respondia sempre, sem excludentes",
+            "Só o agente respondia, de forma objetiva",
+            "A vítima escolhia quem processar",
+            "O Estado não respondia pelos danos causados por seus agentes"
+          ],
+          "correta": 3,
+          "explicacao": "O soberano não errava, e o Estado não indenizava. A teoria foi superada pelas da culpa e depois pelas do risco.",
+          "dica": "O rei não erra.",
+          "base": ["doutrina:teorias"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A teoria da culpa civil equiparava o Estado ao particular e exigia a prova de culpa do agente.",
+          "certo": true,
+          "explicacao": "Foi a fase civilista: o Estado só respondia se a vítima provasse culpa do agente, como entre particulares.",
+          "dica": "Estado igual a particular.",
+          "base": ["doutrina:teorias"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Para ser indenizado pelo Estado, o pedestre precisa provar:",
+          "contexto": "Uma viatura da polícia, em serviço, atinge um pedestre na faixa.",
+          "opcoes": [
+            "O dano e o nexo causal com a conduta do agente",
+            "O dano, o nexo causal e a culpa do motorista",
+            "Só a culpa do motorista",
+            "A culpa do Estado ao escolher o motorista"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 37, § 6º, traz responsabilidade objetiva: conduta, dano e nexo causal. A culpa do motorista só importa no regresso.",
+          "dica": "Precisa provar culpa?",
+          "base": ["cf:art37.p6"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A responsabilidade objetiva do Estado dispensa a prova de culpa, mas não a de nexo causal entre a conduta e o dano.",
+          "certo": true,
+          "explicacao": "Sem nexo causal não há dever de indenizar, mesmo na responsabilidade objetiva. As excludentes atuam justamente rompendo esse nexo.",
+          "dica": "O que nunca se dispensa?",
+          "base": ["doutrina:teorias"]
+        }
+      ]
+    },
+    {
+      "nome": "Quem responde: o art. 37, § 6º",
+      "nuance": "Quais pessoas jurídicas respondem de forma objetiva, o agente \"nessa qualidade\" e quem é terceiro.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Responde de forma objetiva pelo art. 37, § 6º? Arraste.",
+          "colunas": ["Responde", "Não por esse artigo"],
+          "itens": [
+            {
+              "texto": "Município",
+              "coluna": 0
+            },
+            {
+              "texto": "Autarquia federal",
+              "coluna": 0
+            },
+            {
+              "texto": "Concessionária de transporte coletivo",
+              "coluna": 0
+            },
+            {
+              "texto": "Banco estatal que só explora atividade econômica",
+              "coluna": 1
+            },
+            {
+              "texto": "Empresa privada sem serviço público",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O § 6º alcança pessoas de direito público e privadas prestadoras de serviço público. Estatal que só explora atividade econômica segue o direito privado.",
+          "dica": "Presta serviço público?",
+          "base": ["cf:art37.p6"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Pelo art. 37, § 6º, as pessoas jurídicas de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes causarem a terceiros.",
+          "certo": true,
+          "explicacao": "A Constituição põe as prestadoras de serviço público, como concessionárias e permissionárias, ao lado das pessoas de direito público.",
+          "dica": "Concessionária entra?",
+          "base": ["cf:art37.p6"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Para o STF, a concessionária de transporte responde objetivamente também perante quem não é usuário do serviço, como o pedestre atropelado.",
+          "certo": true,
+          "explicacao": "No RE 591.874 o STF decidiu que a responsabilidade objetiva da prestadora alcança usuários e não usuários do serviço.",
+          "dica": "Terceiro é só o usuário?",
+          "base": ["jurisprudencia:nao-usuario"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Sociedade de economia mista que só explora atividade econômica responde pelo art. 37, § 6º.",
+          "certo": false,
+          "explicacao": "O § 6º fala em prestadoras de serviços públicos. A estatal que explora atividade econômica responde pelas regras do direito privado.",
+          "dica": "Presta serviço público?",
+          "base": ["cf:art37.p6"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "responderão pelos danos que seus agentes, ___, causarem a terceiros",
+          "opcoes": ["em qualquer situação", "fora do serviço", "nessa qualidade"],
+          "correta": 2,
+          "explicacao": "O Estado responde quando o agente age como agente: no exercício da função ou a pretexto de exercê-la.",
+          "dica": "Em que condição o agente age?",
+          "base": ["cf:art37.p6"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O Estado responde pelo art. 37, § 6º?",
+          "contexto": "Um servidor em férias, numa briga de trânsito com o próprio carro, fere outro motorista.",
+          "opcoes": [
+            "Sim: todo ato de servidor gera responsabilidade do Estado",
+            "Sim, mas só de forma subsidiária",
+            "Não: o servidor não agiu na qualidade de agente público",
+            "Sim, se o servidor for estável"
+          ],
+          "correta": 2,
+          "explicacao": "O § 6º exige que o agente atue nessa qualidade. Em briga particular, sem relação com a função, responde só o servidor, pelo direito civil.",
+          "dica": "Ele agia como servidor?",
+          "base": ["cf:art37.p6"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Para o art. 37, § 6º, agente é:",
+          "opcoes": [
+            "Só o servidor efetivo e estável",
+            "Só quem ocupa cargo em comissão",
+            "Só o agente político",
+            "Quem atua em nome do Estado, com ou sem cargo efetivo, como um temporário"
+          ],
+          "correta": 3,
+          "explicacao": "A doutrina lê agente em sentido amplo: servidor, empregado, temporário, particular em colaboração. Basta que atue em nome do Estado.",
+          "dica": "Sentido amplo ou estrito?",
+          "base": ["doutrina:agente"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 4,
+          "afirmacao": "Para o STF, o Estado responde objetivamente pelos danos que tabeliães e registradores causarem a terceiros no exercício da função.",
+          "certo": true,
+          "explicacao": "No Tema 777, o STF fixou a responsabilidade objetiva do Estado pelos atos de notários e registradores, com regresso em caso de dolo ou culpa.",
+          "dica": "Cartório é função pública?",
+          "base": ["jurisprudencia:cartorios"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Um agente de uma autarquia federal causa dano em serviço. Perante a vítima, responde em primeiro lugar:",
+          "opcoes": ["A própria autarquia", "A União, sempre", "Só o agente", "O ministério supervisor"],
+          "correta": 0,
+          "explicacao": "A autarquia tem personalidade própria e responde de forma objetiva. A União só responde de forma subsidiária, se o patrimônio da autarquia não bastar.",
+          "dica": "Quem tem personalidade?",
+          "base": ["doutrina:autarquia"]
+        }
+      ]
+    },
+    {
+      "nome": "Excludentes e atenuantes",
+      "nuance": "O que rompe o nexo causal, o que só reduz a indenização e quem prova o quê.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Exclui ou só atenua a responsabilidade do Estado? Arraste.",
+          "colunas": ["Exclui", "Atenua"],
+          "itens": [
+            {
+              "texto": "Culpa exclusiva da vítima",
+              "coluna": 0
+            },
+            {
+              "texto": "Força maior",
+              "coluna": 0
+            },
+            {
+              "texto": "Fato exclusivo de terceiro",
+              "coluna": 0
+            },
+            {
+              "texto": "Culpa concorrente da vítima",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Culpa exclusiva da vítima, força maior e fato exclusivo de terceiro rompem o nexo causal. A culpa concorrente só reduz a indenização.",
+          "dica": "Rompe o nexo ou divide?",
+          "base": ["doutrina:excludentes"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Na culpa concorrente da vítima, a indenização é reduzida, mas não afastada.",
+          "certo": true,
+          "explicacao": "Se a vítima e o Estado concorreram para o dano, cada um arca com a sua parte. A indenização cai na proporção da culpa da vítima.",
+          "dica": "Divide ou exclui?",
+          "base": ["doutrina:excludentes"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "A concessionária responde?",
+          "contexto": "Uma pessoa se joga na frente de um ônibus de uma concessionária, que trafegava regularmente, para tirar a própria vida.",
+          "opcoes": [
+            "Sim, porque a responsabilidade é objetiva",
+            "Não: há culpa exclusiva da vítima, que rompe o nexo causal",
+            "Sim, porque se aplica o risco integral",
+            "Sim, mas pela metade"
+          ],
+          "correta": 1,
+          "explicacao": "Responsabilidade objetiva não é risco integral: a culpa exclusiva da vítima afasta o nexo entre a conduta do serviço e o dano.",
+          "dica": "Quem causou o dano?",
+          "base": ["doutrina:excludentes"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "No risco administrativo, o Estado pode afastar sua responsabilidade provando culpa exclusiva da vítima.",
+          "certo": true,
+          "explicacao": "É o que separa o risco administrativo do risco integral: o primeiro admite excludentes.",
+          "dica": "Admite excludente?",
+          "base": ["doutrina:excludentes"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Um terremoto imprevisível, sem nenhuma falha do serviço, derruba um prédio público e fere quem passava. Em regra:",
+          "opcoes": [
+            "O Estado responde, porque o prédio era dele",
+            "O Estado responde pela metade",
+            "O Estado não responde: a força maior rompe o nexo causal",
+            "Responde o engenheiro da obra, de forma objetiva"
+          ],
+          "correta": 2,
+          "explicacao": "Força maior, sem falha do Estado que tenha concorrido, rompe o nexo causal e afasta o dever de indenizar.",
+          "dica": "Houve falha do serviço?",
+          "base": ["doutrina:excludentes"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Cabe ao Estado provar a excludente; à vítima basta provar conduta, dano e nexo causal.",
+          "certo": true,
+          "explicacao": "O ônus da prova da culpa exclusiva da vítima, da força maior ou do fato de terceiro é de quem a alega: o Estado.",
+          "dica": "Quem prova a excludente?",
+          "base": ["doutrina:excludentes"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "A prefeitura pode alegar força maior?",
+          "contexto": "Uma chuva forte alaga um bairro. Os bueiros estavam entupidos havia meses, e a prefeitura sabia.",
+          "opcoes": [
+            "Sim: chuva é sempre força maior",
+            "Sim, se a chuva tiver sido recorde",
+            "Sim, porque não há culpa de agente identificado",
+            "Não: a falha do serviço concorreu para o dano"
+          ],
+          "correta": 3,
+          "explicacao": "A força maior só exclui quando o Estado não concorreu para o dano. Bueiros entupidos são falta do serviço.",
+          "dica": "O Estado contribuiu?",
+          "base": ["doutrina:excludentes"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Na teoria do risco integral, o Estado responde mesmo havendo culpa exclusiva da vítima ou força maior.",
+          "certo": true,
+          "explicacao": "É a marca do risco integral: não admite excludentes. Por isso a doutrina só o aceita em casos excepcionais.",
+          "dica": "Cabe excludente?",
+          "base": ["doutrina:risco-integral"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 4,
+          "afirmacao": "Dano causado por ato de multidão, em regra, não gera responsabilidade do Estado, salvo se ele se omitiu quando podia evitar o dano.",
+          "certo": true,
+          "explicacao": "Ato de multidão é fato de terceiro. O Estado responde só se, avisado ou podendo prever, não agiu para evitar o dano.",
+          "dica": "Podia evitar?",
+          "base": ["doutrina:excludentes"]
+        }
+      ]
+    },
+    {
+      "nome": "Omissão do Estado",
+      "nuance": "Omissão genérica e específica, dever de guarda e as teses do STF sobre detentos e foragidos.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Para a doutrina tradicional, na omissão genérica a responsabilidade do Estado é subjetiva: a vítima prova a falta do serviço.",
+          "certo": true,
+          "explicacao": "Celso Antônio e a doutrina tradicional aplicam à omissão a culpa administrativa. A tendência recente do STF é tratar como objetiva a omissão específica.",
+          "dica": "Faute du service.",
+          "base": ["doutrina:omissao"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Para o STF, o Estado responde pela morte de detento:",
+          "opcoes": [
+            "Quando descumpre o dever específico de proteção, de forma objetiva",
+            "Nunca, porque o preso assume o risco",
+            "Só se houver dolo do agente penitenciário",
+            "Só se a família provar culpa do diretor do presídio"
+          ],
+          "correta": 0,
+          "explicacao": "No Tema 592 (RE 841.526), o STF fixou que o Estado responde pela morte do detento quando falha no dever específico de protegê-lo.",
+          "dica": "Quem guarda o preso?",
+          "base": ["jurisprudencia:tema-592"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Omissão genérica ou específica? Arraste.",
+          "colunas": ["Genérica", "Específica"],
+          "itens": [
+            {
+              "texto": "Assalto em via pública, sem aviso prévio à polícia",
+              "coluna": 0
+            },
+            {
+              "texto": "Falta de policiamento em toda uma cidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Preso morto por outro preso dentro da cela",
+              "coluna": 1
+            },
+            {
+              "texto": "Aluno ferido por colega dentro de escola pública",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Na omissão específica o Estado tinha o dever de evitar aquele dano, como quem guarda presos e alunos. Na genérica, o dever é difuso.",
+          "dica": "Havia dever de guarda?",
+          "base": ["doutrina:omissao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Para o STF, a responsabilidade objetiva do art. 37, § 6º, também alcança omissões, quando o Estado tinha o dever específico de agir.",
+          "certo": true,
+          "explicacao": "No Tema 592 o STF aplicou o art. 37, § 6º, à omissão: descumprido o dever específico de proteção, o Estado responde de forma objetiva.",
+          "dica": "Omissão específica.",
+          "base": ["jurisprudencia:tema-592"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 4,
+          "enunciado": "Para o STF, o Estado responde pelo roubo?",
+          "contexto": "Um preso foge e, três anos depois, em outra cidade, comete um roubo.",
+          "opcoes": [
+            "Sim, sempre, pela falha na custódia",
+            "Não, se não houver nexo causal direto entre a fuga e o crime",
+            "Sim, com base no risco integral",
+            "Sim, mas só de forma subsidiária"
+          ],
+          "correta": 1,
+          "explicacao": "No Tema 362 o STF exige nexo causal direto entre a fuga e o dano. Crime muito tempo depois, sem ligação com a fuga, não gera responsabilidade.",
+          "dica": "Ligação direta?",
+          "base": ["jurisprudencia:tema-362"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Na omissão, se o Estado não tinha como evitar o dano, ele não responde: o dever de agir pressupõe a possibilidade de agir.",
+          "certo": true,
+          "explicacao": "Não se exige do Estado o impossível. Sem possibilidade concreta de evitar o dano, não há omissão juridicamente relevante.",
+          "dica": "Podia agir?",
+          "base": ["doutrina:omissao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Toda omissão do Estado gera responsabilidade objetiva, mesmo sem dever legal de agir.",
+          "certo": false,
+          "explicacao": "Só há responsabilidade por omissão quando o Estado tinha o dever de agir e não agiu. Sem dever, não há omissão relevante.",
+          "dica": "Havia dever?",
+          "base": ["doutrina:omissao"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Na culpa administrativa, aplicada às omissões genéricas, a falta do serviço ocorre quando o serviço:",
+          "opcoes": [
+            "Funcionou como a lei manda",
+            "Foi prestado por concessionária",
+            "Não funcionou, funcionou mal ou funcionou com atraso",
+            "Foi cobrado por taxa"
+          ],
+          "correta": 2,
+          "explicacao": "São as três formas da faute du service. A vítima prova uma delas, o dano e o nexo.",
+          "dica": "Três formas da falta.",
+          "base": ["doutrina:omissao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O Estado responde objetivamente por aluno ferido por colega dentro de escola pública, porque tem dever de guarda.",
+          "certo": true,
+          "explicacao": "O STF reconhece o dever de guarda e vigilância sobre alunos de escola pública (RE 109.615). O dano ali dentro é omissão específica.",
+          "dica": "Quem cuida do aluno?",
+          "base": ["jurisprudencia:escola"]
+        }
+      ]
+    },
+    {
+      "nome": "Reparação, regresso e prescrição",
+      "nuance": "Contra quem a vítima age, quando o Estado cobra do agente, o que a Lei 8.112 diz e os prazos.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Tratando-se de dano causado a terceiros, responderá o servidor perante a Fazenda Pública, em ação ___.",
+          "opcoes": ["regressiva", "direta", "solidária"],
+          "correta": 0,
+          "explicacao": "Pela Lei 8.112, o servidor responde ao Estado, em regresso, e não diretamente à vítima.",
+          "dica": "Quem cobra do servidor?",
+          "base": ["8112:art122.p2"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Pela tese do STF, a vítima pode escolher processar diretamente o servidor que causou o dano no serviço.",
+          "certo": false,
+          "explicacao": "No Tema 940 o STF fixou a dupla garantia: a vítima aciona o Estado ou a prestadora; o agente só responde a eles, em regresso.",
+          "dica": "Contra quem a ação?",
+          "base": ["jurisprudencia:tema-940"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pelo Tema 940 do STF, a ação por dano causado por agente público no serviço deve ser proposta contra:",
+          "opcoes": [
+            "O Estado ou a pessoa jurídica prestadora de serviço público",
+            "O agente, pessoalmente",
+            "O agente e o Estado, obrigatoriamente juntos",
+            "O superior hierárquico do agente"
+          ],
+          "correta": 0,
+          "explicacao": "A dupla garantia protege a vítima, que tem um devedor solvente, e o agente, que só responde ao Estado se agiu com dolo ou culpa.",
+          "dica": "Dupla garantia.",
+          "base": ["jurisprudencia:tema-940"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O direito de regresso do Estado contra o agente depende de dolo ou culpa.",
+          "certo": true,
+          "explicacao": "A parte final do art. 37, § 6º, assegura o regresso nos casos de dolo ou culpa. A responsabilidade do agente é subjetiva.",
+          "dica": "Objetiva ou subjetiva?",
+          "base": ["cf:art37.p6"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A responsabilidade civil decorre de ato omissivo ou comissivo, ___, que resulte em prejuízo ao erário ou a terceiros",
+          "opcoes": ["só doloso", "de qualquer natureza", "doloso ou culposo"],
+          "correta": 2,
+          "explicacao": "O art. 122 da Lei 8.112 exige dolo ou culpa do servidor. Ele não responde de forma objetiva.",
+          "dica": "Precisa de culpa?",
+          "base": ["8112:art122.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A obrigação de reparar o dano estende-se aos sucessores do servidor, até o limite do valor da herança recebida.",
+          "certo": true,
+          "explicacao": "É o § 3º do art. 122 da Lei 8.112: os herdeiros respondem, mas só até o que receberam de herança.",
+          "dica": "Herdeiro paga tudo?",
+          "base": ["8112:art122.p3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "As sanções civis, penais e administrativas podem cumular-se e são independentes entre si.",
+          "certo": true,
+          "explicacao": "É o art. 125 da Lei 8.112: a mesma conduta pode gerar indenização, pena e sanção disciplinar.",
+          "dica": "Instâncias independentes.",
+          "base": ["8112:art125.caput"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Responsabilidade do servidor (Lei 8.112, art. 126): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "A responsabilidade administrativa do servidor será afastada",
+            "no caso de absolvição criminal por falta de provas."
+          ],
+          "errado": 1,
+          "correcoes": [
+            "no caso de absolvição criminal que negue a existência do fato ou sua autoria.",
+            "em qualquer absolvição criminal."
+          ],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "Pelo art. 126 da Lei 8.112, só a absolvição que nega o fato ou a autoria repercute na esfera administrativa.",
+          "dica": "Que absolvição vincula?",
+          "base": ["8112:art126.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Pelo Decreto 20.910/1932, a pretensão de indenização contra a Fazenda Pública prescreve, em regra, em cinco anos.",
+          "certo": true,
+          "explicacao": "O STJ aplica o prazo quinquenal do Decreto 20.910 às ações de indenização contra a Fazenda, e não o prazo do Código Civil.",
+          "dica": "Prazo especial da Fazenda.",
+          "base": ["doutrina:prescricao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 4,
+          "afirmacao": "Para o STJ, a denunciação da lide ao servidor não é obrigatória na ação de indenização contra o Estado.",
+          "certo": true,
+          "explicacao": "A denunciação traria ao processo a discussão de culpa, estranha à ação objetiva. O Estado pode cobrar o agente depois, em ação própria.",
+          "dica": "Precisa trazer o servidor?",
+          "base": ["doutrina:denunciacao"]
+        }
+      ]
+    },
+    {
+      "nome": "Casos especiais",
+      "nuance": "Atos legislativos e judiciais, erro judiciário, dano nuclear, obras públicas e atos lícitos.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "a responsabilidade civil por danos nucleares ___ da existência de culpa",
+          "opcoes": ["depende", "independe", "decorre"],
+          "correta": 1,
+          "explicacao": "A Constituição torna objetiva a responsabilidade por dano nuclear. Parte da doutrina vê aí o risco integral.",
+          "dica": "Precisa de culpa?",
+          "base": ["cf:art21.XXIII.d"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "o Estado indenizará o condenado por ___, assim como o que ficar preso além do tempo fixado na sentença",
+          "opcoes": ["absolvição", "prisão preventiva", "erro judiciário"],
+          "correta": 2,
+          "explicacao": "O art. 5º, LXXV, é a exceção constitucional à regra de que o Estado não responde por atos judiciais.",
+          "dica": "Que erro?",
+          "base": ["cf:art5.LXXV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Em regra, o Estado não responde por danos causados por leis gerais e abstratas; a doutrina admite exceções, como lei declarada inconstitucional e lei de efeitos concretos.",
+          "certo": true,
+          "explicacao": "Lei geral atinge a todos e não gera dano específico. A exceção vem com lei inconstitucional que causa dano ou lei de efeitos concretos.",
+          "dica": "Regra e exceções.",
+          "base": ["doutrina:atos-legislativos"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Em regra, o Estado responde por toda decisão judicial reformada em recurso.",
+          "certo": false,
+          "explicacao": "Reforma em recurso é parte do sistema. Fora o erro judiciário e a prisão além do tempo, a regra é não indenizar por atos judiciais.",
+          "dica": "Recurso é erro?",
+          "base": ["doutrina:atos-judiciais"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "A doutrina aceita o risco integral, sem excludentes, em casos como:",
+          "opcoes": [
+            "Acidente com viatura",
+            "Dano nuclear e dano ambiental",
+            "Erro médico em hospital público",
+            "Queda em buraco de rua"
+          ],
+          "correta": 1,
+          "explicacao": "O risco integral é excepcional. Dano nuclear (CF, art. 21, XXIII) e dano ambiental são os exemplos mais citados.",
+          "dica": "Casos excepcionais.",
+          "base": ["doutrina:risco-integral"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O Estado pode responder por dano causado por ato lícito, quando o prejuízo é anormal e específico.",
+          "certo": true,
+          "explicacao": "A responsabilidade objetiva não exige ilicitude. Se um ato lícito impõe a alguém um ônus anormal e especial, o Estado indeniza.",
+          "dica": "Precisa ser ilícito?",
+          "base": ["doutrina:atos-licitos"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Quem responde perante o vizinho?",
+          "contexto": "Uma obra pública, bem executada pela empreiteira contratada, provoca rachaduras na casa vizinha só pela sua realização.",
+          "opcoes": [
+            "Só a empreiteira, de forma subjetiva",
+            "Ninguém, porque a obra foi bem feita",
+            "O Estado, de forma objetiva, pelo só fato da obra",
+            "O vizinho arca com o dano"
+          ],
+          "correta": 2,
+          "explicacao": "Dano pelo só fato da obra é imputado ao Estado, de forma objetiva. Se o dano vem de culpa na execução, a empreiteira responde.",
+          "dica": "Só fato da obra.",
+          "base": ["doutrina:obra-publica"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Que dispositivo da Constituição fundamenta a indenização? Arraste.",
+          "colunas": ["Art. 5º, LXXV", "Art. 21, XXIII, d"],
+          "itens": [
+            {
+              "texto": "Condenado inocentado em revisão criminal",
+              "coluna": 0
+            },
+            {
+              "texto": "Preso além do tempo da sentença",
+              "coluna": 0
+            },
+            {
+              "texto": "Vazamento numa usina nuclear",
+              "coluna": 1
+            },
+            {
+              "texto": "Contaminação por material radioativo",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 5º, LXXV, cuida do erro judiciário e da prisão além do tempo; o art. 21, XXIII, d, do dano nuclear.",
+          "dica": "Erro do juiz ou energia nuclear?",
+          "base": ["cf:art21.XXIII.d", "cf:art5.LXXV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A Constituição garante indenização a quem ficar preso além do tempo fixado na sentença.",
+          "certo": true,
+          "explicacao": "É a parte final do art. 5º, LXXV.",
+          "dica": "Leia o inciso LXXV.",
+          "base": ["cf:art5.LXXV"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Pelo STF:",
+      "contexto": "A vítima de agressão por um policial em serviço processa o policial e o Estado na mesma ação.",
+      "opcoes": [
+        "Os dois respondem, solidariamente",
+        "Só o policial, porque agiu com dolo",
+        "A vítima escolhe quem fica no processo",
+        "Só o Estado é parte legítima; o policial responde a ele, em regresso"
+      ],
+      "correta": 3,
+      "explicacao": "É a dupla garantia do Tema 940: o agente não responde diretamente à vítima, só ao Estado, em regresso, se agiu com dolo ou culpa.",
+      "dica": "Dupla garantia.",
+      "base": ["jurisprudencia:tema-940"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Pelo art. 37, § 6º, a responsabilidade do agente perante o Estado é objetiva.",
+      "certo": false,
+      "explicacao": "Objetiva é a responsabilidade do Estado perante a vítima. A do agente, no regresso, depende de dolo ou culpa.",
+      "dica": "De quem é a objetiva?",
+      "base": ["cf:art37.p6"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "A culpa concorrente da vítima exclui a responsabilidade do Estado.",
+      "certo": false,
+      "explicacao": "Culpa concorrente só atenua: a indenização é reduzida. Exclui a culpa exclusiva da vítima.",
+      "dica": "Concorrente ou exclusiva?",
+      "base": ["doutrina:excludentes"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Em que teoria a vítima prova a falta do serviço, mas não a culpa de um agente identificado?",
+      "opcoes": ["Culpa administrativa", "Risco administrativo", "Risco integral", "Culpa civil"],
+      "correta": 0,
+      "explicacao": "Na culpa administrativa (faute du service) a culpa é do serviço, anônima. No risco administrativo, nem isso se prova.",
+      "dica": "Culpa anônima.",
+      "base": ["doutrina:teorias"]
+    },
+    {
+      "tipo": "certoErradoCorrige",
+      "nivel": 3,
+      "enunciado": "Responsabilidade do servidor (Lei 8.112, art. 122, § 2º): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+      "trechos": [
+        "Tratando-se de dano causado a terceiros,",
+        "responderá o servidor perante a vítima,",
+        "em ação regressiva."
+      ],
+      "errado": 1,
+      "correcoes": [
+        "responderá o servidor solidariamente com o Estado,",
+        "responderá o servidor perante a Fazenda Pública,"
+      ],
+      "correcao": 1,
+      "literal": true,
+      "explicacao": "O § 2º do art. 122 da Lei 8.112: o servidor responde perante a Fazenda Pública, em regresso.",
+      "dica": "Quem cobra do servidor?",
+      "base": ["8112:art122.p2"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "A absolvição criminal por insuficiência de provas afasta a responsabilidade administrativa do servidor.",
+      "certo": false,
+      "explicacao": "O art. 126 da Lei 8.112 só afasta a responsabilidade administrativa se a absolvição negar o fato ou a autoria.",
+      "dica": "Falta de prova nega o fato?",
+      "base": ["8112:art126.caput"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Para o STF, o Estado responde pela morte de detento, salvo se provar que não tinha como evitá-la.",
+      "certo": true,
+      "explicacao": "No Tema 592, a responsabilidade decorre do dever específico de proteção. Se o Estado prova que não podia agir, rompe-se o nexo.",
+      "dica": "Podia evitar?",
+      "base": ["jurisprudencia:tema-592"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Crime cometido por foragido do sistema prisional gera sempre responsabilidade do Estado, pela falha na custódia.",
+      "certo": false,
+      "explicacao": "O Tema 362 exige nexo causal direto entre a fuga e o dano.",
+      "dica": "Sempre?",
+      "base": ["jurisprudencia:tema-362"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Para boa parte da doutrina, o dano nuclear segue o risco integral: nem a força maior afasta a responsabilidade.",
+      "certo": true,
+      "explicacao": "A CF diz que a responsabilidade por dano nuclear independe de culpa. Parte da doutrina vai além e afasta também as excludentes.",
+      "dica": "Admite excludente?",
+      "base": ["doutrina:risco-integral"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Uma empresa pública que só explora atividade econômica, em concorrência, causa dano a um cliente. Ela responde:",
+      "opcoes": [
+        "Pelo art. 37, § 6º, de forma objetiva",
+        "Pelo risco integral",
+        "Pelas regras do direito privado, e não pelo art. 37, § 6º",
+        "Não responde, por ser estatal"
+      ],
+      "correta": 2,
+      "explicacao": "O § 6º alcança as pessoas de direito público e as privadas que prestam serviço público. Quem explora atividade econômica segue o direito privado.",
+      "dica": "Presta serviço público?",
+      "base": ["cf:art37.p6"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Para o STF, é imprescritível a ação de ressarcimento ao erário fundada em ato doloso de improbidade.",
+      "certo": true,
+      "explicacao": "No Tema 897 o STF separou: o ressarcimento por ato doloso de improbidade é imprescritível; por ilícito civil comum, prescreve.",
+      "dica": "Dolo e improbidade.",
+      "base": ["jurisprudencia:tema-897"]
+    }
+  ]
+}
