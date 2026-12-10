@@ -231,6 +231,10 @@
       "texto": "qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;",
       "situacao": "vigente"
     },
+    "art5.LXXV": {
+      "texto": "o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença;",
+      "situacao": "vigente"
+    },
     "art5.p1": {
       "texto": "As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.",
       "situacao": "vigente"
@@ -241,6 +245,18 @@
     },
     "art5.p3": {
       "texto": "Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais.",
+      "situacao": "vigente"
+    },
+    "art21.XXIII": {
+      "texto": "explorar os serviços e instalações nucleares de qualquer natureza e exercer monopólio estatal sobre a pesquisa, a lavra, o enriquecimento e reprocessamento, a industrialização e o comércio de minérios nucleares e seus derivados, atendidos os seguintes princípios e condições:",
+      "situacao": "vigente"
+    },
+    "art21.XXIII.c": {
+      "texto": "sob regime de permissão, são autorizadas a produção, a comercialização e a utilização de radioisótopos para pesquisa e uso médicos;",
+      "situacao": "vigente"
+    },
+    "art21.XXIII.d": {
+      "texto": "a responsabilidade civil por danos nucleares independe da existência de culpa;",
       "situacao": "vigente"
     },
     "art37.caput": {

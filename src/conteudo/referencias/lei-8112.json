@@ -447,6 +447,42 @@
       "texto": "A acumulação de cargos, ainda que lícita, fica condicionada à comprovação da compatibilidade de horários.",
       "situacao": "vigente"
     },
+    "art121.caput": {
+      "texto": "O servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições.",
+      "situacao": "vigente"
+    },
+    "art122.caput": {
+      "texto": "A responsabilidade civil decorre de ato omissivo ou comissivo, doloso ou culposo, que resulte em prejuízo ao erário ou a terceiros.",
+      "situacao": "vigente"
+    },
+    "art122.p1": {
+      "texto": "A indenização de prejuízo dolosamente causado ao erário somente será liquidada na forma prevista no art. 46, na falta de outros bens que assegurem a execução do débito pela via judicial.",
+      "situacao": "vigente"
+    },
+    "art122.p2": {
+      "texto": "Tratando-se de dano causado a terceiros, responderá o servidor perante a Fazenda Pública, em ação regressiva.",
+      "situacao": "vigente"
+    },
+    "art122.p3": {
+      "texto": "A obrigação de reparar o dano estende-se aos sucessores e contra eles será executada, até o limite do valor da herança recebida.",
+      "situacao": "vigente"
+    },
+    "art123.caput": {
+      "texto": "A responsabilidade penal abrange os crimes e contravenções imputadas ao servidor, nessa qualidade.",
+      "situacao": "vigente"
+    },
+    "art124.caput": {
+      "texto": "A responsabilidade civil-administrativa resulta de ato omissivo ou comissivo praticado no desempenho do cargo ou função.",
+      "situacao": "vigente"
+    },
+    "art125.caput": {
+      "texto": "As sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si.",
+      "situacao": "vigente"
+    },
+    "art126.caput": {
+      "texto": "A responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria.",
+      "situacao": "vigente"
+    },
     "art127.caput": {
       "texto": "São penalidades disciplinares:",
       "situacao": "vigente"

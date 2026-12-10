@@ -57,6 +57,19 @@ describe('rascunhos de Direito Administrativo', () => {
     expect(arquivos).toContain('da-organizacao.json');
   });
 
+  it('existe o rascunho de Responsabilidade civil do Estado', () => {
+    expect(arquivos).toContain('da-responsabilidade.json');
+  });
+
+  it.each(arquivos)('%s: não ensina risco integral como regra geral', (arquivo) => {
+    const riscoIntegralRegra = /risco integral[^.]*regra geral|regra geral[^.]*risco integral/i;
+    const erradas = todas(ler(arquivo))
+      .filter(([, q]) => !(q.tipo === 'certoErrado' && q.certo === false))
+      .filter(([, q]) => textos(q).some((t) => riscoIntegralRegra.test(t)))
+      .map(([onde]) => onde);
+    expect(erradas).toEqual([]);
+  });
+
   it.each(arquivos)('%s: não ensina que estatal é criada por lei (CF, art. 37, XIX: a lei autoriza)', (arquivo) => {
     const criadaPorLei = /(empresas? públicas?|economia mista)[^.]*criad[ao]s? por lei/i;
     const erradas = todas(ler(arquivo))

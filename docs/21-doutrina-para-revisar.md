@@ -569,3 +569,201 @@ Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questõ
 - [ ] `da-processo farol-2` (sv-3): No TCU, contraditório e ampla defesa são assegurados quando a decisão puder anular ato que beneficie o interessado, salvo no registro inicial de aposentadoria, reforma e pensão.
   - Resposta: Certo
   - Explicação: É a Súmula Vinculante 3: a exceção é a apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma e pensão.
+
+## Responsabilidade civil do Estado (`da-responsabilidade`)
+
+### Parte 1: Teorias e evolução
+
+- [ ] `da-responsabilidade p1-1` (teorias): Para danos causados pela ação de seus agentes, a Constituição de 1988 adota, em regra, a teoria:
+  - Resposta: Do risco administrativo
+  - Explicação: O art. 37, § 6º, traz responsabilidade objetiva na modalidade risco administrativo: dispensa prova de culpa, mas admite excludentes.
+
+- [ ] `da-responsabilidade p1-2` (teorias): Na teoria do risco administrativo, a vítima precisa provar a culpa do agente público.
+  - Resposta: Errado
+  - Explicação: No risco administrativo basta provar conduta, dano e nexo causal. A culpa do agente só importa no regresso do Estado contra ele.
+
+- [ ] `da-responsabilidade p1-4` (teorias, risco-integral): Risco administrativo ou risco integral? Arraste.
+  - Resposta: Admite excludentes, como culpa exclusiva da vítima → Risco administrativo; Aplica-se aos danos causados por agentes no serviço → Risco administrativo; Não admite excludentes → Risco integral; Aceito pela doutrina para o dano nuclear → Risco integral
+  - Explicação: As duas dispensam culpa. A diferença está nas excludentes: o risco administrativo as admite; o risco integral, não.
+
+- [ ] `da-responsabilidade p1-5` (teorias): Na teoria da culpa administrativa, a vítima prova a falta do serviço: ele não funcionou, funcionou mal ou atrasou.
+  - Resposta: Certo
+  - Explicação: É a faute du service: não se exige culpa de um agente identificado, mas a vítima prova a falha do serviço.
+
+- [ ] `da-responsabilidade p1-6` (teorias): Pela teoria da irresponsabilidade, típica dos Estados absolutistas:
+  - Resposta: O Estado não respondia pelos danos causados por seus agentes
+  - Explicação: O soberano não errava, e o Estado não indenizava. A teoria foi superada pelas da culpa e depois pelas do risco.
+
+- [ ] `da-responsabilidade p1-7` (teorias): A teoria da culpa civil equiparava o Estado ao particular e exigia a prova de culpa do agente.
+  - Resposta: Certo
+  - Explicação: Foi a fase civilista: o Estado só respondia se a vítima provasse culpa do agente, como entre particulares.
+
+- [ ] `da-responsabilidade p1-9` (teorias): A responsabilidade objetiva do Estado dispensa a prova de culpa, mas não a de nexo causal entre a conduta e o dano.
+  - Resposta: Certo
+  - Explicação: Sem nexo causal não há dever de indenizar, mesmo na responsabilidade objetiva. As excludentes atuam justamente rompendo esse nexo.
+
+### Parte 2: Quem responde: o art. 37, § 6º
+
+- [ ] `da-responsabilidade p2-7` (agente): Para o art. 37, § 6º, agente é:
+  - Resposta: Quem atua em nome do Estado, com ou sem cargo efetivo, como um temporário
+  - Explicação: A doutrina lê agente em sentido amplo: servidor, empregado, temporário, particular em colaboração. Basta que atue em nome do Estado.
+
+- [ ] `da-responsabilidade p2-9` (autarquia): Um agente de uma autarquia federal causa dano em serviço. Perante a vítima, responde em primeiro lugar:
+  - Resposta: A própria autarquia
+  - Explicação: A autarquia tem personalidade própria e responde de forma objetiva. A União só responde de forma subsidiária, se o patrimônio da autarquia não bastar.
+
+### Parte 3: Excludentes e atenuantes
+
+- [ ] `da-responsabilidade p3-1` (excludentes): Exclui ou só atenua a responsabilidade do Estado? Arraste.
+  - Resposta: Culpa exclusiva da vítima → Exclui; Força maior → Exclui; Fato exclusivo de terceiro → Exclui; Culpa concorrente da vítima → Atenua
+  - Explicação: Culpa exclusiva da vítima, força maior e fato exclusivo de terceiro rompem o nexo causal. A culpa concorrente só reduz a indenização.
+
+- [ ] `da-responsabilidade p3-2` (excludentes): Na culpa concorrente da vítima, a indenização é reduzida, mas não afastada.
+  - Resposta: Certo
+  - Explicação: Se a vítima e o Estado concorreram para o dano, cada um arca com a sua parte. A indenização cai na proporção da culpa da vítima.
+
+- [ ] `da-responsabilidade p3-3` (excludentes): Uma pessoa se joga na frente de um ônibus de uma concessionária, que trafegava regularmente, para tirar a própria vida. A concessionária responde?
+  - Resposta: Não: há culpa exclusiva da vítima, que rompe o nexo causal
+  - Explicação: Responsabilidade objetiva não é risco integral: a culpa exclusiva da vítima afasta o nexo entre a conduta do serviço e o dano.
+
+- [ ] `da-responsabilidade p3-4` (excludentes): No risco administrativo, o Estado pode afastar sua responsabilidade provando culpa exclusiva da vítima.
+  - Resposta: Certo
+  - Explicação: É o que separa o risco administrativo do risco integral: o primeiro admite excludentes.
+
+- [ ] `da-responsabilidade p3-5` (excludentes): Um terremoto imprevisível, sem nenhuma falha do serviço, derruba um prédio público e fere quem passava. Em regra:
+  - Resposta: O Estado não responde: a força maior rompe o nexo causal
+  - Explicação: Força maior, sem falha do Estado que tenha concorrido, rompe o nexo causal e afasta o dever de indenizar.
+
+- [ ] `da-responsabilidade p3-6` (excludentes): Cabe ao Estado provar a excludente; à vítima basta provar conduta, dano e nexo causal.
+  - Resposta: Certo
+  - Explicação: O ônus da prova da culpa exclusiva da vítima, da força maior ou do fato de terceiro é de quem a alega: o Estado.
+
+- [ ] `da-responsabilidade p3-7` (excludentes): Uma chuva forte alaga um bairro. Os bueiros estavam entupidos havia meses, e a prefeitura sabia. A prefeitura pode alegar força maior?
+  - Resposta: Não: a falha do serviço concorreu para o dano
+  - Explicação: A força maior só exclui quando o Estado não concorreu para o dano. Bueiros entupidos são falta do serviço.
+
+- [ ] `da-responsabilidade p3-8` (risco-integral): Na teoria do risco integral, o Estado responde mesmo havendo culpa exclusiva da vítima ou força maior.
+  - Resposta: Certo
+  - Explicação: É a marca do risco integral: não admite excludentes. Por isso a doutrina só o aceita em casos excepcionais.
+
+- [ ] `da-responsabilidade p3-9` (excludentes): Dano causado por ato de multidão, em regra, não gera responsabilidade do Estado, salvo se ele se omitiu quando podia evitar o dano.
+  - Resposta: Certo
+  - Explicação: Ato de multidão é fato de terceiro. O Estado responde só se, avisado ou podendo prever, não agiu para evitar o dano.
+
+### Parte 4: Omissão do Estado
+
+- [ ] `da-responsabilidade p4-1` (omissao): Para a doutrina tradicional, na omissão genérica a responsabilidade do Estado é subjetiva: a vítima prova a falta do serviço.
+  - Resposta: Certo
+  - Explicação: Celso Antônio e a doutrina tradicional aplicam à omissão a culpa administrativa. A tendência recente do STF é tratar como objetiva a omissão específica.
+
+- [ ] `da-responsabilidade p4-3` (omissao): Omissão genérica ou específica? Arraste.
+  - Resposta: Assalto em via pública, sem aviso prévio à polícia → Genérica; Falta de policiamento em toda uma cidade → Genérica; Preso morto por outro preso dentro da cela → Específica; Aluno ferido por colega dentro de escola pública → Específica
+  - Explicação: Na omissão específica o Estado tinha o dever de evitar aquele dano, como quem guarda presos e alunos. Na genérica, o dever é difuso.
+
+- [ ] `da-responsabilidade p4-6` (omissao): Na omissão, se o Estado não tinha como evitar o dano, ele não responde: o dever de agir pressupõe a possibilidade de agir.
+  - Resposta: Certo
+  - Explicação: Não se exige do Estado o impossível. Sem possibilidade concreta de evitar o dano, não há omissão juridicamente relevante.
+
+- [ ] `da-responsabilidade p4-7` (omissao): Toda omissão do Estado gera responsabilidade objetiva, mesmo sem dever legal de agir.
+  - Resposta: Errado
+  - Explicação: Só há responsabilidade por omissão quando o Estado tinha o dever de agir e não agiu. Sem dever, não há omissão relevante.
+
+- [ ] `da-responsabilidade p4-8` (omissao): Na culpa administrativa, aplicada às omissões genéricas, a falta do serviço ocorre quando o serviço:
+  - Resposta: Não funcionou, funcionou mal ou funcionou com atraso
+  - Explicação: São as três formas da faute du service. A vítima prova uma delas, o dano e o nexo.
+
+### Parte 5: Reparação, regresso e prescrição
+
+- [ ] `da-responsabilidade p5-9` (prescricao): Pelo Decreto 20.910/1932, a pretensão de indenização contra a Fazenda Pública prescreve, em regra, em cinco anos.
+  - Resposta: Certo
+  - Explicação: O STJ aplica o prazo quinquenal do Decreto 20.910 às ações de indenização contra a Fazenda, e não o prazo do Código Civil.
+
+- [ ] `da-responsabilidade p5-10` (denunciacao): Para o STJ, a denunciação da lide ao servidor não é obrigatória na ação de indenização contra o Estado.
+  - Resposta: Certo
+  - Explicação: A denunciação traria ao processo a discussão de culpa, estranha à ação objetiva. O Estado pode cobrar o agente depois, em ação própria.
+
+### Parte 6: Casos especiais
+
+- [ ] `da-responsabilidade p6-3` (atos-legislativos): Em regra, o Estado não responde por danos causados por leis gerais e abstratas; a doutrina admite exceções, como lei declarada inconstitucional e lei de efeitos concretos.
+  - Resposta: Certo
+  - Explicação: Lei geral atinge a todos e não gera dano específico. A exceção vem com lei inconstitucional que causa dano ou lei de efeitos concretos.
+
+- [ ] `da-responsabilidade p6-4` (atos-judiciais): Em regra, o Estado responde por toda decisão judicial reformada em recurso.
+  - Resposta: Errado
+  - Explicação: Reforma em recurso é parte do sistema. Fora o erro judiciário e a prisão além do tempo, a regra é não indenizar por atos judiciais.
+
+- [ ] `da-responsabilidade p6-5` (risco-integral): A doutrina aceita o risco integral, sem excludentes, em casos como:
+  - Resposta: Dano nuclear e dano ambiental
+  - Explicação: O risco integral é excepcional. Dano nuclear (CF, art. 21, XXIII) e dano ambiental são os exemplos mais citados.
+
+- [ ] `da-responsabilidade p6-6` (atos-licitos): O Estado pode responder por dano causado por ato lícito, quando o prejuízo é anormal e específico.
+  - Resposta: Certo
+  - Explicação: A responsabilidade objetiva não exige ilicitude. Se um ato lícito impõe a alguém um ônus anormal e especial, o Estado indeniza.
+
+- [ ] `da-responsabilidade p6-7` (obra-publica): Uma obra pública, bem executada pela empreiteira contratada, provoca rachaduras na casa vizinha só pela sua realização. Quem responde perante o vizinho?
+  - Resposta: O Estado, de forma objetiva, pelo só fato da obra
+  - Explicação: Dano pelo só fato da obra é imputado ao Estado, de forma objetiva. Se o dano vem de culpa na execução, a empreiteira responde.
+
+### Farol
+
+- [ ] `da-responsabilidade farol-3` (excludentes): A culpa concorrente da vítima exclui a responsabilidade do Estado.
+  - Resposta: Errado
+  - Explicação: Culpa concorrente só atenua: a indenização é reduzida. Exclui a culpa exclusiva da vítima.
+
+- [ ] `da-responsabilidade farol-4` (teorias): Em que teoria a vítima prova a falta do serviço, mas não a culpa de um agente identificado?
+  - Resposta: Culpa administrativa
+  - Explicação: Na culpa administrativa (faute du service) a culpa é do serviço, anônima. No risco administrativo, nem isso se prova.
+
+- [ ] `da-responsabilidade farol-9` (risco-integral): Para boa parte da doutrina, o dano nuclear segue o risco integral: nem a força maior afasta a responsabilidade.
+  - Resposta: Certo
+  - Explicação: A CF diz que a responsabilidade por dano nuclear independe de culpa. Parte da doutrina vai além e afasta também as excludentes.
+
+### Jurisprudência
+
+- [ ] `da-responsabilidade p2-3` (nao-usuario): Para o STF, a concessionária de transporte responde objetivamente também perante quem não é usuário do serviço, como o pedestre atropelado.
+  - Resposta: Certo
+  - Explicação: No RE 591.874 o STF decidiu que a responsabilidade objetiva da prestadora alcança usuários e não usuários do serviço.
+
+- [ ] `da-responsabilidade p2-8` (cartorios): Para o STF, o Estado responde objetivamente pelos danos que tabeliães e registradores causarem a terceiros no exercício da função.
+  - Resposta: Certo
+  - Explicação: No Tema 777, o STF fixou a responsabilidade objetiva do Estado pelos atos de notários e registradores, com regresso em caso de dolo ou culpa.
+
+- [ ] `da-responsabilidade p4-2` (tema-592): Para o STF, o Estado responde pela morte de detento:
+  - Resposta: Quando descumpre o dever específico de proteção, de forma objetiva
+  - Explicação: No Tema 592 (RE 841.526), o STF fixou que o Estado responde pela morte do detento quando falha no dever específico de protegê-lo.
+
+- [ ] `da-responsabilidade p4-4` (tema-592): Para o STF, a responsabilidade objetiva do art. 37, § 6º, também alcança omissões, quando o Estado tinha o dever específico de agir.
+  - Resposta: Certo
+  - Explicação: No Tema 592 o STF aplicou o art. 37, § 6º, à omissão: descumprido o dever específico de proteção, o Estado responde de forma objetiva.
+
+- [ ] `da-responsabilidade p4-5` (tema-362): Um preso foge e, três anos depois, em outra cidade, comete um roubo. Para o STF, o Estado responde pelo roubo?
+  - Resposta: Não, se não houver nexo causal direto entre a fuga e o crime
+  - Explicação: No Tema 362 o STF exige nexo causal direto entre a fuga e o dano. Crime muito tempo depois, sem ligação com a fuga, não gera responsabilidade.
+
+- [ ] `da-responsabilidade p4-9` (escola): O Estado responde objetivamente por aluno ferido por colega dentro de escola pública, porque tem dever de guarda.
+  - Resposta: Certo
+  - Explicação: O STF reconhece o dever de guarda e vigilância sobre alunos de escola pública (RE 109.615). O dano ali dentro é omissão específica.
+
+- [ ] `da-responsabilidade p5-2` (tema-940): Pela tese do STF, a vítima pode escolher processar diretamente o servidor que causou o dano no serviço.
+  - Resposta: Errado
+  - Explicação: No Tema 940 o STF fixou a dupla garantia: a vítima aciona o Estado ou a prestadora; o agente só responde a eles, em regresso.
+
+- [ ] `da-responsabilidade p5-3` (tema-940): Pelo Tema 940 do STF, a ação por dano causado por agente público no serviço deve ser proposta contra:
+  - Resposta: O Estado ou a pessoa jurídica prestadora de serviço público
+  - Explicação: A dupla garantia protege a vítima, que tem um devedor solvente, e o agente, que só responde ao Estado se agiu com dolo ou culpa.
+
+- [ ] `da-responsabilidade farol-1` (tema-940): A vítima de agressão por um policial em serviço processa o policial e o Estado na mesma ação. Pelo STF:
+  - Resposta: Só o Estado é parte legítima; o policial responde a ele, em regresso
+  - Explicação: É a dupla garantia do Tema 940: o agente não responde diretamente à vítima, só ao Estado, em regresso, se agiu com dolo ou culpa.
+
+- [ ] `da-responsabilidade farol-7` (tema-592): Para o STF, o Estado responde pela morte de detento, salvo se provar que não tinha como evitá-la.
+  - Resposta: Certo
+  - Explicação: No Tema 592, a responsabilidade decorre do dever específico de proteção. Se o Estado prova que não podia agir, rompe-se o nexo.
+
+- [ ] `da-responsabilidade farol-8` (tema-362): Crime cometido por foragido do sistema prisional gera sempre responsabilidade do Estado, pela falha na custódia.
+  - Resposta: Errado
+  - Explicação: O Tema 362 exige nexo causal direto entre a fuga e o dano.
+
+- [ ] `da-responsabilidade farol-11` (tema-897): Para o STF, é imprescritível a ação de ressarcimento ao erário fundada em ato doloso de improbidade.
+  - Resposta: Certo
+  - Explicação: No Tema 897 o STF separou: o ressarcimento por ato doloso de improbidade é imprescritível; por ilícito civil comum, prescreve.
