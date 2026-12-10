@@ -103,6 +103,15 @@ describe('lerDispositivo', () => {
     expect(DECISOES_CONHECIDAS['8429']['art12.p1']).toMatch(/ADI 7236/);
     expect(lerDispositivo('8429', 'art12.p1', 'texto sem nota').situacao).toBe('decisaoJudicial');
   });
+  it('Lei 14.133: "Vide Decreto" que atualiza valores mantém o dispositivo vigente, sem a nota', () => {
+    const bruto =
+      'para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras; (Vide Decreto nº 12.343, de 30/12/2024)';
+    expect(lerDispositivo('14133', 'art75.II', bruto)).toEqual({
+      texto:
+        'para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras;',
+      situacao: 'vigente',
+    });
+  });
   it('sem decisão e sem nota, vigente e sem notas no texto', () => {
     expect(lerDispositivo('8112', 'art132.IV', 'improbidade administrativa;')).toEqual({
       texto: 'improbidade administrativa;',

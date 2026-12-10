@@ -1,0 +1,399 @@
+{
+  "fonte": "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.html",
+  "extraidoEm": "2026-12-09",
+  "atualizadoAte": "Lei nº 15.266, de 21/11/2025",
+  "dispositivos": {
+    "art5.caput": {
+      "texto": "Na aplicação desta Lei, serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável, assim como as disposições do Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de Introdução às Normas do Direito Brasileiro).",
+      "situacao": "vigente"
+    },
+    "art6.XL": {
+      "texto": "leilão: modalidade de licitação para alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance;",
+      "situacao": "vigente"
+    },
+    "art6.XLI": {
+      "texto": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns, cujo critério de julgamento poderá ser o de menor preço ou o de maior desconto;",
+      "situacao": "vigente"
+    },
+    "art6.XLII": {
+      "texto": "diálogo competitivo: modalidade de licitação para contratação de obras, serviços e compras em que a Administração Pública realiza diálogos com licitantes previamente selecionados mediante critérios objetivos, com o intuito de desenvolver uma ou mais alternativas capazes de atender às suas necessidades, devendo os licitantes apresentar proposta final após o encerramento dos diálogos;",
+      "situacao": "vigente"
+    },
+    "art6.XXXIX": {
+      "texto": "concurso: modalidade de licitação para escolha de trabalho técnico, científico ou artístico, cujo critério de julgamento será o de melhor técnica ou conteúdo artístico, e para concessão de prêmio ou remuneração ao vencedor;",
+      "situacao": "vigente"
+    },
+    "art6.XXXVIII": {
+      "texto": "concorrência: modalidade de licitação para contratação de bens e serviços especiais e de obras e serviços comuns e especiais de engenharia, cujo critério de julgamento poderá ser:",
+      "situacao": "vigente"
+    },
+    "art7.caput": {
+      "texto": "Caberá à autoridade máxima do órgão ou da entidade, ou a quem as normas de organização administrativa indicarem, promover gestão por competências e designar agentes públicos para o desempenho das funções essenciais à execução desta Lei que preencham os seguintes requisitos:",
+      "situacao": "vigente"
+    },
+    "art7.I": {
+      "texto": "sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da Administração Pública;",
+      "situacao": "vigente"
+    },
+    "art7.III": {
+      "texto": "não sejam cônjuge ou companheiro de licitantes ou contratados habituais da Administração nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o terceiro grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.",
+      "situacao": "vigente"
+    },
+    "art7.p1": {
+      "texto": "A autoridade referida no caput deste artigo deverá observar o princípio da segregação de funções, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos, de modo a reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na respectiva contratação.",
+      "situacao": "vigente"
+    },
+    "art8.caput": {
+      "texto": "A licitação será conduzida por agente de contratação, pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação.",
+      "situacao": "vigente"
+    },
+    "art8.p1": {
+      "texto": "O agente de contratação será auxiliado por equipe de apoio e responderá individualmente pelos atos que praticar, salvo quando induzido a erro pela atuação da equipe.",
+      "situacao": "vigente"
+    },
+    "art8.p2": {
+      "texto": "Em licitação que envolva bens ou serviços especiais, desde que observados os requisitos estabelecidos no art. 7º desta Lei, o agente de contratação poderá ser substituído por comissão de contratação formada por, no mínimo, 3 (três) membros, que responderão solidariamente por todos os atos praticados pela comissão, ressalvado o membro que expressar posição individual divergente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão.",
+      "situacao": "vigente"
+    },
+    "art8.p5": {
+      "texto": "Em licitação na modalidade pregão, o agente responsável pela condução do certame será designado pregoeiro.",
+      "situacao": "vigente"
+    },
+    "art14.caput": {
+      "texto": "Não poderão disputar licitação ou participar da execução de contrato, direta ou indiretamente:",
+      "situacao": "vigente"
+    },
+    "art14.I": {
+      "texto": "autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou jurídica, quando a licitação versar sobre obra, serviços ou fornecimento de bens a ele relacionados;",
+      "situacao": "vigente"
+    },
+    "art14.III": {
+      "texto": "pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de participar da licitação em decorrência de sanção que lhe foi imposta;",
+      "situacao": "vigente"
+    },
+    "art14.IV": {
+      "texto": "aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, devendo essa proibição constar expressamente do edital de licitação;",
+      "situacao": "vigente"
+    },
+    "art17.caput": {
+      "texto": "O processo de licitação observará as seguintes fases, em sequência:",
+      "situacao": "vigente"
+    },
+    "art17.I": {
+      "texto": "preparatória;",
+      "situacao": "vigente"
+    },
+    "art17.II": {
+      "texto": "de divulgação do edital de licitação;",
+      "situacao": "vigente"
+    },
+    "art17.III": {
+      "texto": "de apresentação de propostas e lances, quando for o caso;",
+      "situacao": "vigente"
+    },
+    "art17.IV": {
+      "texto": "de julgamento;",
+      "situacao": "vigente"
+    },
+    "art17.p1": {
+      "texto": "A fase referida no inciso V do caput deste artigo poderá, mediante ato motivado com explicitação dos benefícios decorrentes, anteceder as fases referidas nos incisos III e IV do caput deste artigo, desde que expressamente previsto no edital de licitação.",
+      "situacao": "vigente"
+    },
+    "art17.p2": {
+      "texto": "As licitações serão realizadas preferencialmente sob a forma eletrônica, admitida a utilização da forma presencial, desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo.",
+      "situacao": "vigente"
+    },
+    "art17.V": {
+      "texto": "de habilitação;",
+      "situacao": "vigente"
+    },
+    "art17.VI": {
+      "texto": "recursal;",
+      "situacao": "vigente"
+    },
+    "art17.VII": {
+      "texto": "de homologação.",
+      "situacao": "vigente"
+    },
+    "art28.caput": {
+      "texto": "São modalidades de licitação:",
+      "situacao": "vigente"
+    },
+    "art28.I": {
+      "texto": "pregão;",
+      "situacao": "vigente"
+    },
+    "art28.II": {
+      "texto": "concorrência;",
+      "situacao": "vigente"
+    },
+    "art28.III": {
+      "texto": "concurso;",
+      "situacao": "vigente"
+    },
+    "art28.IV": {
+      "texto": "leilão;",
+      "situacao": "vigente"
+    },
+    "art28.p2": {
+      "texto": "É vedada a criação de outras modalidades de licitação ou, ainda, a combinação daquelas referidas no caput deste artigo.",
+      "situacao": "vigente"
+    },
+    "art28.V": {
+      "texto": "diálogo competitivo.",
+      "situacao": "vigente"
+    },
+    "art29.caput": {
+      "texto": "A concorrência e o pregão seguem o rito procedimental comum a que se refere o art. 17 desta Lei, adotando-se o pregão sempre que o objeto possuir padrões de desempenho e qualidade que possam ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado.",
+      "situacao": "vigente"
+    },
+    "art29.pu": {
+      "texto": "O pregão não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual e de obras e serviços de engenharia, exceto os serviços de engenharia de que trata a alínea \"a\" do inciso XXI do caput do art. 6º desta Lei.",
+      "situacao": "vigente"
+    },
+    "art33.caput": {
+      "texto": "O julgamento das propostas será realizado de acordo com os seguintes critérios:",
+      "situacao": "vigente"
+    },
+    "art33.I": {
+      "texto": "menor preço;",
+      "situacao": "vigente"
+    },
+    "art33.II": {
+      "texto": "maior desconto;",
+      "situacao": "vigente"
+    },
+    "art33.III": {
+      "texto": "melhor técnica ou conteúdo artístico;",
+      "situacao": "vigente"
+    },
+    "art33.IV": {
+      "texto": "técnica e preço;",
+      "situacao": "vigente"
+    },
+    "art33.V": {
+      "texto": "maior lance, no caso de leilão;",
+      "situacao": "vigente"
+    },
+    "art33.VI": {
+      "texto": "maior retorno econômico.",
+      "situacao": "vigente"
+    },
+    "art62.caput": {
+      "texto": "A habilitação é a fase da licitação em que se verifica o conjunto de informações e documentos necessários e suficientes para demonstrar a capacidade do licitante de realizar o objeto da licitação, dividindo-se em:",
+      "situacao": "vigente"
+    },
+    "art62.I": {
+      "texto": "jurídica;",
+      "situacao": "vigente"
+    },
+    "art62.II": {
+      "texto": "técnica;",
+      "situacao": "vigente"
+    },
+    "art62.III": {
+      "texto": "fiscal, social e trabalhista;",
+      "situacao": "vigente"
+    },
+    "art62.IV": {
+      "texto": "econômico-financeira.",
+      "situacao": "vigente"
+    },
+    "art63.II": {
+      "texto": "será exigida a apresentação dos documentos de habilitação apenas pelo licitante vencedor, exceto quando a fase de habilitação anteceder a de julgamento;",
+      "situacao": "vigente"
+    },
+    "art63.III": {
+      "texto": "serão exigidos os documentos relativos à regularidade fiscal, em qualquer caso, somente em momento posterior ao julgamento das propostas, e apenas do licitante mais bem classificado;",
+      "situacao": "vigente"
+    },
+    "art66.caput": {
+      "texto": "A habilitação jurídica visa a demonstrar a capacidade de o licitante exercer direitos e assumir obrigações, e a documentação a ser apresentada por ele limita-se à comprovação de existência jurídica da pessoa e, quando cabível, de autorização para o exercício da atividade a ser contratada.",
+      "situacao": "vigente"
+    },
+    "art69.caput": {
+      "texto": "A habilitação econômico-financeira visa a demonstrar a aptidão econômica do licitante para cumprir as obrigações decorrentes do futuro contrato, devendo ser comprovada de forma objetiva, por coeficientes e índices econômicos previstos no edital, devidamente justificados no processo licitatório, e será restrita à apresentação da seguinte documentação:",
+      "situacao": "vigente"
+    },
+    "art69.I": {
+      "texto": "balanço patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis dos 2 (dois) últimos exercícios sociais;",
+      "situacao": "vigente"
+    },
+    "art71.caput": {
+      "texto": "Encerradas as fases de julgamento e habilitação, e exauridos os recursos administrativos, o processo licitatório será encaminhado à autoridade superior, que poderá:",
+      "situacao": "vigente"
+    },
+    "art71.II": {
+      "texto": "revogar a licitação por motivo de conveniência e oportunidade;",
+      "situacao": "vigente"
+    },
+    "art71.III": {
+      "texto": "proceder à anulação da licitação, de ofício ou mediante provocação de terceiros, sempre que presente ilegalidade insanável;",
+      "situacao": "vigente"
+    },
+    "art71.IV": {
+      "texto": "adjudicar o objeto e homologar a licitação.",
+      "situacao": "vigente"
+    },
+    "art74.caput": {
+      "texto": "É inexigível a licitação quando inviável a competição, em especial nos casos de:",
+      "situacao": "vigente"
+    },
+    "art74.I": {
+      "texto": "aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos;",
+      "situacao": "vigente"
+    },
+    "art74.II": {
+      "texto": "contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública;",
+      "situacao": "vigente"
+    },
+    "art74.III": {
+      "texto": "contratação dos seguintes serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, vedada a inexigibilidade para serviços de publicidade e divulgação:",
+      "situacao": "vigente"
+    },
+    "art74.IV": {
+      "texto": "objetos que devam ou possam ser contratados por meio de credenciamento;",
+      "situacao": "vigente"
+    },
+    "art74.p3": {
+      "texto": "Para fins do disposto no inciso III do caput deste artigo, considera-se de notória especialização o profissional ou a empresa cujo conceito no campo de sua especialidade, decorrente de desempenho anterior, estudos, experiência, publicações, organização, aparelhamento, equipe técnica ou outros requisitos relacionados com suas atividades, permita inferir que o seu trabalho é essencial e reconhecidamente adequado à plena satisfação do objeto do contrato.",
+      "situacao": "vigente"
+    },
+    "art74.p4": {
+      "texto": "Nas contratações com fundamento no inciso III do caput deste artigo, é vedada a subcontratação de empresas ou a atuação de profissionais distintos daqueles que tenham justificado a inexigibilidade.",
+      "situacao": "vigente"
+    },
+    "art74.V": {
+      "texto": "aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha.",
+      "situacao": "vigente"
+    },
+    "art75.caput": {
+      "texto": "É dispensável a licitação:",
+      "situacao": "vigente"
+    },
+    "art75.I": {
+      "texto": "para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores;",
+      "situacao": "vigente"
+    },
+    "art75.II": {
+      "texto": "para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras;",
+      "situacao": "vigente"
+    },
+    "art75.III": {
+      "texto": "para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano, quando se verificar que naquela licitação:",
+      "situacao": "vigente"
+    },
+    "art75.p2": {
+      "texto": "Os valores referidos nos incisos I e II do caput deste artigo serão duplicados para compras, obras e serviços contratados por consórcio público ou por autarquia ou fundação qualificadas como agências executivas na forma da lei.",
+      "situacao": "vigente"
+    },
+    "art75.VII": {
+      "texto": "nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou de grave perturbação da ordem;",
+      "situacao": "vigente"
+    },
+    "art105.caput": {
+      "texto": "A duração dos contratos regidos por esta Lei será a prevista em edital, e deverão ser observadas, no momento da contratação e a cada exercício financeiro, a disponibilidade de créditos orçamentários, bem como a previsão no plano plurianual, quando ultrapassar 1 (um) exercício financeiro.",
+      "situacao": "vigente"
+    },
+    "art106.caput": {
+      "texto": "A Administração poderá celebrar contratos com prazo de até 5 (cinco) anos nas hipóteses de serviços e fornecimentos contínuos, observadas as seguintes diretrizes:",
+      "situacao": "vigente"
+    },
+    "art106.III": {
+      "texto": "a Administração terá a opção de extinguir o contrato, sem ônus, quando não dispuser de créditos orçamentários para sua continuidade ou quando entender que o contrato não mais lhe oferece vantagem.",
+      "situacao": "vigente"
+    },
+    "art107.caput": {
+      "texto": "Os contratos de serviços e fornecimentos contínuos poderão ser prorrogados sucessivamente, respeitada a vigência máxima decenal, desde que haja previsão em edital e que a autoridade competente ateste que as condições e os preços permanecem vantajosos para a Administração, permitida a negociação com o contratado ou a extinção contratual sem ônus para qualquer das partes.",
+      "situacao": "vigente"
+    },
+    "art124.caput": {
+      "texto": "Os contratos regidos por esta Lei poderão ser alterados, com as devidas justificativas, nos seguintes casos:",
+      "situacao": "vigente"
+    },
+    "art124.I": {
+      "texto": "unilateralmente pela Administração:",
+      "situacao": "vigente"
+    },
+    "art124.I.a": {
+      "texto": "quando houver modificação do projeto ou das especificações, para melhor adequação técnica a seus objetivos;",
+      "situacao": "vigente"
+    },
+    "art124.I.b": {
+      "texto": "quando for necessária a modificação do valor contratual em decorrência de acréscimo ou diminuição quantitativa de seu objeto, nos limites permitidos por esta Lei;",
+      "situacao": "vigente"
+    },
+    "art124.II": {
+      "texto": "por acordo entre as partes:",
+      "situacao": "vigente"
+    },
+    "art125.caput": {
+      "texto": "Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento).",
+      "situacao": "vigente"
+    },
+    "art155.caput": {
+      "texto": "O licitante ou o contratado será responsabilizado administrativamente pelas seguintes infrações:",
+      "situacao": "vigente"
+    },
+    "art155.I": {
+      "texto": "dar causa à inexecução parcial do contrato;",
+      "situacao": "vigente"
+    },
+    "art155.III": {
+      "texto": "dar causa à inexecução total do contrato;",
+      "situacao": "vigente"
+    },
+    "art155.IX": {
+      "texto": "fraudar a licitação ou praticar ato fraudulento na execução do contrato;",
+      "situacao": "vigente"
+    },
+    "art155.VIII": {
+      "texto": "apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a licitação ou a execução do contrato;",
+      "situacao": "vigente"
+    },
+    "art156.caput": {
+      "texto": "Serão aplicadas ao responsável pelas infrações administrativas previstas nesta Lei as seguintes sanções:",
+      "situacao": "vigente"
+    },
+    "art156.I": {
+      "texto": "advertência;",
+      "situacao": "vigente"
+    },
+    "art156.II": {
+      "texto": "multa;",
+      "situacao": "vigente"
+    },
+    "art156.III": {
+      "texto": "impedimento de licitar e contratar;",
+      "situacao": "vigente"
+    },
+    "art156.IV": {
+      "texto": "declaração de inidoneidade para licitar ou contratar.",
+      "situacao": "vigente"
+    },
+    "art156.p2": {
+      "texto": "A sanção prevista no inciso I do caput deste artigo será aplicada exclusivamente pela infração administrativa prevista no inciso I do caput do art. 155 desta Lei, quando não se justificar a imposição de penalidade mais grave.",
+      "situacao": "vigente"
+    },
+    "art156.p3": {
+      "texto": "A sanção prevista no inciso II do caput deste artigo, calculada na forma do edital ou do contrato, não poderá ser inferior a 0,5% (cinco décimos por cento) nem superior a 30% (trinta por cento) do valor do contrato licitado ou celebrado com contratação direta e será aplicada ao responsável por qualquer das infrações administrativas previstas no art. 155 desta Lei.",
+      "situacao": "vigente"
+    },
+    "art156.p4": {
+      "texto": "A sanção prevista no inciso III do caput deste artigo será aplicada ao responsável pelas infrações administrativas previstas nos incisos II, III, IV, V, VI e VII do caput do art. 155 desta Lei, quando não se justificar a imposição de penalidade mais grave, e impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta do ente federativo que tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos.",
+      "situacao": "vigente"
+    },
+    "art156.p5": {
+      "texto": "A sanção prevista no inciso IV do caput deste artigo será aplicada ao responsável pelas infrações administrativas previstas nos incisos VIII, IX, X, XI e XII do caput do art. 155 desta Lei, bem como pelas infrações administrativas previstas nos incisos II, III, IV, V, VI e VII do caput do referido artigo que justifiquem a imposição de penalidade mais grave que a sanção referida no § 4º deste artigo, e impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos.",
+      "situacao": "vigente"
+    },
+    "art156.p7": {
+      "texto": "As sanções previstas nos incisos I, III e IV do caput deste artigo poderão ser aplicadas cumulativamente com a prevista no inciso II do caput deste artigo.",
+      "situacao": "vigente"
+    },
+    "art156.p9": {
+      "texto": "A aplicação das sanções previstas no caput deste artigo não exclui, em hipótese alguma, a obrigação de reparação integral do dano causado à Administração Pública.",
+      "situacao": "vigente"
+    }
+  }
+}

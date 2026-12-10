@@ -40,7 +40,7 @@ Critério: o que mais cai nas três carreiras e **pode ser conferido contra a le
 
 1. **Servidor público (Lei 8.112):** alto nas três carreiras, todo em letra de lei, e continua o módulo de Administração Pública de Constitucional.
 2. **Improbidade administrativa (Lei 8.429):** "questão certa" (F3), refeita pela Lei 14.230/2021: é onde a letra da lei mais pega quem estudou pelo texto antigo.
-3. **Licitações e contratos (Lei 14.133):** o tema mais cobrado no geral (F3, F5, F7). A API do Senado já entrega essa lei dispositivo por dispositivo.
+3. **Licitações e contratos (Lei 14.133):** o tema mais cobrado no geral (F3, F5, F7). Feito, em revisão (`da-licitacoes`, seção 4.1); o texto vem da Câmara, como o das outras leis.
 4. **Atos administrativos:** doutrina; precisa da regra de conferência própria.
 5. **Poderes administrativos.**
 6. **Processo administrativo (Lei 9.784).**
@@ -79,6 +79,20 @@ As chaves têm o prefixo da lei (`8112:`, `8429:`, `cf:`), no formato de `src/co
 | 6. Independência e prescrição       | Sanção sem dano, contas aprovadas, prescrição de 8 anos, suspensão, interrupção | `8429:art21.caput`, `art21.I`, `II`, `art21.p3`, `art23.caput`, `art23.p1`, `art23.p4.I` a `V`, `art23.p5` | lacuna de lei, certo ou errado, caso concreto                |
 | Farol                               | Mistura das seis partes, nível ≥ 3                                              | as mesmas                                                                                                  | todos                                                        |
 
+## 4.1. Módulo 3: Licitações e contratos (Lei 14.133)
+
+Desenho em `docs/superpowers/specs/2026-12-09-licitacoes-design.md`. Sete partes e o farol, 74 questões, chaves com prefixo `14133:`.
+
+| Parte                                  | O que cobra                                                                                 | Base principal                                     |
+| -------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| 1. Princípios e agentes de contratação | Princípios do art. 5º, segregação de funções, agente de contratação, quem não pode disputar | `art5.caput`, `art7`, `art8`, `art14`              |
+| 2. Modalidades                         | As cinco modalidades, o que cada uma contrata, proibição de criar ou combinar               | `art6.XXXVIII` a `XLII`, `art28`, `art29`          |
+| 3. Critérios de julgamento e fases     | Seis critérios, sete fases em sequência, inversão da habilitação, anular e revogar          | `art33`, `art17`, `art71`                          |
+| 4. Contratação direta                  | Inexigibilidade (competição inviável) e dispensa; a regra dos limites de valor              | `art74`, `art75.I`, `II`, `III`, `VII`, `art75.p2` |
+| 5. Habilitação                         | As quatro espécies, documentos só do vencedor, regularidade fiscal depois                   | `art62`, `art63.II`, `III`, `art66`, `art69`       |
+| 6. Contratos: duração e alterações     | Até 5 anos, prorrogação até 10, alteração unilateral, 25% e 50%                             | `art105` a `art107`, `art124`, `art125`            |
+| 7. Infrações e sanções                 | Quatro sanções, impedimento até 3 anos, inidoneidade de 3 a 6, multa                        | `art155`, `art156`                                 |
+
 ## 5. Dúvidas para o fundador
 
 1. **Incidência:** os números da seção 2 são estimativas; vale conferir com provas recentes, como no doc 15.
@@ -88,3 +102,5 @@ As chaves têm o prefixo da lei (`8112:`, `8429:`, `cf:`), no formato de `src/co
 5. **Ordem:** licitações tem mais incidência que improbidade (seção 3). A ordem segue a escolha do fundador; trocar é mudar só o catálogo.
 6. **Estatutos estaduais e municipais:** a Lei 8.112 vale para servidores federais. Em concursos estaduais e municipais cai o estatuto local; o módulo diz isso no nome.
 7. ~~**Diagnóstico:**~~ resolvido: o diagnóstico tem 3 questões de Administrativo (docs/superpowers/specs/2026-12-09-diagnostico-administrativo-design.md). Conferir se os três assuntos (agente público, requisitos da Lei 8.112, improbidade só com dolo) medem bem o ponto de partida.
+8. **Valores da dispensa (Lei 14.133, art. 75, I e II):** um decreto atualiza os valores todo ano. O módulo de Licitações cobra só a regra (obras e engenharia com o dobro do limite de compras; duplicação para consórcio e agência executiva), e um teste reprova questão `da-*` com "100.000" ou "50.000". Conferir se vale cobrar o valor do decreto do ano.
+9. **Emergência e calamidade (Lei 14.133, art. 75, VIII):** a página da Câmara marca o inciso com decisão judicial, e ele ficou fora do módulo. Conferir a decisão.

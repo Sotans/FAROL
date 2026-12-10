@@ -1,0 +1,1109 @@
+{
+  "id": "da-licitacoes",
+  "materia": "administrativo",
+  "nome": "Licitações e contratos (Lei 14.133)",
+  "incidencia": 0.2,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/20-mapa-direito-administrativo.md, seções 1 e 4",
+    "Lei 14.133/2021, texto atualizado da Câmara dos Deputados (até a Lei nº 15.266/2025)",
+    "docs/superpowers/specs/2026-12-09-licitacoes-design.md"
+  ],
+  "duvidas": [
+    "Incidência 0,2 é hipótese (doc 20, seção 2): licitações é o tema mais cobrado nas fontes do mapa.",
+    "Valores da dispensa (art. 75, I e II): um decreto os atualiza todo ano; o módulo cobra só a regra (obras com o dobro do limite de compras; duplicação do § 2º). Um teste impede os números no texto.",
+    "Art. 75, VIII (emergência e calamidade) aparece na Câmara com nota de decisão judicial e ficou fora.",
+    "Contratos ficaram numa parte só (duração e alterações). Se a revisão pedir, dá para abrir um módulo de contratos depois."
+  ],
+  "partes": [
+    {
+      "nome": "Princípios e agentes de contratação",
+      "nuance": "Os princípios do art. 5º, a segregação de funções, o agente de contratação, o pregoeiro e quem não pode disputar.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A Lei 14.133 lista, entre os princípios da licitação, o planejamento, a segregação de funções e o desenvolvimento nacional sustentável.",
+          "certo": true,
+          "explicacao": "O art. 5º soma aos princípios clássicos outros novos, como o do planejamento, o da segregação de funções e o do desenvolvimento nacional sustentável.",
+          "dica": "A lista do art. 5º é longa.",
+          "base": ["14133:art5.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A autoridade referida no caput deste artigo deverá observar o princípio da ___, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos",
+          "opcoes": ["hierarquia", "segregação de funções", "continuidade do serviço público"],
+          "correta": 1,
+          "explicacao": "Segregar funções é não deixar o mesmo agente atuar ao mesmo tempo nas etapas mais arriscadas, para reduzir erros ocultos e fraudes.",
+          "dica": "Separar quem faz de quem confere.",
+          "base": ["14133:art7.p1"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Quem conduz a licitação, pela Lei 14.133?",
+          "opcoes": [
+            "Uma comissão de licitação com cinco membros, sempre",
+            "O próprio ordenador de despesas",
+            "O agente de contratação, designado entre servidores efetivos ou empregados públicos dos quadros permanentes",
+            "Qualquer servidor comissionado indicado pelo prefeito"
+          ],
+          "correta": 2,
+          "explicacao": "O art. 8º põe a licitação nas mãos do agente de contratação, escolhido entre servidores efetivos ou empregados públicos permanentes.",
+          "dica": "A lei criou uma figura nova.",
+          "base": ["14133:art8.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Em licitação na modalidade pregão, o agente responsável pela condução do certame será designado ___.",
+          "opcoes": ["pregoeiro", "leiloeiro", "agente de habilitação"],
+          "correta": 0,
+          "explicacao": "No pregão, o agente de contratação recebe o nome de pregoeiro.",
+          "dica": "O nome vem da modalidade.",
+          "base": ["14133:art8.p5"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O agente de contratação responde individualmente pelos atos que praticar, mesmo quando induzido a erro pela equipe de apoio.",
+          "certo": false,
+          "explicacao": "O § 1º do art. 8º diz que ele responde individualmente, \"salvo quando induzido a erro pela atuação da equipe\".",
+          "dica": "Há uma exceção no próprio parágrafo.",
+          "base": ["14133:art8.p1"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Como deve ser essa comissão?",
+          "contexto": "Um órgão vai licitar um serviço especial e prefere uma comissão em vez de um único agente de contratação.",
+          "opcoes": [
+            "Ter, no mínimo, 3 membros, que respondem solidariamente pelos atos da comissão",
+            "Ter exatamente 5 membros, cada um respondendo só pelo seu voto",
+            "Ter 2 membros e um suplente",
+            "Ser formada só por advogados públicos"
+          ],
+          "correta": 0,
+          "explicacao": "O § 2º do art. 8º admite comissão de no mínimo 3 membros em bens ou serviços especiais; eles respondem solidariamente, salvo quem registrar posição divergente.",
+          "dica": "Pense no número mínimo para uma comissão.",
+          "base": ["14133:art8.p2"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Pode disputar a licitação? Arraste.",
+          "colunas": ["Não pode disputar", "Pode disputar"],
+          "itens": [
+            {
+              "texto": "Autor do projeto básico da própria obra licitada",
+              "coluna": 0
+            },
+            {
+              "texto": "Empresa punida com impedimento ainda em vigor",
+              "coluna": 0
+            },
+            {
+              "texto": "Parente até o terceiro grau do agente que conduz a licitação",
+              "coluna": 0
+            },
+            {
+              "texto": "Empresa nova, sem contrato anterior com o órgão",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 14 afasta o autor do projeto, quem está sob sanção e quem tem vínculo ou parentesco até o terceiro grau com agentes da licitação.",
+          "dica": "Quem tem conflito de interesse fica de fora.",
+          "base": ["14133:art14.caput", "14133:art14.I", "14133:art14.III", "14133:art14.IV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Os agentes que atuam nas licitações devem ser, preferencialmente, servidores efetivos ou empregados públicos dos quadros permanentes.",
+          "certo": true,
+          "explicacao": "O art. 7º, I, fala em \"preferencialmente\". Para o agente de contratação do art. 8º, a lei é mais rígida: ele vem dos quadros permanentes.",
+          "dica": "Repare no advérbio.",
+          "base": ["14133:art7.I"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Pelo art. 7º, III, quem é designado para funções da licitação não pode:",
+          "opcoes": [
+            "Ter outro cargo público",
+            "Ser cônjuge ou parente, até o terceiro grau, de licitantes ou contratados habituais",
+            "Ter mais de 10 anos de serviço",
+            "Ter trabalhado em empresa privada"
+          ],
+          "correta": 1,
+          "explicacao": "O inciso III afasta cônjuges, companheiros e parentes até o terceiro grau de licitantes ou contratados habituais, além de outros vínculos.",
+          "dica": "A preocupação é o conflito de interesses.",
+          "base": ["14133:art7.III"]
+        }
+      ]
+    },
+    {
+      "nome": "Modalidades",
+      "nuance": "As cinco modalidades do art. 28, o que cada uma contrata e a proibição de criar ou combinar modalidades.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É modalidade de licitação na Lei 14.133? Arraste.",
+          "colunas": ["É modalidade", "Não é modalidade"],
+          "itens": [
+            {
+              "texto": "Pregão",
+              "coluna": 0
+            },
+            {
+              "texto": "Diálogo competitivo",
+              "coluna": 0
+            },
+            {
+              "texto": "Leilão",
+              "coluna": 0
+            },
+            {
+              "texto": "Tomada de preços",
+              "coluna": 1
+            },
+            {
+              "texto": "Convite",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "As modalidades são pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite eram da lei antiga.",
+          "dica": "Duas da lista são da Lei 8.666.",
+          "base": [
+            "14133:art28.caput",
+            "14133:art28.I",
+            "14133:art28.II",
+            "14133:art28.III",
+            "14133:art28.IV",
+            "14133:art28.V"
+          ]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "pregão: modalidade de licitação obrigatória para aquisição de ___",
+          "opcoes": ["bens e serviços comuns", "obras de grande porte", "serviços técnicos especializados"],
+          "correta": 0,
+          "explicacao": "O pregão é obrigatório para bens e serviços comuns, com julgamento por menor preço ou maior desconto.",
+          "dica": "Pregão é para o que é comum.",
+          "base": ["14133:art6.XLI"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 1,
+          "enunciado": "Qual modalidade usar?",
+          "contexto": "Uma prefeitura quer vender caminhões velhos que não servem mais ao serviço.",
+          "opcoes": ["Pregão", "Concurso", "Diálogo competitivo", "Leilão"],
+          "correta": 3,
+          "explicacao": "O leilão serve para alienar imóveis ou móveis inservíveis ou legalmente apreendidos, a quem oferecer o maior lance.",
+          "dica": "A prefeitura está vendendo, não comprando.",
+          "base": ["14133:art6.XL"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Qual modalidade usar?",
+          "contexto": "Um tribunal quer escolher o melhor projeto arquitetônico para sua nova sede e premiar o vencedor.",
+          "opcoes": ["Concurso", "Leilão", "Pregão", "Concorrência com menor preço"],
+          "correta": 0,
+          "explicacao": "O concurso escolhe trabalho técnico, científico ou artístico, julgado por melhor técnica ou conteúdo artístico, com prêmio ou remuneração.",
+          "dica": "Há um prêmio para o melhor trabalho.",
+          "base": ["14133:art6.XXXIX"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A Administração pode combinar duas modalidades, como pregão e concorrência, se o edital justificar.",
+          "certo": false,
+          "explicacao": "O § 2º do art. 28 proíbe \"a criação de outras modalidades de licitação\" e a combinação das que existem.",
+          "dica": "A lista é fechada.",
+          "base": ["14133:art28.p2"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "No diálogo competitivo, a Administração:",
+          "opcoes": [
+            "Escolhe o maior lance para vender um bem",
+            "Dialoga com licitantes pré-selecionados para desenvolver alternativas, e eles apresentam proposta final depois dos diálogos",
+            "Contrata sempre pelo menor preço, sem conversar com ninguém",
+            "Premia um trabalho artístico"
+          ],
+          "correta": 1,
+          "explicacao": "O diálogo competitivo serve quando a Administração precisa conversar com o mercado para chegar a uma solução; as propostas finais vêm depois.",
+          "dica": "O nome descreve o procedimento.",
+          "base": ["14133:art6.XLII"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 3,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "concorrência: modalidade de licitação para contratação de bens e serviços ___ e de obras e serviços comuns e especiais de engenharia",
+          "opcoes": ["comuns", "especiais", "inservíveis"],
+          "correta": 1,
+          "explicacao": "A concorrência é para bens e serviços especiais e para obras e serviços de engenharia, comuns ou especiais.",
+          "dica": "O que é comum vai para o pregão.",
+          "base": ["14133:art6.XXXVIII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O pregão não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual.",
+          "certo": true,
+          "explicacao": "É o parágrafo único do art. 29, que também afasta o pregão de obras e da maior parte dos serviços de engenharia.",
+          "dica": "Trabalho intelectual não é bem comum.",
+          "base": ["14133:art29.pu"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pregão e concorrência seguem qual rito?",
+          "opcoes": [
+            "Ritos diferentes, cada um com suas fases",
+            "O rito do leilão",
+            "Um rito definido em cada edital",
+            "O rito procedimental comum do art. 17"
+          ],
+          "correta": 3,
+          "explicacao": "O art. 29 diz que a concorrência e o pregão seguem o rito comum do art. 17. O que muda entre eles é o objeto.",
+          "dica": "A diferença está no que se contrata.",
+          "base": ["14133:art29.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Critérios de julgamento e fases",
+      "nuance": "Os seis critérios de julgamento, as sete fases em sequência, a habilitação depois do julgamento e a forma eletrônica.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É critério de julgamento do art. 33? Arraste.",
+          "colunas": ["É critério", "Não é critério"],
+          "itens": [
+            {
+              "texto": "Menor preço",
+              "coluna": 0
+            },
+            {
+              "texto": "Maior desconto",
+              "coluna": 0
+            },
+            {
+              "texto": "Técnica e preço",
+              "coluna": 0
+            },
+            {
+              "texto": "Maior retorno econômico",
+              "coluna": 0
+            },
+            {
+              "texto": "Menor prazo de entrega",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 33 lista menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance e maior retorno econômico.",
+          "dica": "Prazo não está entre os critérios.",
+          "base": ["14133:art33.caput", "14133:art33.I", "14133:art33.II", "14133:art33.IV", "14133:art33.VI"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "maior lance, no caso de ___",
+          "opcoes": ["leilão", "pregão", "concurso"],
+          "correta": 0,
+          "explicacao": "O maior lance é o critério do leilão, em que a Administração vende.",
+          "dica": "Quem dá lance quer comprar.",
+          "base": ["14133:art33.V"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Na sequência do art. 17, logo depois do julgamento vem:",
+          "opcoes": [
+            "A divulgação do edital",
+            "A habilitação",
+            "A fase preparatória",
+            "A apresentação de propostas e lances"
+          ],
+          "correta": 1,
+          "explicacao": "A ordem é preparatória, divulgação do edital, propostas e lances, julgamento, habilitação, recursal e homologação.",
+          "dica": "Primeiro se escolhe a melhor proposta.",
+          "base": [
+            "14133:art17.caput",
+            "14133:art17.I",
+            "14133:art17.II",
+            "14133:art17.III",
+            "14133:art17.IV",
+            "14133:art17.V"
+          ]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A habilitação pode vir antes das propostas e do julgamento, por ato motivado, desde que o edital preveja.",
+          "certo": true,
+          "explicacao": "O § 1º do art. 17 permite inverter as fases, com ato motivado que explicite os benefícios e previsão expressa no edital.",
+          "dica": "É exceção, com condições.",
+          "base": ["14133:art17.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "As licitações são feitas preferencialmente na forma presencial, admitida a eletrônica quando motivada.",
+          "certo": false,
+          "explicacao": "É o contrário: o § 2º do art. 17 manda fazer preferencialmente na forma eletrônica; a presencial precisa ser motivada e gravada em áudio e vídeo.",
+          "dica": "Qual forma a lei prefere hoje?",
+          "base": ["14133:art17.p2"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Qual é a última fase do processo de licitação, pelo art. 17?",
+          "opcoes": ["Adjudicação", "Habilitação", "Homologação", "Recursal"],
+          "correta": 2,
+          "explicacao": "A sequência termina na recursal e, por fim, na homologação. A adjudicação aparece junto com ela no art. 71, IV.",
+          "dica": "Vem depois dos recursos.",
+          "base": ["14133:art17.caput", "14133:art17.VI", "14133:art17.VII"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que ela deve fazer?",
+          "contexto": "Terminado o julgamento, a autoridade superior descobre uma ilegalidade que não pode ser corrigida.",
+          "opcoes": [
+            "Revogar a licitação por conveniência",
+            "Homologar e corrigir no contrato",
+            "Mandar repetir só a habilitação",
+            "Anular a licitação"
+          ],
+          "correta": 3,
+          "explicacao": "O art. 71, III, manda anular a licitação, de ofício ou por provocação, sempre que houver ilegalidade insanável.",
+          "dica": "Ilegalidade não se resolve com conveniência.",
+          "base": ["14133:art71.caput", "14133:art71.III"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "O que a autoridade superior pode fazer?",
+          "contexto": "Depois do julgamento, a Administração conclui que a compra deixou de ser conveniente, sem nenhuma ilegalidade.",
+          "opcoes": [
+            "Revogar a licitação por motivo de conveniência e oportunidade",
+            "Anular a licitação por ilegalidade",
+            "Desclassificar todos os licitantes",
+            "Nada: depois do julgamento é obrigatório contratar"
+          ],
+          "correta": 0,
+          "explicacao": "Revogar é desfazer por conveniência e oportunidade (art. 71, II); anular é desfazer por ilegalidade (art. 71, III).",
+          "dica": "Não há ilegalidade, há mudança de interesse.",
+          "base": ["14133:art71.II"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "melhor técnica ou ___",
+          "opcoes": ["menor preço", "maior lance", "conteúdo artístico"],
+          "correta": 2,
+          "explicacao": "Melhor técnica ou conteúdo artístico é o critério do concurso e pode ser usado na concorrência.",
+          "dica": "Pense num trabalho de arte.",
+          "base": ["14133:art33.III"]
+        }
+      ]
+    },
+    {
+      "nome": "Contratação direta: inexigibilidade e dispensa",
+      "nuance": "Inexigível quando a competição é inviável; dispensável quando a lei autoriza. Os casos do art. 74 e do art. 75 e a regra dos valores.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "É inexigível a licitação quando ___",
+          "opcoes": ["inviável a competição", "houver urgência", "o valor for baixo"],
+          "correta": 0,
+          "explicacao": "Inexigibilidade é para quando não há como competir: fornecedor exclusivo, artista consagrado, notória especialização, entre outros.",
+          "dica": "Sem concorrentes possíveis, não há disputa.",
+          "base": ["14133:art74.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Inexigível ou dispensável? Arraste.",
+          "colunas": ["Inexigível (art. 74)", "Dispensável (art. 75)"],
+          "itens": [
+            {
+              "texto": "Comprar de fornecedor exclusivo",
+              "coluna": 0
+            },
+            {
+              "texto": "Contratar artista consagrado pela crítica",
+              "coluna": 0
+            },
+            {
+              "texto": "Contratar em caso de guerra ou grave perturbação da ordem",
+              "coluna": 1
+            },
+            {
+              "texto": "Licitação recente que ficou deserta",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "No art. 74 a competição é inviável. No art. 75 ela seria possível, mas a lei permite dispensar.",
+          "dica": "Dava para competir?",
+          "base": [
+            "14133:art74.caput",
+            "14133:art74.I",
+            "14133:art74.II",
+            "14133:art75.caput",
+            "14133:art75.VII",
+            "14133:art75.III"
+          ]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "É inexigível a licitação para contratar serviços de publicidade com empresa de notória especialização.",
+          "certo": false,
+          "explicacao": "O art. 74, III, admite serviços técnicos de notória especialização, mas veda \"a inexigibilidade para serviços de publicidade e divulgação\".",
+          "dica": "Há uma exceção no fim do inciso.",
+          "base": ["14133:art74.III"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Nos limites de valor da dispensa (art. 75, I e II), como se comparam os dois casos?",
+          "opcoes": [
+            "Os dois limites são iguais",
+            "O limite de compras é o dobro do de obras",
+            "Não há limite de valor na Lei 14.133",
+            "O limite de obras e serviços de engenharia é o dobro do limite de outros serviços e compras"
+          ],
+          "correta": 3,
+          "explicacao": "O inciso I, de obras, engenharia e manutenção de veículos, tem o dobro do limite do inciso II. Os valores são atualizados todo ano por decreto.",
+          "dica": "Obras costumam custar mais.",
+          "base": ["14133:art75.I", "14133:art75.II"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Os limites de valor da dispensa são duplicados para consórcio público e para autarquia ou fundação qualificada como agência executiva.",
+          "certo": true,
+          "explicacao": "É o § 2º do art. 75.",
+          "dica": "Há quem tenha limite maior.",
+          "base": ["14133:art75.p2"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que a lei permite?",
+          "contexto": "Uma licitação feita há 4 meses ficou deserta: ninguém se interessou. O órgão quer contratar mantendo as mesmas condições do edital.",
+          "opcoes": [
+            "Dispensar a licitação, mantidas todas as condições do edital",
+            "Repetir a licitação obrigatoriamente",
+            "Contratar por inexigibilidade",
+            "Contratar com condições diferentes, sem licitar"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 75, III, permite dispensar quando a licitação de menos de 1 ano não teve interessados, desde que se mantenham as condições do edital.",
+          "dica": "O edital não pode mudar.",
+          "base": ["14133:art75.III"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Como o órgão contrata?",
+          "contexto": "Só uma empresa no país fabrica a peça de que o órgão precisa, e ela apresenta atestado de exclusividade.",
+          "opcoes": [
+            "Por dispensa, pelo valor",
+            "Por inexigibilidade, porque a competição é inviável",
+            "Por pregão, porque a peça é bem comum",
+            "Por leilão"
+          ],
+          "correta": 1,
+          "explicacao": "Fornecedor exclusivo torna a competição inviável (art. 74, I); a exclusividade se prova por atestado ou documento idôneo.",
+          "dica": "Com quem mais competiria?",
+          "base": ["14133:art74.I"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Na contratação por notória especialização, a empresa pode subcontratar outra para executar o serviço.",
+          "certo": false,
+          "explicacao": "O § 4º do art. 74 veda a subcontratação e a atuação de profissionais diferentes dos que justificaram a inexigibilidade.",
+          "dica": "A escolha foi pela pessoa certa.",
+          "base": ["14133:art74.p4"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou de ___",
+          "opcoes": ["crise econômica", "grave perturbação da ordem", "mudança de governo"],
+          "correta": 1,
+          "explicacao": "Guerra, estado de defesa, estado de sítio, intervenção federal e grave perturbação da ordem permitem dispensar a licitação.",
+          "dica": "São situações de crise institucional.",
+          "base": ["14133:art75.VII"]
+        }
+      ]
+    },
+    {
+      "nome": "Habilitação",
+      "nuance": "As quatro espécies de habilitação, documentos só do vencedor e regularidade fiscal depois do julgamento.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É espécie de habilitação do art. 62? Arraste.",
+          "colunas": ["É espécie", "Não é espécie"],
+          "itens": [
+            {
+              "texto": "Jurídica",
+              "coluna": 0
+            },
+            {
+              "texto": "Técnica",
+              "coluna": 0
+            },
+            {
+              "texto": "Fiscal, social e trabalhista",
+              "coluna": 0
+            },
+            {
+              "texto": "Econômico-financeira",
+              "coluna": 0
+            },
+            {
+              "texto": "Política",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "A habilitação divide-se em jurídica, técnica, fiscal, social e trabalhista, e econômico-financeira.",
+          "dica": "Uma delas não tem nada a ver com licitação.",
+          "base": ["14133:art62.caput", "14133:art62.I", "14133:art62.II", "14133:art62.III", "14133:art62.IV"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A habilitação é a fase da licitação em que se verifica o conjunto de informações e documentos necessários e suficientes para demonstrar a ___",
+          "opcoes": ["melhor proposta", "vantagem da contratação", "capacidade do licitante"],
+          "correta": 2,
+          "explicacao": "Na habilitação se verifica se o licitante consegue cumprir o contrato. A melhor proposta é escolhida no julgamento.",
+          "dica": "Não é sobre o preço.",
+          "base": ["14133:art62.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Em regra, só o licitante vencedor apresenta os documentos de habilitação.",
+          "certo": true,
+          "explicacao": "O art. 63, II, exige os documentos \"apenas pelo licitante vencedor\", salvo quando a habilitação vier antes do julgamento.",
+          "dica": "Por que conferir os documentos de todos?",
+          "base": ["14133:art63.II"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A regularidade fiscal é exigida de todos os licitantes antes do julgamento das propostas.",
+          "certo": false,
+          "explicacao": "O art. 63, III, manda exigir a regularidade fiscal só depois do julgamento, e apenas do mais bem classificado.",
+          "dica": "Quando e de quem?",
+          "base": ["14133:art63.III"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "A habilitação jurídica serve para demonstrar:",
+          "opcoes": [
+            "A capacidade de o licitante exercer direitos e assumir obrigações",
+            "A experiência em contratos parecidos",
+            "A saúde financeira da empresa",
+            "A regularidade com o fisco"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 66 limita a habilitação jurídica à existência da pessoa e, quando cabível, à autorização para exercer a atividade.",
+          "dica": "Jurídica é sobre existir como pessoa.",
+          "base": ["14133:art66.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que habilitação é essa e de quantos exercícios é o balanço?",
+          "contexto": "O edital pede o balanço patrimonial para saber se a empresa aguenta financeiramente o contrato.",
+          "opcoes": [
+            "Técnica, com o último exercício",
+            "Econômico-financeira, com as demonstrações dos 2 últimos exercícios",
+            "Fiscal, com os 5 últimos exercícios",
+            "Jurídica, sem prazo"
+          ],
+          "correta": 1,
+          "explicacao": "O art. 69 trata da habilitação econômico-financeira e pede balanço e demonstrações dos 2 últimos exercícios sociais.",
+          "dica": "Dinheiro é econômico-financeiro.",
+          "base": ["14133:art69.caput", "14133:art69.I"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que espécie de habilitação o edital está verificando?",
+          "contexto": "O edital pede atestados de que a empresa já executou obras parecidas com a licitada.",
+          "opcoes": ["Jurídica", "Econômico-financeira", "Técnica", "Fiscal, social e trabalhista"],
+          "correta": 2,
+          "explicacao": "Atestar que já fez obras parecidas mostra que o licitante sabe executar o objeto: é habilitação técnica (art. 62, II).",
+          "dica": "Saber fazer.",
+          "base": ["14133:art62.caput", "14133:art62.II"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 4,
+          "afirmacao": "Quando a habilitação vem antes do julgamento, todos os licitantes apresentam os documentos de habilitação.",
+          "certo": true,
+          "explicacao": "O art. 63, II, ressalva esse caso: se a habilitação antecede o julgamento, ainda não há vencedor, e todos apresentam.",
+          "dica": "Ainda não se sabe quem venceu.",
+          "base": ["14133:art17.p1", "14133:art63.II"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "fiscal, ___ e trabalhista;",
+          "opcoes": ["social", "ambiental", "eleitoral"],
+          "correta": 0,
+          "explicacao": "A habilitação do inciso III junta o fiscal, o social e o trabalhista.",
+          "dica": "Três palavras, uma delas sobre a sociedade.",
+          "base": ["14133:art62.III"]
+        }
+      ]
+    },
+    {
+      "nome": "Contratos: duração e alterações",
+      "nuance": "Contratos de até 5 anos para serviços contínuos, prorrogação até 10, alterações unilaterais e os limites de 25% e 50%.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A Administração poderá celebrar contratos com prazo de até ___ anos nas hipóteses de serviços e fornecimentos contínuos",
+          "opcoes": ["2 (dois)", "5 (cinco)", "10 (dez)"],
+          "correta": 1,
+          "explicacao": "Serviços e fornecimentos contínuos podem ser contratados por até 5 anos, com as diretrizes do art. 106.",
+          "dica": "Meia década.",
+          "base": ["14133:art106.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Os contratos de serviços e fornecimentos contínuos podem ser prorrogados sucessivamente, respeitada a vigência máxima de 10 anos.",
+          "certo": true,
+          "explicacao": "O art. 107 fala em \"vigência máxima decenal\", com previsão no edital e preços ainda vantajosos.",
+          "dica": "Decenal é de dez anos.",
+          "base": ["14133:art107.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "acréscimos ou supressões de até ___ do valor inicial atualizado do contrato",
+          "opcoes": ["50% (cinquenta por cento)", "10% (dez por cento)", "25% (vinte e cinco por cento)"],
+          "correta": 2,
+          "explicacao": "Nas alterações unilaterais, o contratado é obrigado a aceitar acréscimos ou supressões de até 25%; em reforma, os acréscimos vão até 50%.",
+          "dica": "Um quarto do valor.",
+          "base": ["14133:art125.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Até quanto o contratado é obrigado a aceitar de acréscimo?",
+          "contexto": "Um contrato de reforma de um edifício precisa de mais serviços do que o previsto.",
+          "opcoes": [
+            "Até 25% do valor inicial atualizado",
+            "Até 100% do valor",
+            "Até 50% do valor inicial atualizado",
+            "Nada: acréscimo depende sempre de acordo"
+          ],
+          "correta": 2,
+          "explicacao": "Na reforma de edifício ou de equipamento, o limite para acréscimos sobe de 25% para 50% (art. 125).",
+          "dica": "Reforma tem limite próprio.",
+          "base": ["14133:art125.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Alteração unilateral pela Administração? Arraste.",
+          "colunas": ["Unilateral", "Não está no inciso I"],
+          "itens": [
+            {
+              "texto": "Modificar o projeto para melhor adequação técnica",
+              "coluna": 0
+            },
+            {
+              "texto": "Acrescer ou diminuir a quantidade do objeto, nos limites da lei",
+              "coluna": 0
+            },
+            {
+              "texto": "Mudar o contrato por acordo entre as partes",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 124, I, traz as alterações unilaterais: de projeto e de quantidade. As que dependem de acordo estão no inciso II.",
+          "dica": "Unilateral é sem acordo.",
+          "base": ["14133:art124.caput", "14133:art124.I", "14133:art124.I.a", "14133:art124.I.b", "14133:art124.II"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Nos contratos plurianuais de serviços contínuos, a Administração pode extinguir o contrato sem ônus se faltar crédito orçamentário.",
+          "certo": true,
+          "explicacao": "O art. 106, III, dá à Administração essa opção quando faltar crédito ou o contrato não lhe for mais vantajoso.",
+          "dica": "Sem dinheiro, pode encerrar.",
+          "base": ["14133:art106.III"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "A duração dos contratos regidos pela Lei 14.133 será:",
+          "opcoes": [
+            "Sempre de um ano",
+            "A que o contratado preferir",
+            "Indeterminada, até a entrega",
+            "A prevista em edital, observada a disponibilidade de créditos orçamentários"
+          ],
+          "correta": 3,
+          "explicacao": "O art. 105 manda seguir o edital e verificar créditos e, se passar de um exercício, a previsão no plano plurianual.",
+          "dica": "Quem define as regras é o edital.",
+          "base": ["14133:art105.caput"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "A Administração poderá celebrar contratos",
+            "com prazo de até 10 (dez) anos",
+            "nas hipóteses de serviços e fornecimentos contínuos"
+          ],
+          "errado": 1,
+          "correcoes": ["com prazo de até 5 (cinco) anos", "com prazo de até 2 (dois) anos"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O prazo inicial é de até 5 anos (art. 106). Os 10 anos são o limite das prorrogações do art. 107.",
+          "dica": "Contratar e prorrogar têm limites diferentes.",
+          "base": ["14133:art106.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Os contratos regidos pela Lei 14.133 podem ser alterados sem justificativa, se a Administração quiser.",
+          "certo": false,
+          "explicacao": "O art. 124 permite alterar \"com as devidas justificativas\", nos casos que lista.",
+          "dica": "Toda alteração precisa de motivo.",
+          "base": ["14133:art124.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Infrações e sanções",
+      "nuance": "As quatro sanções, a quem cada uma se aplica, os prazos do impedimento e da inidoneidade e a multa.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É sanção do art. 156? Arraste.",
+          "colunas": ["É sanção", "Não é sanção"],
+          "itens": [
+            {
+              "texto": "Advertência",
+              "coluna": 0
+            },
+            {
+              "texto": "Multa",
+              "coluna": 0
+            },
+            {
+              "texto": "Impedimento de licitar e contratar",
+              "coluna": 0
+            },
+            {
+              "texto": "Declaração de inidoneidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Prisão do sócio",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 156 lista advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade. Prisão é matéria penal.",
+          "dica": "São sanções administrativas.",
+          "base": ["14133:art156.caput", "14133:art156.I", "14133:art156.II", "14133:art156.III", "14133:art156.IV"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "pelo prazo máximo de ___ anos",
+          "opcoes": ["3 (três)", "5 (cinco)", "6 (seis)"],
+          "correta": 0,
+          "explicacao": "O impedimento de licitar e contratar vale no ente que aplicou a sanção, por no máximo 3 anos.",
+          "dica": "É a sanção intermediária.",
+          "base": ["14133:art156.p4"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A declaração de inidoneidade impede o responsável de licitar ou contratar com todos os entes federativos, por 3 a 6 anos.",
+          "certo": true,
+          "explicacao": "O § 5º do art. 156 alcança a Administração de todos os entes, \"pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos\".",
+          "dica": "É a sanção mais grave.",
+          "base": ["14133:art156.p5"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 3,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "não poderá ser inferior a 0,5% (cinco décimos por cento) nem superior a ___ do valor do contrato",
+          "opcoes": ["10% (dez por cento)", "30% (trinta por cento)", "50% (cinquenta por cento)"],
+          "correta": 1,
+          "explicacao": "A multa fica entre 0,5% e 30% do valor do contrato.",
+          "dica": "Menos de um terço.",
+          "base": ["14133:art156.p3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A advertência é aplicada só pela inexecução parcial do contrato, quando não se justificar penalidade mais grave.",
+          "certo": true,
+          "explicacao": "O § 2º do art. 156 reserva a advertência à infração do art. 155, I: dar causa à inexecução parcial.",
+          "dica": "É a sanção mais leve.",
+          "base": ["14133:art156.p2"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que sanção a lei prevê para essa infração?",
+          "contexto": "Uma empresa apresenta atestado de capacidade técnica falso para vencer a licitação.",
+          "opcoes": [
+            "Advertência",
+            "Só multa, sem outra sanção",
+            "Impedimento por até 1 ano",
+            "Declaração de inidoneidade para licitar ou contratar"
+          ],
+          "correta": 3,
+          "explicacao": "Documento falso é infração do art. 155, VIII, punida com declaração de inidoneidade pelo § 5º do art. 156.",
+          "dica": "Fraude é a infração mais grave.",
+          "base": ["14133:art155.VIII", "14133:art156.p5"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A multa pode ser aplicada junto com a advertência, o impedimento ou a declaração de inidoneidade.",
+          "certo": true,
+          "explicacao": "O § 7º do art. 156 permite somar a multa às outras três sanções.",
+          "dica": "A multa acompanha.",
+          "base": ["14133:art156.p7"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Aplicada a sanção, a empresa fica livre de reparar o dano que causou à Administração.",
+          "certo": false,
+          "explicacao": "O § 9º diz que as sanções não excluem, \"em hipótese alguma, a obrigação de reparação integral do dano\".",
+          "dica": "Punir e reparar são coisas diferentes.",
+          "base": ["14133:art156.p9"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Dar causa à inexecução total do contrato, sem infração mais grave, leva em regra a:",
+          "opcoes": [
+            "Impedimento de licitar e contratar, por até 3 anos",
+            "Advertência",
+            "Declaração de inidoneidade obrigatória",
+            "Nenhuma sanção, só rescisão"
+          ],
+          "correta": 0,
+          "explicacao": "A inexecução total (art. 155, III) entra no § 4º do art. 156: impedimento de até 3 anos, se não couber pena mais grave.",
+          "dica": "É a sanção do meio.",
+          "base": ["14133:art155.III", "14133:art156.p4"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "casoConcreto",
+      "nivel": 3,
+      "enunciado": "Qual modalidade é obrigatória?",
+      "contexto": "Um órgão vai comprar resmas de papel e canetas, com especificações usuais de mercado.",
+      "opcoes": ["Concorrência", "Pregão", "Diálogo competitivo", "Concurso"],
+      "correta": 1,
+      "explicacao": "Bens comuns, com padrões definidos por especificações usuais de mercado, vão para o pregão, que é obrigatório nesse caso.",
+      "dica": "É bem comum.",
+      "base": ["14133:art6.XLI", "14133:art29.caput"]
+    },
+    {
+      "tipo": "classificar",
+      "nivel": 4,
+      "enunciado": "Qual é o critério de julgamento de cada modalidade? Arraste.",
+      "colunas": ["Maior lance", "Melhor técnica ou conteúdo artístico"],
+      "itens": [
+        {
+          "texto": "Leilão",
+          "coluna": 0
+        },
+        {
+          "texto": "Venda de imóvel público",
+          "coluna": 0
+        },
+        {
+          "texto": "Concurso",
+          "coluna": 1
+        },
+        {
+          "texto": "Escolha de projeto arquitetônico premiado",
+          "coluna": 1
+        }
+      ],
+      "explicacao": "O leilão vende pelo maior lance. O concurso escolhe trabalho técnico, científico ou artístico pela melhor técnica ou conteúdo artístico.",
+      "dica": "Quem vende e quem premia.",
+      "base": ["14133:art6.XL", "14133:art6.XXXIX", "14133:art6.XLI", "14133:art6.XXXVIII"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Pela regra da Lei 14.133, a habilitação vem antes do julgamento das propostas.",
+      "certo": false,
+      "explicacao": "Na sequência do art. 17, o julgamento (IV) vem antes da habilitação (V). A inversão é exceção, prevista no edital.",
+      "dica": "Qual é a regra, não a exceção.",
+      "base": ["14133:art17.caput", "14133:art17.IV", "14133:art17.V"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Como contrata?",
+      "contexto": "Uma cidade quer contratar um cantor famoso, consagrado pelo público, para a festa de aniversário do município.",
+      "opcoes": [
+        "Por dispensa, pelo valor do cachê",
+        "Por concurso",
+        "Por inexigibilidade: artista consagrado pela crítica ou pela opinião pública",
+        "Por pregão, pelo menor cachê"
+      ],
+      "correta": 2,
+      "explicacao": "O art. 74, II, torna inexigível a licitação para artista consagrado, contratado diretamente ou por empresário exclusivo.",
+      "dica": "Não há como comparar artistas por preço.",
+      "base": ["14133:art74.II"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 4,
+      "enunciado": "Uma autarquia qualificada como agência executiva vai comprar material de escritório por dispensa. Qual limite vale?",
+      "opcoes": [
+        "O mesmo limite de qualquer órgão",
+        "O limite de obras e engenharia, sem duplicar",
+        "Não há limite para agências executivas",
+        "O dobro do limite de outros serviços e compras"
+      ],
+      "correta": 3,
+      "explicacao": "Compras são do art. 75, II; para agência executiva, o § 2º duplica esse limite. Os valores em reais são atualizados por decreto.",
+      "dica": "Duas regras se somam.",
+      "base": ["14133:art75.I", "14133:art75.II", "14133:art75.p2"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "A regularidade fiscal é exigida apenas do licitante mais bem classificado, depois do julgamento.",
+      "certo": true,
+      "explicacao": "É o art. 63, III.",
+      "dica": "Para que conferir de todos?",
+      "base": ["14133:art63.III"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Até quanto tempo, no total, ele pode durar?",
+      "contexto": "Um contrato de limpeza, serviço contínuo, foi assinado por 5 anos e prorrogado. Os preços seguem vantajosos.",
+      "opcoes": [
+        "Até 10 anos de vigência",
+        "Até 5 anos, sem prorrogação",
+        "Até 6 anos",
+        "Sem limite, enquanto for vantajoso"
+      ],
+      "correta": 0,
+      "explicacao": "O contrato inicial vai até 5 anos (art. 106) e as prorrogações respeitam a vigência máxima decenal (art. 107).",
+      "dica": "Decenal.",
+      "base": ["14133:art107.caput", "14133:art106.caput"]
+    },
+    {
+      "tipo": "lacunaLei",
+      "nivel": 3,
+      "enunciado": "Complete com a palavra da lei.",
+      "texto": "pelo prazo mínimo de 3 (três) anos e máximo de ___ anos",
+      "opcoes": ["3 (três)", "8 (oito)", "6 (seis)"],
+      "correta": 2,
+      "explicacao": "A declaração de inidoneidade dura de 3 a 6 anos e vale para todos os entes federativos.",
+      "dica": "O dobro do mínimo.",
+      "base": ["14133:art156.p5"]
+    },
+    {
+      "tipo": "classificar",
+      "nivel": 4,
+      "enunciado": "Onde vale cada sanção? Arraste.",
+      "colunas": ["Só no ente que aplicou", "Em todos os entes"],
+      "itens": [
+        {
+          "texto": "Impedimento de licitar e contratar",
+          "coluna": 0
+        },
+        {
+          "texto": "Prazo máximo de 3 anos",
+          "coluna": 0
+        },
+        {
+          "texto": "Declaração de inidoneidade",
+          "coluna": 1
+        },
+        {
+          "texto": "Prazo de 3 a 6 anos",
+          "coluna": 1
+        }
+      ],
+      "explicacao": "O impedimento vale no ente que aplicou, por até 3 anos. A inidoneidade vale em todos os entes, de 3 a 6 anos.",
+      "dica": "A mais grave alcança mais.",
+      "base": ["14133:art156.p4", "14133:art156.p5"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "O agente de contratação não responde pelo ato a que foi induzido a erro pela atuação da equipe de apoio.",
+      "certo": true,
+      "explicacao": "O § 1º do art. 8º faz o agente responder individualmente, \"salvo quando induzido a erro pela atuação da equipe\".",
+      "dica": "Releia a exceção.",
+      "base": ["14133:art8.p1"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "O que cada um fez?",
+      "contexto": "Na mesma semana, dois órgãos desfazem licitações: um porque o edital tinha vício insanável, outro porque a obra deixou de ser prioridade.",
+      "opcoes": [
+        "Os dois revogaram",
+        "Os dois anularam",
+        "O primeiro anulou; o segundo revogou",
+        "O primeiro revogou; o segundo anulou"
+      ],
+      "correta": 2,
+      "explicacao": "Vício insanável leva à anulação (art. 71, III). Perda de conveniência leva à revogação (art. 71, II).",
+      "dica": "Ilegalidade ou conveniência?",
+      "base": ["14133:art71.II", "14133:art71.III"]
+    }
+  ]
+}

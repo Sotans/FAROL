@@ -4,6 +4,7 @@ import path from 'path';
 import { conferirQuestao, type Referencias } from '../conferencia';
 import { carregarRascunho } from '../rascunho';
 import constituicao from '../referencias/constituicao.json';
+import lei14133 from '../referencias/lei-14133.json';
 import lei8112 from '../referencias/lei-8112.json';
 import lei8429 from '../referencias/lei-8429.json';
 
@@ -13,7 +14,7 @@ import lei8429 from '../referencias/lei-8429.json';
  */
 const pasta = path.join(__dirname, '..', 'rascunhos');
 const arquivos = readdirSync(pasta).filter((a) => /^da-.*\.json$/.test(a));
-const referencias = { cf: constituicao, '8112': lei8112, '8429': lei8429 } as Referencias;
+const referencias = { cf: constituicao, '8112': lei8112, '8429': lei8429, '14133': lei14133 } as Referencias;
 
 type Questao = Record<string, unknown>;
 type Rascunho = { id: string; partes: { questoes: Questao[] }[]; farol: Questao[] };
@@ -43,7 +44,7 @@ describe('rascunhos de Direito Administrativo', () => {
 
   it.each(arquivos)('%s: toda chave da base diz de que lei é', (arquivo) => {
     const semPrefixo = todas(ler(arquivo)).flatMap(([onde, q]) =>
-      ((q.base as string[]) ?? []).filter((b) => !/^(cf|8112|8429):/.test(b)).map((b) => `${onde}: ${b}`),
+      ((q.base as string[]) ?? []).filter((b) => !/^(cf|8112|8429|14133):/.test(b)).map((b) => `${onde}: ${b}`),
     );
     expect(semPrefixo).toEqual([]);
   });
@@ -54,6 +55,23 @@ describe('rascunhos de Direito Administrativo', () => {
         .filter((t) => /estáve|estabilidade/i.test(t) && /24|vinte e quatro|dois anos|2 \(dois\)/i.test(t))
         .map((t) => `${onde}: ${t}`),
     );
+    expect(erradas).toEqual([]);
+  });
+
+  it.each(arquivos)('%s: nenhuma questão cobra o valor da dispensa, que um decreto atualiza todo ano', (arquivo) => {
+    const comValor = todas(ler(arquivo)).flatMap(([onde, q]) =>
+      textos(q)
+        .filter((t) => /100\.000|50\.000|cem mil|cinquenta mil/i.test(t))
+        .map((t) => `${onde}: ${t}`),
+    );
+    expect(comValor).toEqual([]);
+  });
+
+  it.each(arquivos)('%s: a lacuna só fala em Constituição quando o texto é da Constituição', (arquivo) => {
+    const erradas = todas(ler(arquivo))
+      .filter(([, q]) => q.tipo === 'lacunaLei' && /Constituição/.test(String(q.enunciado)))
+      .filter(([, q]) => !(q.base as string[]).every((b) => b.startsWith('cf:')))
+      .map(([onde, q]) => `${onde}: ${String(q.enunciado)}`);
     expect(erradas).toEqual([]);
   });
 

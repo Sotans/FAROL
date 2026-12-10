@@ -24,7 +24,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 1,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "Consideram-se atos de improbidade administrativa as condutas ___ tipificadas nos arts. 9º, 10 e 11 desta Lei",
           "opcoes": ["culposas", "dolosas", "dolosas ou culposas"],
           "correta": 1,
@@ -129,7 +129,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 1,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "tutelará a ___ na organização do Estado e no exercício de suas funções",
           "opcoes": ["eficiência", "publicidade", "probidade"],
           "correta": 2,
@@ -155,7 +155,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 1,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "auferir, mediante a prática de ato doloso, qualquer tipo de ___ em razão do exercício de cargo",
           "opcoes": ["vantagem patrimonial indevida", "prejuízo ao erário", "ofensa aos princípios"],
           "correta": 0,
@@ -266,7 +266,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 2,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "usar, ___, bens, rendas, verbas ou valores integrantes do acervo patrimonial",
           "opcoes": ["no interesse público", "por ordem superior", "em proveito próprio"],
           "correta": 2,
@@ -292,7 +292,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 2,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "qualquer ação ou omissão dolosa, que enseje, ___, perda patrimonial",
           "opcoes": ["efetiva e comprovadamente", "presumida ou potencialmente", "direta ou indiretamente"],
           "correta": 0,
@@ -399,7 +399,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 2,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "liberar verba pública sem a ___ das normas pertinentes",
           "opcoes": ["prévia publicidade", "estrita observância", "autorização do Tribunal de Contas"],
           "correta": 1,
@@ -425,7 +425,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 3,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, ___",
           "opcoes": [
             "entre outras condutas",
@@ -541,7 +541,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 1,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva ___",
           "opcoes": ["permanecer em segredo", "ser publicado", "ser arquivado"],
           "correta": 0,
@@ -573,7 +573,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 2,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "perda da função pública, suspensão dos direitos políticos até ___ anos",
           "opcoes": ["10 (dez)", "8 (oito)", "14 (catorze)"],
           "correta": 2,
@@ -584,7 +584,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 2,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "perda da função pública, suspensão dos direitos políticos até ___ anos",
           "opcoes": ["12 (doze)", "14 (catorze)", "5 (cinco)"],
           "correta": 0,
@@ -706,7 +706,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 1,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "A ação para a aplicação das sanções previstas nesta Lei prescreve em ___ anos",
           "opcoes": ["5 (cinco)", "10 (dez)", "8 (oito)"],
           "correta": 2,
@@ -753,7 +753,7 @@
         {
           "tipo": "lacunaLei",
           "nivel": 2,
-          "enunciado": "Complete com a palavra da Constituição.",
+          "enunciado": "Complete com a palavra da lei.",
           "texto": "suspende o curso do prazo prescricional por, no máximo, ___ dias corridos",
           "opcoes": ["180 (cento e oitenta)", "90 (noventa)", "365 (trezentos e sessenta e cinco)"],
           "correta": 0,
@@ -901,7 +901,7 @@
     {
       "tipo": "lacunaLei",
       "nivel": 4,
-      "enunciado": "Complete com a palavra da Constituição.",
+      "enunciado": "Complete com a palavra da lei.",
       "texto": "pelo prazo não superior a ___ anos",
       "opcoes": ["12 (doze)", "4 (quatro)", "14 (catorze)"],
       "correta": 1,
@@ -994,7 +994,7 @@
     {
       "tipo": "lacunaLei",
       "nivel": 3,
-      "enunciado": "Complete com a palavra da Constituição.",
+      "enunciado": "Complete com a palavra da lei.",
       "texto": "até o ___, inclusive, da autoridade nomeante",
       "opcoes": ["terceiro grau", "segundo grau", "quarto grau"],
       "correta": 0,
