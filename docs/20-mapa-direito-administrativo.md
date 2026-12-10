@@ -45,7 +45,7 @@ Critério: o que mais cai nas três carreiras e **pode ser conferido contra a le
 5. **Poderes administrativos:** feito, em revisão (`da-poderes`, seção 4.3), em duas camadas como Atos, com uma marca própria para jurisprudência do STF.
 6. **Processo administrativo (Lei 9.784):** feito, em revisão (`da-processo`, seção 4.4), quase todo conferido contra a lei; o que Atos e Poderes já cobram aparece só no farol.
 7. **Organização administrativa:** feito, em revisão (`da-organizacao`, seção 4.5), com base no Decreto-Lei 200 (só o que segue válido), na Constituição e na doutrina; a Lei 13.303 entra como doutrina.
-8. **Responsabilidade civil do Estado** (base: CF, art. 37, § 6º, já na referência).
+8. **Responsabilidade civil do Estado:** feito, em revisão (`da-responsabilidade`, seção 4.6), com base na Constituição e na Lei 8.112; Código Civil, prescrição e teses do STF entram como doutrina e jurisprudência.
 9. **Controle da administração.**
 
 Pela incidência pura, licitações viria antes de improbidade. A ordem acima segue a escolha do fundador; a diferença está nas dúvidas.
@@ -146,6 +146,19 @@ Desenho em `docs/superpowers/specs/2026-12-10-organizacao-administrativa-design.
 | 5. Fundações públicas                                | Direito privado (registro) × direito público (fundação autárquica)          | `dl200:art5.IV`, `art5.p3`; doutrina |
 | 6. Empresas públicas e sociedades de economia mista  | Capital e forma, regime privado, privilégios fiscais vedados, penhora, foro | `cf:art173`; doutrina                |
 
+## 4.6. Módulo 8: Responsabilidade civil do Estado
+
+Desenho em `docs/superpowers/specs/2026-12-10-responsabilidade-civil-design.md`. Seis partes e o farol, 66 questões. Com texto de lei na base: Constituição, arts. 37, § 6º, 5º, LXXV, e 21, XXIII, "d"; Lei 8.112, arts. 121 a 126. O Código Civil (art. 43) e o Decreto 20.910/1932 não se extraem neste ambiente e entram como doutrina; as teses do STF (Temas 362, 592, 777, 897 e 940; RE 591.874; RE 109.615) como jurisprudência, tudo no doc 21. Um teste reprova questão que ensine risco integral como regra geral, e o gerador reprova prazo que não esteja no texto da lei da base.
+
+| Parte                               | O que cobra                                                              | Base                               |
+| ----------------------------------- | ------------------------------------------------------------------------ | ---------------------------------- |
+| 1. Teorias e evolução               | Irresponsabilidade, culpa civil, culpa administrativa, risco             | doutrina; `cf:art37.p6`            |
+| 2. Quem responde: o art. 37, § 6º   | Pessoas de direito público e prestadoras, "nessa qualidade", não usuário | `cf:art37.p6`; jurisprudência      |
+| 3. Excludentes e atenuantes         | Culpa exclusiva e concorrente, força maior, fato de terceiro             | doutrina                           |
+| 4. Omissão do Estado                | Genérica × específica, detentos (Tema 592), foragidos (Tema 362)         | doutrina; jurisprudência           |
+| 5. Reparação, regresso e prescrição | Dupla garantia (Tema 940), regresso com dolo ou culpa, cinco anos        | `8112:art122` a `art126`; doutrina |
+| 6. Casos especiais                  | Atos legislativos e judiciais, erro judiciário, dano nuclear, obra       | `cf:art5.LXXV`, `cf:art21.XXIII.d` |
+
 ## 5. Dúvidas para o fundador
 
 1. **Incidência:** os números da seção 2 são estimativas; vale conferir com provas recentes, como no doc 15.
@@ -161,3 +174,4 @@ Desenho em `docs/superpowers/specs/2026-12-10-organizacao-administrativa-design.
 11. **Poderes administrativos:** 41 questões com doutrina ou jurisprudência estão no doc 21. Pontos a conferir: sanção a empresa contratada como poder disciplinar (Di Pietro; há quem a ligue ao contrato); a ordem de polícia como fase que não se delega no Tema 532; decreto autônomo só no art. 84, VI. Incidência 0,12 é hipótese.
 12. **Processo administrativo:** conferir no doc 21 as Súmulas Vinculantes 3, 5 e 21 e a questão de doutrina sobre impedimento e suspeição. Os arts. 49-A a 49-G (decisão coordenada, Lei 14.210/2021) ficaram fora; conferir se vale cobrar. Incidência 0,12 é hipótese.
 13. **Organização administrativa:** a natureza da fundação pública é divergente; o módulo segue o STF (direito público ou privado, conforme a lei). A Lei 13.303 entrou como doutrina, sem texto de lei na base: conferir no doc 21 essas questões, as de autarquia e as de órgãos. Incidência 0,12 é hipótese.
+14. **Responsabilidade civil do Estado:** Código Civil, art. 43, e prescrição em cinco anos (Decreto 20.910) entraram como doutrina, porque as páginas não se extraem aqui. Conferir no doc 21 as teses do STF e a leitura da omissão (subjetiva na genérica, objetiva na específica). Incidência 0,12 é hipótese; o doc 20 sugere alta em tribunais.
