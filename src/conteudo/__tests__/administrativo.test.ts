@@ -9,6 +9,7 @@ import lei5172 from '../referencias/lei-5172.json';
 import lei8112 from '../referencias/lei-8112.json';
 import lei8429 from '../referencias/lei-8429.json';
 import lei9784 from '../referencias/lei-9784.json';
+import leiDl200 from '../referencias/lei-dl200.json';
 
 /**
  * Cada questão de Direito Administrativo (rascunhos da-*) conferida contra o texto oficial das leis
@@ -24,6 +25,7 @@ const referencias = {
   '14133': lei14133,
   '9784': lei9784,
   '5172': lei5172,
+  dl200: leiDl200,
 } as Referencias;
 
 type Questao = Record<string, unknown>;
@@ -51,6 +53,19 @@ describe('rascunhos de Direito Administrativo', () => {
     expect(arquivos).toContain('da-processo.json');
   });
 
+  it('existe o rascunho de Organização administrativa', () => {
+    expect(arquivos).toContain('da-organizacao.json');
+  });
+
+  it.each(arquivos)('%s: não ensina que estatal é criada por lei (CF, art. 37, XIX: a lei autoriza)', (arquivo) => {
+    const criadaPorLei = /(empresas? públicas?|economia mista)[^.]*criad[ao]s? por lei/i;
+    const erradas = todas(ler(arquivo))
+      .filter(([, q]) => !(q.tipo === 'certoErrado' && q.certo === false))
+      .filter(([, q]) => textos(q).some((t) => criadaPorLei.test(t)))
+      .map(([onde]) => onde);
+    expect(erradas).toEqual([]);
+  });
+
   it.each(arquivos)('%s: toda questão bate com a letra da lei', (arquivo) => {
     const problemas = todas(ler(arquivo)).flatMap(([onde, q]) => conferirQuestao(q, referencias, onde));
     expect(problemas).toEqual([]);
@@ -59,7 +74,7 @@ describe('rascunhos de Direito Administrativo', () => {
   it.each(arquivos)('%s: toda chave da base diz de que lei é', (arquivo) => {
     const semPrefixo = todas(ler(arquivo)).flatMap(([onde, q]) =>
       ((q.base as string[]) ?? [])
-        .filter((b) => !/^(cf|8112|8429|14133|9784|5172|doutrina|jurisprudencia):/.test(b))
+        .filter((b) => !/^(cf|8112|8429|14133|9784|5172|dl200|doutrina|jurisprudencia):/.test(b))
         .map((b) => `${onde}: ${b}`),
     );
     expect(semPrefixo).toEqual([]);
