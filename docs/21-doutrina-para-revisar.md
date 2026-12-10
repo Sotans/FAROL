@@ -365,3 +365,25 @@ Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questõ
 - [ ] `da-poderes farol-7` (tema-532): A tese do Tema 532 do STF exige que a delegação do poder de polícia à estatal seja feita por lei.
   - Resposta: Certo
   - Explicação: A tese admite a delegação por meio de lei. Contrato ou ato administrativo sozinho não basta.
+
+## Processo administrativo (Lei 9.784) (`da-processo`)
+
+### Parte 3: Impedimento e suspeição
+
+- [ ] `da-processo p3-9` (impedimento-suspeicao): Para a doutrina, o impedimento gera presunção absoluta de parcialidade; a suspeição, presunção relativa, que depende de arguição.
+  - Resposta: Certo
+  - Explicação: O impedido deve se afastar de qualquer modo; a suspeição precisa ser alegada e provada. A lei reflete isso: "deve comunicar" no art. 19, "pode ser arguida" no art. 20.
+
+### Jurisprudência
+
+- [ ] `da-processo p6-7` (sv-21): Para o STF, é inconstitucional exigir depósito ou arrolamento prévio de dinheiro ou bens para admitir recurso administrativo.
+  - Resposta: Certo
+  - Explicação: É a Súmula Vinculante 21. A Lei 9.784 vai no mesmo sentido: recorrer independe de caução, salvo exigência legal.
+
+- [ ] `da-processo farol-1` (sv-5): Segundo súmula vinculante do STF, a falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição.
+  - Resposta: Certo
+  - Explicação: É a Súmula Vinculante 5. Coincide com a Lei 9.784, que trata o advogado como faculdade do administrado (art. 3º, IV).
+
+- [ ] `da-processo farol-2` (sv-3): No TCU, contraditório e ampla defesa são assegurados quando a decisão puder anular ato que beneficie o interessado, salvo no registro inicial de aposentadoria, reforma e pensão.
+  - Resposta: Certo
+  - Explicação: É a Súmula Vinculante 3: a exceção é a apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma e pensão.
