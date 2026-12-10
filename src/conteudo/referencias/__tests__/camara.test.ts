@@ -118,6 +118,10 @@ describe('lerDispositivo', () => {
       situacao: 'vigente',
     });
   });
+  it('CTN (Lei 5.172): dispositivo sem nota fica vigente', () => {
+    const bruto = 'Considera-se poder de polícia atividade da administração pública.';
+    expect(lerDispositivo('5172', 'art78.caput', bruto)).toEqual({ texto: bruto, situacao: 'vigente' });
+  });
   it('sem decisão e sem nota, vigente e sem notas no texto', () => {
     expect(lerDispositivo('8112', 'art132.IV', 'improbidade administrativa;')).toEqual({
       texto: 'improbidade administrativa;',
@@ -129,5 +133,12 @@ describe('lerDispositivo', () => {
 describe('atualizadoAte', () => {
   it('a lei de data mais recente citada nas notas', () => {
     expect(atualizadoAte(PAGINA)).toBe('Lei nº 15.269, de 24/11/2025');
+  });
+  it('lei complementar com dia e mês de um algarismo (CTN)', () => {
+    const html =
+      '<p>Art. 1º Texto. (Redação dada pela Lei nº 5.368, de 1º/12/1967)</p>' +
+      '<p>Art. 2º Texto. (Parágrafo acrescido pela Lei Complementar nº 236, de 4/9/2026)</p>' +
+      '<p>Art. 3º Texto. (Redação dada pela Lei Complementar nº 118, de 9/2/2005)</p>';
+    expect(atualizadoAte(html)).toBe('Lei Complementar nº 236, de 4/9/2026');
   });
 });

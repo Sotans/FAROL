@@ -1,6 +1,6 @@
 {
   "fonte": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html",
-  "extraidoEm": "2026-12-09",
+  "extraidoEm": "2026-12-10",
   "atualizadoAte": "Lei nº 14.509, de 27/12/2022",
   "dispositivos": {
     "art5.caput": {
@@ -554,6 +554,26 @@
     "art137.pu": {
       "texto": "Não poderá retornar ao serviço público federal o servidor que for demitido ou destituído do cargo em comissão por infringência do art. 132, incisos I, IV, VIII, X e XI.",
       "situacao": "decisaoJudicial"
+    },
+    "art141.caput": {
+      "texto": "As penalidades disciplinares serão aplicadas:",
+      "situacao": "vigente"
+    },
+    "art141.I": {
+      "texto": "pelo Presidente da República, pelos Presidentes das Casas do Poder Legislativo e dos Tribunais Federais e pelo Procurador-Geral da República, quando se tratar de demissão e cassação de aposentadoria ou disponibilidade de servidor vinculado ao respectivo Poder, órgão, ou entidade;",
+      "situacao": "vigente"
+    },
+    "art141.II": {
+      "texto": "pelas autoridades administrativas de hierarquia imediatamente inferior àquelas mencionadas no inciso anterior quando se tratar de suspensão superior a 30 (trinta) dias;",
+      "situacao": "vigente"
+    },
+    "art141.III": {
+      "texto": "pelo chefe da repartição e outras autoridades na forma dos respectivos regimentos ou regulamentos, nos casos de advertência ou de suspensão de até 30 (trinta) dias;",
+      "situacao": "vigente"
+    },
+    "art141.IV": {
+      "texto": "pela autoridade que houver feito a nomeação, quando se tratar de destituição de cargo em comissão.",
+      "situacao": "vigente"
     },
     "art142.caput": {
       "texto": "A ação disciplinar prescreverá:",
