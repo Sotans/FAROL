@@ -1,6 +1,7 @@
 /**
- * Regrava docs/21-doutrina-para-revisar.md com todas as questões de doutrina dos rascunhos de
- * Direito Administrativo (base com chave `doutrina:<tema>`). Essas questões não passam pela
+ * Regrava docs/21-doutrina-para-revisar.md com todas as questões de doutrina e de jurisprudência dos
+ * rascunhos de Direito Administrativo (base com chave `doutrina:<tema>` ou `jurisprudencia:<tema>`).
+ * As de jurisprudência ficam numa seção "Jurisprudência" no fim de cada módulo. Essas questões não passam pela
  * conferência contra a letra da lei; o fundador confere cada uma por esta lista.
  *
  *   node scripts/listar-doutrina.mts
@@ -43,7 +44,7 @@ function resposta(q: Questao): string {
 const linhas: string[] = [
   '# Questões de doutrina para revisar',
   '',
-  'Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questões têm na base uma chave `doutrina:<tema>` e não passam pela conferência contra a letra da lei (desenho em `docs/superpowers/specs/2026-12-10-atos-administrativos-design.md`). Cada uma precisa da conferência do fundador antes de o módulo sair de "em revisão".',
+  'Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questões têm na base uma chave `doutrina:<tema>` ou `jurisprudencia:<tema>` e não passam pela conferência contra a letra da lei (desenho em `docs/superpowers/specs/2026-12-10-atos-administrativos-design.md`). Cada uma precisa da conferência do fundador antes de o módulo sair de "em revisão".',
 ];
 
 let total = 0;
@@ -58,19 +59,23 @@ for (const arquivo of readdirSync(pasta)
     ]),
     ['Farol', r.farol.map((q, j): [string, Questao] => [`${r.id} farol-${j + 1}`, q])],
   ];
+  const temMarca = (q: Questao, marca: string) => q.base.some((b) => b.startsWith(`${marca}:`));
+  // Questão com jurisprudência vai para a seção própria, mesmo se também citar doutrina.
   const deDoutrina = grupos
     .map(([nome, qs]): [string, [string, Questao][]] => [
       nome,
-      qs.filter(([, q]) => q.base.some((b) => b.startsWith('doutrina:'))),
+      qs.filter(([, q]) => temMarca(q, 'doutrina') && !temMarca(q, 'jurisprudencia')),
     ])
     .filter(([, qs]) => qs.length);
+  const deJurisprudencia = grupos.flatMap(([, qs]) => qs.filter(([, q]) => temMarca(q, 'jurisprudencia')));
+  if (deJurisprudencia.length) deDoutrina.push(['Jurisprudência', deJurisprudencia]);
   if (!deDoutrina.length) continue;
   linhas.push('', `## ${r.nome} (\`${r.id}\`)`);
   for (const [nome, qs] of deDoutrina) {
     linhas.push('', `### ${nome}`);
     for (const [onde, q] of qs) {
       total += 1;
-      const temas = q.base.filter((b) => b.startsWith('doutrina:')).map((b) => b.slice('doutrina:'.length));
+      const temas = q.base.filter((b) => /^(doutrina|jurisprudencia):/.test(b)).map((b) => b.replace(/^[a-z]+:/, ''));
       linhas.push(
         '',
         `- [ ] \`${onde}\` (${temas.join(', ')}): ${pergunta(q)}`,
@@ -82,4 +87,4 @@ for (const arquivo of readdirSync(pasta)
 }
 linhas.push('');
 writeFileSync(saida, linhas.join('\n'));
-console.log(`${total} questões de doutrina em docs/21-doutrina-para-revisar.md`);
+console.log(`${total} questões de doutrina e jurisprudência em docs/21-doutrina-para-revisar.md`);

@@ -1,0 +1,938 @@
+{
+  "id": "da-poderes",
+  "materia": "administrativo",
+  "nome": "Poderes administrativos",
+  "incidencia": 0.12,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/20-mapa-direito-administrativo.md, seções 1 e 4.3",
+    "Constituição Federal, arts. 49, V, e 84, IV e VI, texto atual (API do Senado)",
+    "CTN (Lei 5.172/1966), arts. 77 e 78, Lei 9.784/1999 e Lei 8.112/1990, texto atualizado da Câmara dos Deputados",
+    "STF, RE 633.782 (Tema 532), nas questões marcadas jurisprudencia:",
+    "Doutrina usada pelas bancas (Di Pietro, Hely Lopes Meirelles, Carvalho Filho) nas questões marcadas doutrina:; lista em docs/21-doutrina-para-revisar.md",
+    "docs/superpowers/specs/2026-12-10-poderes-administrativos-design.md"
+  ],
+  "duvidas": [
+    "Incidência 0,12 é hipótese (doc 20, seção 2).",
+    "Questões de doutrina (doutrina:) e de jurisprudência (jurisprudencia:) não passam pela conferência contra a lei: conferir cada uma no doc 21.",
+    "Sanção a empresa contratada como poder disciplinar segue Di Pietro; parte da doutrina a liga ao contrato.",
+    "Tema 532: o módulo diz que a ordem de polícia não se delega, como nos votos do RE 633.782; conferir com o fundador.",
+    "Decreto autônomo só no art. 84, VI: posição majoritária; há quem o negue."
+  ],
+  "partes": [
+    {
+      "nome": "Vinculado, discricionário e abuso de poder",
+      "nuance": "Onde há escolha do administrador e onde não há; poder-dever; excesso de poder e desvio de finalidade.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "Ato vinculado ou discricionário? Arraste.",
+          "colunas": ["Vinculado", "Discricionário"],
+          "itens": [
+            {
+              "texto": "Aposentar compulsoriamente o servidor que atingiu a idade-limite",
+              "coluna": 0
+            },
+            {
+              "texto": "Dar licença para construir a quem cumpre todas as exigências",
+              "coluna": 0
+            },
+            {
+              "texto": "Autorizar o uso de uma praça para uma feira",
+              "coluna": 1
+            },
+            {
+              "texto": "Nomear alguém para cargo em comissão",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "No ato vinculado, a lei fixa tudo e não há escolha. No discricionário, a lei deixa ao administrador avaliar conveniência e oportunidade.",
+          "dica": "Há escolha a fazer?",
+          "base": ["doutrina:vinculado-discricionario"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "No ato discricionário, a margem de escolha do administrador está em:",
+          "opcoes": [
+            "Decidir se cumpre ou não a lei",
+            "Conveniência e oportunidade, dentro dos limites da lei",
+            "Dispensar a motivação de qualquer ato",
+            "Criar obrigações que a lei não prevê"
+          ],
+          "correta": 1,
+          "explicacao": "Discricionariedade é liberdade de escolha dentro da lei: o administrador avalia conveniência e oportunidade, mas nunca sai dos limites legais.",
+          "dica": "Liberdade com limite.",
+          "base": ["doutrina:discricionario"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Discricionariedade e arbitrariedade são a mesma coisa: o administrador pode sair da lei se o interesse público pedir.",
+          "certo": false,
+          "explicacao": "Discricionariedade é liberdade dentro da lei. Agir fora da lei é arbitrariedade, e o ato é ilegal.",
+          "dica": "Dentro ou fora da lei?",
+          "base": ["doutrina:discricionario"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O Judiciário pode anular ato discricionário ilegal, mas não pode trocar a escolha de mérito do administrador pela sua.",
+          "certo": true,
+          "explicacao": "O Judiciário controla a legalidade, inclusive razoabilidade e proporcionalidade, mas não substitui o juízo de conveniência e oportunidade.",
+          "dica": "Legalidade sim, mérito não.",
+          "base": ["doutrina:controle-judicial"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Que vício há na remoção?",
+          "contexto": "Um chefe remove um servidor para uma cidade distante como castigo por uma crítica feita em reunião.",
+          "opcoes": [
+            "Excesso de poder: o chefe não tinha competência",
+            "Nenhum: remoção de ofício é discricionária",
+            "Desvio de finalidade: a remoção foi usada como punição",
+            "Vício de forma: faltou publicação"
+          ],
+          "correta": 2,
+          "explicacao": "A remoção serve ao interesse do serviço, não para punir. Usar um ato para fim diferente do previsto em lei é desvio de finalidade.",
+          "dica": "Para que serve a remoção?",
+          "base": ["doutrina:abuso-de-poder"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "O abuso de poder pode acontecer:",
+          "opcoes": ["Só por ação", "Só por omissão", "Só em ato escrito", "Por ação ou por omissão"],
+          "correta": 3,
+          "explicacao": "O abuso pode ser comissivo ou omissivo: quem tinha o dever de agir e não age também abusa do poder.",
+          "dica": "Deixar de agir conta?",
+          "base": ["doutrina:abuso-de-poder"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "representar contra ilegalidade, omissão ou ___ de poder.",
+          "opcoes": ["excesso", "abuso", "uso"],
+          "correta": 1,
+          "explicacao": "É dever do servidor, no art. 116, XII, da Lei 8.112, representar contra ilegalidade, omissão ou abuso de poder.",
+          "dica": "É o gênero.",
+          "base": ["8112:art116.XII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Para a doutrina, os poderes administrativos são poderes-deveres: a autoridade não pode deixar de usá-los quando a lei exige.",
+          "certo": true,
+          "explicacao": "O poder é dado para atender ao interesse público. Por isso é irrenunciável e o seu exercício é obrigatório quando a situação o exige.",
+          "dica": "Pode escolher não agir?",
+          "base": ["doutrina:poder-dever"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Trecho do CTN sobre o exercício regular do poder de polícia: certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["tratando-se de atividade que a lei tenha como", "vinculada,", "sem abuso ou desvio de poder."],
+          "errado": 1,
+          "correcoes": ["obrigatória,", "discricionária,"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O parágrafo único do art. 78 do CTN fala em atividade que a lei tenha como discricionária, sem abuso ou desvio de poder.",
+          "dica": "Onde há margem para abusar?",
+          "base": ["5172:art78.pu"]
+        }
+      ]
+    },
+    {
+      "nome": "Hierárquico",
+      "nuance": "Ordenar, fiscalizar, rever, delegar e avocar dentro da mesma pessoa jurídica; o que a Lei 9.784 proíbe delegar.",
+      "questoes": [
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "O poder hierárquico permite à autoridade superior:",
+          "opcoes": [
+            "Multar particulares que descumprem normas sanitárias",
+            "Punir empresas contratadas por atraso",
+            "Dar ordens, fiscalizar, rever atos, delegar e avocar competências dos subordinados",
+            "Editar normas que inovam na ordem jurídica"
+          ],
+          "correta": 2,
+          "explicacao": "O poder hierárquico organiza a estrutura interna: distribui funções, dá ordens, fiscaliza, revê atos, delega e avoca.",
+          "dica": "É a relação chefe e subordinado.",
+          "base": ["doutrina:hierarquico"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Não há hierarquia entre a União e uma autarquia federal: entre elas há controle finalístico, não subordinação.",
+          "certo": true,
+          "explicacao": "Hierarquia existe dentro da mesma pessoa jurídica. Entre o ente político e a autarquia há vinculação e controle (tutela), não hierarquia.",
+          "dica": "São pessoas jurídicas diferentes.",
+          "base": ["doutrina:hierarquico"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A competência é ___ e se exerce pelos órgãos administrativos a que foi atribuída como própria",
+          "opcoes": ["renunciável", "irrenunciável", "disponível"],
+          "correta": 1,
+          "explicacao": "O art. 11 da Lei 9.784 diz que a competência é irrenunciável, salvo os casos de delegação e avocação admitidos em lei.",
+          "dica": "Dá para abrir mão dela?",
+          "base": ["9784:art11.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Pode ser delegado, pela Lei 9.784? Arraste.",
+          "colunas": ["Pode delegar", "Não pode delegar"],
+          "itens": [
+            {
+              "texto": "Edição de atos de caráter normativo",
+              "coluna": 1
+            },
+            {
+              "texto": "Decisão de recursos administrativos",
+              "coluna": 1
+            },
+            {
+              "texto": "Matéria de competência exclusiva",
+              "coluna": 1
+            },
+            {
+              "texto": "Parte da competência, por razão técnica",
+              "coluna": 0
+            }
+          ],
+          "explicacao": "O art. 13 proíbe delegar atos normativos, decisão de recursos e matérias exclusivas. Fora disso, o art. 12 permite delegar parte da competência.",
+          "dica": "Lembre do NOREX: normativo, recurso, exclusiva.",
+          "base": ["9784:art12.caput", "9784:art13.I", "9784:art13.II", "9784:art13.III"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Pela Lei 9.784, a delegação só pode ser feita a órgão hierarquicamente subordinado ao delegante.",
+          "certo": false,
+          "explicacao": "O art. 12 permite delegar parte da competência a outros órgãos ou titulares, ainda que não sejam subordinados ao delegante.",
+          "dica": "Precisa ser subordinado?",
+          "base": ["9784:art12.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Que instituto é esse?",
+          "contexto": "Um secretário chama para si, por alguns dias e com justificativa, a decisão de um processo que cabia a um departamento subordinado.",
+          "opcoes": ["Avocação", "Delegação", "Revogação", "Convalidação"],
+          "correta": 0,
+          "explicacao": "Avocar é a autoridade superior chamar para si, por um tempo, competência do órgão inferior. É excepcional e exige motivos relevantes justificados.",
+          "dica": "A competência subiu ou desceu?",
+          "base": ["9784:art15.caput"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "As decisões adotadas por delegação devem mencionar explicitamente esta qualidade e considerar-se-ão editadas pelo",
+            "delegante."
+          ],
+          "errado": 1,
+          "correcoes": ["superior hierárquico.", "delegado."],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "Pelo art. 14, § 3º, da Lei 9.784, a decisão tomada por delegação é considerada editada pelo delegado, que responde por ela.",
+          "dica": "Quem assinou?",
+          "base": ["9784:art14.p3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O dever de obediência do servidor não alcança ordens manifestamente ilegais.",
+          "certo": true,
+          "explicacao": "O art. 116, IV, da Lei 8.112 manda cumprir as ordens superiores, exceto quando manifestamente ilegais.",
+          "dica": "Toda ordem obriga?",
+          "base": ["8112:art116.IV"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Sem competência legal específica, o processo administrativo deve começar perante:",
+          "opcoes": [
+            "A autoridade máxima do órgão",
+            "Qualquer autoridade, à escolha do interessado",
+            "A autoridade de menor grau hierárquico para decidir",
+            "O Ministro da pasta"
+          ],
+          "correta": 2,
+          "explicacao": "O art. 17 da Lei 9.784 manda iniciar o processo perante a autoridade de menor grau hierárquico para decidir, o que preserva a via recursal.",
+          "dica": "Começa de baixo.",
+          "base": ["9784:art17.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Disciplinar",
+      "nuance": "Quem está sujeito ao poder disciplinar; dever de apurar; penalidades e quem as aplica na Lei 8.112.",
+      "questoes": [
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O poder disciplinar alcança servidores e também particulares com vínculo especial com a Administração, como empresas contratadas.",
+          "certo": true,
+          "explicacao": "O poder disciplinar alcança quem tem vínculo específico com a Administração. Particular sem vínculo responde ao poder de polícia.",
+          "dica": "Há vínculo especial?",
+          "base": ["doutrina:disciplinar"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Que poderes fundamentam as duas multas, nesta ordem?",
+          "contexto": "A vigilância sanitária multa um restaurante. A prefeitura multa a empresa que ela contratou e que atrasou a obra.",
+          "opcoes": [
+            "Poder disciplinar e poder de polícia",
+            "Poder hierárquico nas duas",
+            "Poder regulamentar nas duas",
+            "Poder de polícia e poder disciplinar"
+          ],
+          "correta": 3,
+          "explicacao": "O restaurante não tem vínculo com a Administração: é poder de polícia. A contratada tem vínculo especial, e a sanção vem do poder disciplinar.",
+          "dica": "Quem tem contrato com a prefeitura?",
+          "base": ["doutrina:disciplinar", "doutrina:policia"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É penalidade disciplinar da Lei 8.112? Arraste.",
+          "colunas": ["É penalidade", "Não é"],
+          "itens": [
+            {
+              "texto": "Advertência",
+              "coluna": 0
+            },
+            {
+              "texto": "Suspensão",
+              "coluna": 0
+            },
+            {
+              "texto": "Demissão",
+              "coluna": 0
+            },
+            {
+              "texto": "Cassação de aposentadoria",
+              "coluna": 0
+            },
+            {
+              "texto": "Rebaixamento de cargo",
+              "coluna": 1
+            },
+            {
+              "texto": "Prisão administrativa",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 127 lista advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo ou função comissionada.",
+          "dica": "Rebaixar e prender não estão na lista.",
+          "base": ["8112:art127.I", "8112:art127.II", "8112:art127.III", "8112:art127.IV"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A autoridade que tiver ciência de irregularidade no serviço público é ___ a promover a sua apuração imediata",
+          "opcoes": ["obrigada", "autorizada", "convidada"],
+          "correta": 0,
+          "explicacao": "O art. 143 obriga a autoridade a apurar a irregularidade de imediato, por sindicância ou processo disciplinar. É poder-dever.",
+          "dica": "Apurar é escolha?",
+          "base": ["8112:art143.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pela Lei 8.112, quem aplica advertência ou suspensão de até 30 dias?",
+          "opcoes": [
+            "Só o Presidente da República",
+            "O chefe da repartição e outras autoridades, conforme os regimentos",
+            "Só a autoridade que fez a nomeação",
+            "Só o Procurador-Geral da República"
+          ],
+          "correta": 1,
+          "explicacao": "O art. 141, III, dá ao chefe da repartição e a outras autoridades, na forma dos regimentos, a advertência e a suspensão de até 30 dias.",
+          "dica": "Pena leve, autoridade próxima.",
+          "base": ["8112:art141.III"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A punição disciplinar impede que o servidor seja processado criminalmente pelo mesmo fato.",
+          "certo": false,
+          "explicacao": "As esferas administrativa, civil e penal são, em regra, independentes. A mesma conduta pode gerar sanção nas três.",
+          "dica": "São esferas diferentes.",
+          "base": ["doutrina:disciplinar"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A doutrina reconhece certa discricionariedade na escolha e na gradação da pena, mas o dever de apurar a falta é vinculado.",
+          "certo": true,
+          "explicacao": "A autoridade não escolhe se apura: é obrigada. Na dosimetria, considera a gravidade, os danos e os antecedentes, dentro do que a lei permite.",
+          "dica": "Apurar e dosar são coisas diferentes.",
+          "base": ["doutrina:disciplinar"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que penalidade cabe pela reincidência?",
+          "contexto": "Um servidor já advertido volta a cometer a mesma falta punida com advertência.",
+          "opcoes": ["Nova advertência", "Demissão", "Suspensão", "Destituição de função comissionada"],
+          "correta": 2,
+          "explicacao": "Pelo art. 130 da Lei 8.112, a suspensão é aplicada em caso de reincidência das faltas punidas com advertência, e não passa de 90 dias.",
+          "dica": "A pena sobe um degrau.",
+          "base": ["8112:art130.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O poder disciplinar se relaciona com o hierárquico, mas não se confunde com ele: alcança também quem não é subordinado, como contratados.",
+          "certo": true,
+          "explicacao": "Para os servidores, o poder disciplinar decorre da hierarquia. Mas ele vai além dela, pois alcança particulares com vínculo especial.",
+          "dica": "O contratado é subordinado?",
+          "base": ["doutrina:disciplinar", "doutrina:hierarquico"]
+        }
+      ]
+    },
+    {
+      "nome": "Regulamentar",
+      "nuance": "Decreto de execução, decreto autônomo do art. 84, VI, e o controle do Congresso sobre o excesso regulamentar.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua ___ execução",
+          "opcoes": ["fiel", "livre", "plena"],
+          "correta": 0,
+          "explicacao": "O art. 84, IV, dá ao Presidente o poder de expedir decretos e regulamentos para a fiel execução das leis.",
+          "dica": "O regulamento segue a lei.",
+          "base": ["cf:art84.IV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O decreto regulamentar pode criar obrigações que a lei não prevê, desde que seja para executar a lei.",
+          "certo": false,
+          "explicacao": "O regulamento de execução detalha a lei, mas não inova: não cria direitos nem obrigações que ela não prevê.",
+          "dica": "Regulamento inova?",
+          "base": ["doutrina:regulamentar"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "O Presidente pode tratar disso por decreto (CF, art. 84, VI)? Arraste.",
+          "colunas": ["Pode por decreto", "Precisa de lei"],
+          "itens": [
+            {
+              "texto": "Organizar a administração federal sem aumentar despesa",
+              "coluna": 0
+            },
+            {
+              "texto": "Extinguir cargo público vago",
+              "coluna": 0
+            },
+            {
+              "texto": "Criar um novo órgão público",
+              "coluna": 1
+            },
+            {
+              "texto": "Extinguir cargo público ocupado",
+              "coluna": 1
+            },
+            {
+              "texto": "Reorganizar com aumento de despesa",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 84, VI, permite decreto para organizar a administração sem aumentar despesa nem criar ou extinguir órgãos, e para extinguir cargo vago.",
+          "dica": "Sem despesa, sem órgão novo, só cargo vago.",
+          "base": ["cf:art84.VI.a", "cf:art84.VI.b"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Se um decreto do Executivo vai além do poder regulamentar, a Constituição permite ao Congresso Nacional:",
+          "opcoes": [
+            "Sustar o ato normativo",
+            "Revogar o decreto",
+            "Anular o decreto com efeito retroativo",
+            "Editar outro decreto no lugar"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 49, V, dá ao Congresso a competência exclusiva de sustar os atos normativos do Executivo que exorbitem do poder regulamentar.",
+          "dica": "O verbo da Constituição é outro.",
+          "base": ["cf:art49.V"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 2,
+          "enunciado": "Sobre o decreto do art. 84, VI, da Constituição: certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["extinção de funções ou cargos públicos,", "quando ocupados;"],
+          "errado": 1,
+          "correcoes": ["quando criados por decreto;", "quando vagos;"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O art. 84, VI, b, só permite extinguir por decreto funções ou cargos públicos quando vagos.",
+          "dica": "E quem ocupa o cargo?",
+          "base": ["cf:art84.VI.b"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Pela Lei 9.784, a edição de atos de caráter normativo não pode ser objeto de delegação.",
+          "certo": true,
+          "explicacao": "É uma das três proibições do art. 13 da Lei 9.784, ao lado da decisão de recursos e das matérias de competência exclusiva.",
+          "dica": "Lembre do NOREX.",
+          "base": ["9784:art13.I"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O decreto é:",
+          "contexto": "Uma lei cria um benefício e manda o Executivo regulamentá-lo. O decreto detalha o pedido e acrescenta um limite de idade que a lei não prevê.",
+          "opcoes": [
+            "Válido, porque cabe ao regulamento completar a lei",
+            "Válido, porque o Executivo tem poder discricionário",
+            "Ilegal na parte do limite de idade, porque inova na ordem jurídica",
+            "Válido, se o Congresso não o sustar em 30 dias"
+          ],
+          "correta": 2,
+          "explicacao": "O regulamento não pode criar requisito que a lei não criou. Nessa parte, o decreto extrapola o poder regulamentar e é ilegal.",
+          "dica": "O requisito veio da lei?",
+          "base": ["doutrina:regulamentar"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Para a maioria da doutrina, depois da EC 32/2001, o decreto autônomo no Brasil:",
+          "opcoes": [
+            "Pode tratar de qualquer matéria que a lei não regulou",
+            "Não existe em nenhuma hipótese",
+            "Depende de autorização do Congresso a cada edição",
+            "Existe só nas hipóteses do art. 84, VI, da Constituição"
+          ],
+          "correta": 3,
+          "explicacao": "A EC 32/2001 deu ao art. 84, VI, a redação atual. A maioria da doutrina vê ali os únicos casos de decreto autônomo, que retira força da Constituição.",
+          "dica": "Há uma exceção na Constituição.",
+          "base": ["doutrina:decreto-autonomo", "cf:art84.VI"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Agências reguladoras exercem poder normativo técnico, mas suas normas ficam abaixo da lei e não podem contrariá-la.",
+          "certo": true,
+          "explicacao": "As agências editam normas técnicas no setor que regulam, nos limites da lei que as criou. Não podem contrariar a lei nem inovar fora dela.",
+          "dica": "Acima ou abaixo da lei?",
+          "base": ["doutrina:regulamentar"]
+        }
+      ]
+    },
+    {
+      "nome": "Poder de polícia: conceito e atributos",
+      "nuance": "O conceito do art. 78 do CTN, a taxa de polícia, os atributos e a diferença entre polícia administrativa e judiciária.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Considera-se poder de polícia atividade da administração pública que, ___ ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato",
+          "opcoes": ["ampliando", "garantindo", "limitando"],
+          "correta": 2,
+          "explicacao": "O art. 78 do CTN define poder de polícia como a atividade que limita ou disciplina direito, interesse ou liberdade, em razão do interesse público.",
+          "dica": "A polícia restringe.",
+          "base": ["5172:art78.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O exercício regular do poder de polícia pode ser fato gerador de taxa.",
+          "certo": true,
+          "explicacao": "O art. 77 do CTN diz que as taxas têm como fato gerador o exercício regular do poder de polícia ou o uso de serviço público específico e divisível.",
+          "dica": "É por isso que o CTN define o poder de polícia.",
+          "base": ["5172:art77.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "É atributo do poder de polícia? Arraste.",
+          "colunas": ["É atributo", "Não é"],
+          "itens": [
+            {
+              "texto": "Discricionariedade",
+              "coluna": 0
+            },
+            {
+              "texto": "Autoexecutoriedade",
+              "coluna": 0
+            },
+            {
+              "texto": "Coercibilidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Hierarquia",
+              "coluna": 1
+            },
+            {
+              "texto": "Gratuidade",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Os atributos clássicos são discricionariedade, autoexecutoriedade e coercibilidade. Hierarquia é outro poder; e a polícia pode ser cobrada por taxa.",
+          "dica": "São três.",
+          "base": ["doutrina:atributos-policia"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 1,
+          "enunciado": "Que atributo do poder de polícia aparece aí?",
+          "contexto": "Fiscais da prefeitura interditam na hora um prédio com risco de desabar, sem esperar ordem judicial.",
+          "opcoes": ["Tipicidade", "Autoexecutoriedade", "Hierarquia", "Presunção de veracidade"],
+          "correta": 1,
+          "explicacao": "Autoexecutoriedade permite à Administração executar suas decisões por meios próprios, sem o Judiciário, quando a lei autoriza ou há urgência.",
+          "dica": "Agiu sem juiz.",
+          "base": ["doutrina:atributos-policia"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Todo ato de polícia é autoexecutório: se a multa não for paga, a Administração pode tomar o dinheiro à força, sem o Judiciário.",
+          "certo": false,
+          "explicacao": "A multa não é autoexecutória. Se o particular não paga, a cobrança forçada depende de execução fiscal no Judiciário.",
+          "dica": "E a multa não paga?",
+          "base": ["doutrina:atributos-policia"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Qual é a diferença entre polícia administrativa e polícia judiciária?",
+          "opcoes": [
+            "A administrativa só é exercida pela Polícia Militar",
+            "A judiciária pode ser exercida por qualquer órgão de fiscalização",
+            "A administrativa recai sobre bens, direitos e atividades; a judiciária prepara a repressão penal de pessoas",
+            "Não há diferença: as duas apuram crimes"
+          ],
+          "correta": 2,
+          "explicacao": "A polícia administrativa age sobre bens, direitos e atividades, sob o Direito Administrativo. A judiciária apura infrações penais para a Justiça.",
+          "dica": "Uma é ilícito administrativo, a outra penal.",
+          "base": ["doutrina:policia-administrativa"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "Considera-se regular o exercício do poder de polícia quando desempenhado pelo órgão competente",
+            "nos limites do interesse público,",
+            "com observância do processo legal"
+          ],
+          "errado": 1,
+          "correcoes": ["nos limites do regulamento interno,", "nos limites da lei aplicável,"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O parágrafo único do art. 78 do CTN exige órgão competente, limites da lei aplicável, processo legal e, se discricionário, ausência de abuso.",
+          "dica": "Qual é o limite?",
+          "base": ["5172:art78.pu"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Em sentido amplo, o poder de polícia inclui as leis que limitam direitos; em sentido estrito, só a atividade da Administração.",
+          "certo": true,
+          "explicacao": "Em sentido amplo, abrange a atividade do Legislativo e do Executivo. Em sentido estrito, só os atos da Administração, como licenças, fiscalizações e multas.",
+          "dica": "Um sentido inclui o Legislativo.",
+          "base": ["doutrina:policia-sentido"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "No poder de polícia, licença e autorização diferem porque:",
+          "opcoes": [
+            "A licença é vinculada; a autorização é discricionária e precária",
+            "A licença é discricionária; a autorização é vinculada",
+            "As duas são vinculadas",
+            "As duas são definitivas"
+          ],
+          "correta": 0,
+          "explicacao": "Cumpridos os requisitos, a licença tem de ser dada: é vinculada. A autorização depende de conveniência e pode ser revogada a qualquer tempo.",
+          "dica": "Qual delas é um direito do particular?",
+          "base": ["doutrina:atributos-policia"]
+        }
+      ]
+    },
+    {
+      "nome": "Poder de polícia: ciclo e delegação",
+      "nuance": "As quatro fases do ciclo de polícia e o que o STF admitiu delegar no Tema 532.",
+      "questoes": [
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Segundo a doutrina majoritária, quais são as fases do ciclo de polícia?",
+          "opcoes": [
+            "Lei, regulamento, licença e multa",
+            "Ordem, consentimento, fiscalização e sanção",
+            "Denúncia, inquérito, julgamento e recurso",
+            "Instauração, instrução, defesa e decisão"
+          ],
+          "correta": 1,
+          "explicacao": "O ciclo de polícia tem quatro fases: ordem (a norma), consentimento (licença ou autorização), fiscalização e sanção.",
+          "dica": "São quatro.",
+          "base": ["doutrina:ciclo-de-policia"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Uma lei municipal proíbe som alto depois das 22h. Em que fase do ciclo de polícia ela está?",
+          "opcoes": ["Consentimento de polícia", "Fiscalização de polícia", "Ordem de polícia", "Sanção de polícia"],
+          "correta": 2,
+          "explicacao": "A ordem de polícia é a norma que limita a atividade. Ela vem da lei e é o ponto de partida do ciclo.",
+          "dica": "É a regra em si.",
+          "base": ["doutrina:ciclo-de-policia"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Toda atuação de polícia passa, necessariamente, pelas quatro fases do ciclo.",
+          "certo": false,
+          "explicacao": "Ordem e fiscalização estão sempre presentes. Consentimento e sanção nem sempre: há atividades que dispensam licença, e nem toda fiscalização acha infração.",
+          "dica": "Toda atividade precisa de licença?",
+          "base": ["doutrina:ciclo-de-policia"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Para o STF, a lei pode delegar poder de polícia a estatal de direito privado que presta só serviço público próprio do Estado, sem concorrência.",
+          "certo": true,
+          "explicacao": "É a tese do Tema 532: a delegação, por lei, a estatal de capital majoritariamente público, que presta serviço próprio do Estado em regime não concorrencial.",
+          "dica": "O STF admitiu, com condições.",
+          "base": ["jurisprudencia:tema-532"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Pela tese do STF no Tema 532, a delegação é:",
+          "contexto": "Uma lei municipal delega à empresa pública de trânsito, de capital majoritariamente público e sem concorrência, a aplicação de multas.",
+          "opcoes": [
+            "Inconstitucional, pois pessoa de direito privado nunca exerce poder de polícia",
+            "Constitucional, e valeria também para concessionária privada",
+            "Inconstitucional, pois multa só pode ser aplicada por autarquia",
+            "Constitucional, pois a estatal presta serviço próprio do Estado em regime não concorrencial"
+          ],
+          "correta": 3,
+          "explicacao": "O STF admite delegar a sanção de polícia a estatal de direito privado da Administração indireta, por lei, se cumpridas as condições do Tema 532.",
+          "dica": "Confira as condições da tese.",
+          "base": ["jurisprudencia:tema-532"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Pela tese do STF no Tema 532, a fase pode ser delegada à estatal? Arraste.",
+          "colunas": ["Pode delegar", "Não pode delegar"],
+          "itens": [
+            {
+              "texto": "Consentimento",
+              "coluna": 0
+            },
+            {
+              "texto": "Fiscalização",
+              "coluna": 0
+            },
+            {
+              "texto": "Sanção",
+              "coluna": 0
+            },
+            {
+              "texto": "Ordem de polícia",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O STF admitiu delegar consentimento, fiscalização e sanção. A ordem de polícia, que é a própria criação da norma, fica com o legislador.",
+          "dica": "Quem faz a regra?",
+          "base": ["jurisprudencia:tema-532", "doutrina:ciclo-de-policia"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Particular sem vínculo com a Administração pode fazer atos materiais de apoio à polícia, como operar radares, sem praticar o ato de polícia.",
+          "certo": true,
+          "explicacao": "A doutrina admite que particular execute atos materiais preparatórios ou posteriores, como operar radares. Decidir e punir continuam com o Estado.",
+          "dica": "Operar a máquina é decidir?",
+          "base": ["doutrina:delegacao-policia"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Pela tese do Tema 532, a lei pode dar a uma concessionária privada de rodovia o poder de multar motoristas.",
+          "certo": false,
+          "explicacao": "A tese exige pessoa jurídica de direito privado da Administração indireta, de capital majoritariamente público. Concessionária privada não é Administração.",
+          "dica": "A concessionária é estatal?",
+          "base": ["jurisprudencia:tema-532"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Autarquia pode exercer poder de polícia, porque é pessoa jurídica de direito público.",
+          "certo": true,
+          "explicacao": "Autarquias, como agências reguladoras e conselhos de fiscalização profissional, são de direito público e podem exercer poder de polícia.",
+          "dica": "Qual é a natureza da autarquia?",
+          "base": ["doutrina:policia-autarquia"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "casoConcreto",
+      "nivel": 3,
+      "enunciado": "Que vício há?",
+      "contexto": "Um secretário municipal, competente para multar, aplica multa a um vizinho com quem brigou, sem que houvesse infração.",
+      "opcoes": ["Desvio de finalidade", "Excesso de poder", "Vício de forma", "Nenhum: multar é discricionário"],
+      "correta": 0,
+      "explicacao": "O secretário tinha competência, mas usou o poder para fim pessoal. Isso é desvio de finalidade, espécie de abuso de poder.",
+      "dica": "A competência existia.",
+      "base": ["doutrina:abuso-de-poder"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Uma autoridade pode delegar a um subordinado a decisão dos recursos administrativos de sua competência.",
+      "certo": false,
+      "explicacao": "O art. 13, II, da Lei 9.784 proíbe delegar a decisão de recursos administrativos.",
+      "dica": "Lembre do NOREX.",
+      "base": ["9784:art13.II"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Sobre a revisão hierárquica, é correto afirmar:",
+      "opcoes": [
+        "O superior só revê atos se o subordinado concordar",
+        "O superior pode anular atos ilegais e revogar atos inconvenientes do subordinado, nos limites da lei",
+        "A revisão hierárquica alcança atos de autarquias vinculadas",
+        "A revisão depende sempre de ordem judicial"
+      ],
+      "correta": 1,
+      "explicacao": "Rever atos do subordinado é próprio da hierarquia. Ela não alcança autarquias, que são pessoas jurídicas distintas e só sofrem controle finalístico.",
+      "dica": "Hierarquia fica dentro da mesma pessoa.",
+      "base": ["doutrina:hierarquico"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 3,
+      "enunciado": "Que poder fundamenta a multa?",
+      "contexto": "Um servidor municipal, de folga, estaciona em local proibido e é multado pela prefeitura onde ele mesmo trabalha.",
+      "opcoes": [
+        "Poder disciplinar, porque ele é servidor",
+        "Poder hierárquico, porque a prefeitura é a chefia dele",
+        "Poder de polícia: ele foi multado como qualquer cidadão",
+        "Poder regulamentar"
+      ],
+      "correta": 2,
+      "explicacao": "A infração não tem relação com o cargo. Ele foi multado como particular, pelo poder de polícia, não pelo disciplinar.",
+      "dica": "A multa tem a ver com o cargo?",
+      "base": ["doutrina:disciplinar", "doutrina:policia"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "O decreto do art. 84, VI, a, pode tratar da organização e do funcionamento da administração federal desde que:",
+      "opcoes": [
+        "Seja aprovado pelo Congresso em 30 dias",
+        "Seja precedido de consulta pública",
+        "Trate só de órgãos sem servidores",
+        "Não implique aumento de despesa nem criação ou extinção de órgãos públicos"
+      ],
+      "correta": 3,
+      "explicacao": "O art. 84, VI, a, condiciona o decreto a não implicar aumento de despesa nem criação ou extinção de órgãos públicos.",
+      "dica": "Duas condições.",
+      "base": ["cf:art84.VI.a"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Pelo CTN, o poder de polícia é exercido de forma regular quando o órgão competente age nos limites da lei, com processo legal e, se discricionário, sem abuso.",
+      "certo": true,
+      "explicacao": "É o parágrafo único do art. 78 do CTN: órgão competente, limites da lei aplicável, processo legal e, na atividade discricionária, sem abuso ou desvio de poder.",
+      "dica": "Quatro condições.",
+      "base": ["5172:art78.pu"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "A tese do Tema 532 do STF exige que a delegação do poder de polícia à estatal seja feita por lei.",
+      "certo": true,
+      "explicacao": "A tese admite a delegação por meio de lei. Contrato ou ato administrativo sozinho não basta.",
+      "dica": "Qual é o instrumento?",
+      "base": ["jurisprudencia:tema-532"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "A conduta é:",
+      "contexto": "Um fiscal multa um comerciante e, como ele não paga, manda a guarda municipal retirar o dinheiro do caixa da loja.",
+      "opcoes": [
+        "Ilegal: a multa não é autoexecutória e a cobrança forçada depende de execução fiscal",
+        "Legal, pela autoexecutoriedade do poder de polícia",
+        "Legal, pela imperatividade do ato",
+        "Legal, se houver urgência"
+      ],
+      "correta": 0,
+      "explicacao": "A multa é imposta pela Administração, mas não se cobra à força por meios próprios. A cobrança forçada exige execução fiscal.",
+      "dica": "Cobrar não é interditar.",
+      "base": ["doutrina:atributos-policia"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "A autoridade que deixa de apurar falta de subordinado de que teve ciência pode ser responsabilizada, porque o poder disciplinar é poder-dever.",
+      "certo": true,
+      "explicacao": "O art. 143 da Lei 8.112 obriga a apuração imediata. Omitir-se pode configurar infração administrativa e até condescendência criminosa.",
+      "dica": "Apurar é obrigação.",
+      "base": ["doutrina:disciplinar", "8112:art143.caput"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Ato vinculado pode ser revogado por conveniência e oportunidade.",
+      "certo": false,
+      "explicacao": "Revogação recai sobre atos discricionários. Ato vinculado, como a licença, não se revoga por conveniência; pode ser anulado ou cassado.",
+      "dica": "Há mérito no ato vinculado?",
+      "base": ["doutrina:vinculado-discricionario"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Na fase de consentimento, a licença é ato vinculado e a autorização é ato discricionário.",
+      "certo": true,
+      "explicacao": "O consentimento de polícia se dá por licença, vinculada, ou por autorização, discricionária e precária.",
+      "dica": "Qual delas é direito?",
+      "base": ["doutrina:ciclo-de-policia"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "A avocação é:",
+      "contexto": "Um diretor avoca, sem prazo e sem justificativa, todos os processos de um departamento subordinado.",
+      "opcoes": [
+        "Regular, porque o superior pode avocar o que quiser",
+        "Irregular: deve ser excepcional, temporária e justificada por motivos relevantes",
+        "Regular, desde que publicada",
+        "Irregular só porque o departamento não concordou"
+      ],
+      "correta": 1,
+      "explicacao": "O art. 15 da Lei 9.784 admite avocação em caráter excepcional, temporária e por motivos relevantes devidamente justificados.",
+      "dica": "Excepcional, temporária, justificada.",
+      "base": ["9784:art15.caput"]
+    }
+  ]
+}

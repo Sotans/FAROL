@@ -5,6 +5,7 @@ import { conferirQuestao, type Referencias } from '../conferencia';
 import { carregarRascunho } from '../rascunho';
 import constituicao from '../referencias/constituicao.json';
 import lei14133 from '../referencias/lei-14133.json';
+import lei5172 from '../referencias/lei-5172.json';
 import lei8112 from '../referencias/lei-8112.json';
 import lei8429 from '../referencias/lei-8429.json';
 import lei9784 from '../referencias/lei-9784.json';
@@ -14,6 +15,7 @@ import lei9784 from '../referencias/lei-9784.json';
  * guardado em referencias/ (doc 20 e spec de 2026-12-09).
  */
 const pasta = path.join(__dirname, '..', 'rascunhos');
+const DOC_21 = path.join(__dirname, '..', '..', '..', 'docs', '21-doutrina-para-revisar.md');
 const arquivos = readdirSync(pasta).filter((a) => /^da-.*\.json$/.test(a));
 const referencias = {
   cf: constituicao,
@@ -21,6 +23,7 @@ const referencias = {
   '8429': lei8429,
   '14133': lei14133,
   '9784': lei9784,
+  '5172': lei5172,
 } as Referencias;
 
 type Questao = Record<string, unknown>;
@@ -52,7 +55,7 @@ describe('rascunhos de Direito Administrativo', () => {
   it.each(arquivos)('%s: toda chave da base diz de que lei é', (arquivo) => {
     const semPrefixo = todas(ler(arquivo)).flatMap(([onde, q]) =>
       ((q.base as string[]) ?? [])
-        .filter((b) => !/^(cf|8112|8429|14133|9784|doutrina):/.test(b))
+        .filter((b) => !/^(cf|8112|8429|14133|9784|5172|doutrina|jurisprudencia):/.test(b))
         .map((b) => `${onde}: ${b}`),
     );
     expect(semPrefixo).toEqual([]);
@@ -84,11 +87,25 @@ describe('rascunhos de Direito Administrativo', () => {
     expect(erradas).toEqual([]);
   });
 
-  it.each(arquivos)('%s: toda questão de doutrina está na lista do fundador (doc 21)', (arquivo) => {
-    const lista = readFileSync(path.join(__dirname, '..', '..', '..', 'docs', '21-doutrina-para-revisar.md'), 'utf8');
+  it.each(arquivos)('%s: toda questão de doutrina ou jurisprudência está na lista do fundador (doc 21)', (arquivo) => {
+    const lista = readFileSync(DOC_21, 'utf8');
     const fora = todas(ler(arquivo))
-      .filter(([, q]) => (q.base as string[]).some((b) => b.startsWith('doutrina:')))
+      .filter(([, q]) => (q.base as string[]).some((b) => /^(doutrina|jurisprudencia):/.test(b)))
       .filter(([onde]) => !lista.includes(`\`${onde}\``))
+      .map(([onde]) => onde);
+    expect(fora).toEqual([]);
+  });
+
+  it.each(arquivos)('%s: toda questão de jurisprudência está na seção Jurisprudência do seu módulo', (arquivo) => {
+    const r = ler(arquivo);
+    const lista = readFileSync(DOC_21, 'utf8');
+    const inicio = lista.indexOf(`(\`${r.id}\`)`);
+    const fim = lista.indexOf('\n## ', inicio);
+    const modulo = inicio < 0 ? '' : lista.slice(inicio, fim < 0 ? undefined : fim);
+    const secao = modulo.includes('### Jurisprudência') ? modulo.slice(modulo.indexOf('### Jurisprudência')) : '';
+    const fora = todas(r)
+      .filter(([, q]) => (q.base as string[]).some((b) => b.startsWith('jurisprudencia:')))
+      .filter(([onde]) => !secao.includes(`\`${onde}\``))
       .map(([onde]) => onde);
     expect(fora).toEqual([]);
   });
