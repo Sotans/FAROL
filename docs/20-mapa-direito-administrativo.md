@@ -46,7 +46,7 @@ Critério: o que mais cai nas três carreiras e **pode ser conferido contra a le
 6. **Processo administrativo (Lei 9.784):** feito, em revisão (`da-processo`, seção 4.4), quase todo conferido contra a lei; o que Atos e Poderes já cobram aparece só no farol.
 7. **Organização administrativa:** feito, em revisão (`da-organizacao`, seção 4.5), com base no Decreto-Lei 200 (só o que segue válido), na Constituição e na doutrina; a Lei 13.303 entra como doutrina.
 8. **Responsabilidade civil do Estado:** feito, em revisão (`da-responsabilidade`, seção 4.6), com base na Constituição e na Lei 8.112; Código Civil, prescrição e teses do STF entram como doutrina e jurisprudência.
-9. **Controle da administração.**
+9. **Controle da administração:** feito, em revisão (`da-controle`, seção 4.7), com base na Constituição e na Lei 9.784; Leis 12.016 e 4.717 e súmulas entram como doutrina e jurisprudência.
 
 Pela incidência pura, licitações viria antes de improbidade. A ordem acima segue a escolha do fundador; a diferença está nas dúvidas.
 
@@ -159,6 +159,19 @@ Desenho em `docs/superpowers/specs/2026-12-10-responsabilidade-civil-design.md`.
 | 5. Reparação, regresso e prescrição | Dupla garantia (Tema 940), regresso com dolo ou culpa, cinco anos        | `8112:art122` a `art126`; doutrina |
 | 6. Casos especiais                  | Atos legislativos e judiciais, erro judiciário, dano nuclear, obra       | `cf:art5.LXXV`, `cf:art21.XXIII.d` |
 
+## 4.7. Módulo 9: Controle da administração
+
+Desenho em `docs/superpowers/specs/2026-12-10-controle-administracao-design.md`. Seis partes e o farol, 67 questões. Com texto de lei na base: Constituição, arts. 5º (XXXV, LXIX e LXXIII), 31, 49 (V, IX e X), 58, § 3º, e 70 a 75; Lei 9.784, arts. 53 a 56, 64 e 65. As Leis 12.016 e 4.717 não se extraem neste ambiente e entram como doutrina; as Súmulas 346 e 473 do STF e a Súmula Vinculante 3 como jurisprudência, tudo no doc 21. Um teste reprova questão que diga que o Judiciário revoga ato administrativo, e o gerador reprova questão que diga que o Tribunal de Contas julga as contas do Presidente.
+
+| Parte                        | O que cobra                                                                 | Base                                   |
+| ---------------------------- | --------------------------------------------------------------------------- | -------------------------------------- |
+| 1. Conceito e classificações | Interno × externo, prévio × posterior, legalidade × mérito, controle social | doutrina; `cf:art70`, `cf:art74.p2`    |
+| 2. Controle administrativo   | Anulação, revogação, convalidação, recursos, Súmulas 346 e 473              | `9784:art53` a `art65`; jurisprudência |
+| 3. Controle legislativo      | Sustação de atos normativos, CPI, fiscalização da indireta                  | `cf:art49`, `cf:art58.p3`, `cf:art71`  |
+| 4. Tribunal de Contas        | Parecer prévio × julgamento, registro, título executivo, SV 3               | `cf:art71`, `cf:art73`, `cf:art31`     |
+| 5. Controle interno          | Sistema integrado dos três Poderes, finalidades, responsabilidade solidária | `cf:art74`, `cf:art31`                 |
+| 6. Controle judicial         | Jurisdição una, limites do mérito, mandado de segurança, ação popular       | `cf:art5`; doutrina                    |
+
 ## 5. Dúvidas para o fundador
 
 1. **Incidência:** os números da seção 2 são estimativas; vale conferir com provas recentes, como no doc 15.
@@ -175,3 +188,4 @@ Desenho em `docs/superpowers/specs/2026-12-10-responsabilidade-civil-design.md`.
 12. **Processo administrativo:** conferir no doc 21 as Súmulas Vinculantes 3, 5 e 21 e a questão de doutrina sobre impedimento e suspeição. Os arts. 49-A a 49-G (decisão coordenada, Lei 14.210/2021) ficaram fora; conferir se vale cobrar. Incidência 0,12 é hipótese.
 13. **Organização administrativa:** a natureza da fundação pública é divergente; o módulo segue o STF (direito público ou privado, conforme a lei). A Lei 13.303 entrou como doutrina, sem texto de lei na base: conferir no doc 21 essas questões, as de autarquia e as de órgãos. Incidência 0,12 é hipótese.
 14. **Responsabilidade civil do Estado:** Código Civil, art. 43, e prescrição em cinco anos (Decreto 20.910) entraram como doutrina, porque as páginas não se extraem aqui. Conferir no doc 21 as teses do STF e a leitura da omissão (subjetiva na genérica, objetiva na específica). Incidência 0,12 é hipótese; o doc 20 sugere alta em tribunais.
+15. **Controle da administração:** Leis 12.016 e 4.717 entraram como doutrina, porque as páginas não foram achadas na Câmara. Conferir no doc 21 as Súmulas 346 e 473, a SV 3 e o prazo do mandado de segurança. Incidência 0,12 é hipótese.

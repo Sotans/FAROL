@@ -1,0 +1,838 @@
+{
+  "id": "da-controle",
+  "materia": "administrativo",
+  "nome": "Controle da administração",
+  "incidencia": 0.12,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/20-mapa-direito-administrativo.md, seções 1 e 4.7",
+    "Constituição, arts. 5º, 31, 49, 58 e 70 a 75",
+    "Lei 9.784/1999, arts. 53 a 56, 64 e 65, texto atualizado da Câmara dos Deputados",
+    "Doutrina e jurisprudência do STF nas questões marcadas doutrina: e jurisprudencia:; lista em docs/21-doutrina-para-revisar.md",
+    "docs/superpowers/specs/2026-12-10-controle-administracao-design.md"
+  ],
+  "duvidas": [
+    "Incidência 0,12 é hipótese (doc 20, seção 2).",
+    "Leis 12.016 (mandado de segurança) e 4.717 (ação popular) entraram como doutrina, sem texto de lei na base.",
+    "Súmulas 346 e 473 do STF e Súmula Vinculante 3 marcadas jurisprudencia:; conferir no doc 21."
+  ],
+  "partes": [
+    {
+      "nome": "Conceito e classificações",
+      "nuance": "Quem controla, quando e o quê: interno e externo, prévio e posterior, legalidade e mérito, controle social.",
+      "questoes": [
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "O controle exercido por um Poder sobre os atos de outro Poder é:",
+          "opcoes": ["Interno", "Externo", "Hierárquico", "Autotutela"],
+          "correta": 1,
+          "explicacao": "Controle externo vem de fora da estrutura controlada, como o do Congresso sobre o Executivo. Interno é o de dentro do mesmo Poder.",
+          "dica": "De dentro ou de fora?",
+          "base": ["doutrina:classificacao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O controle de legalidade verifica se o ato está conforme a lei; o controle de mérito, se é conveniente e oportuno.",
+          "certo": true,
+          "explicacao": "Legalidade é conformidade com o direito. Mérito é a escolha de conveniência e oportunidade, própria de quem tem a competência.",
+          "dica": "Lei ou conveniência?",
+          "base": ["doutrina:classificacao"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Controle prévio ou posterior? Arraste.",
+          "colunas": ["Prévio", "Posterior"],
+          "itens": [
+            {
+              "texto": "Autorização do Senado para empréstimo externo de um estado",
+              "coluna": 0
+            },
+            {
+              "texto": "Aprovação de minuta de edital pela assessoria jurídica",
+              "coluna": 0
+            },
+            {
+              "texto": "Julgamento de contas pelo Tribunal de Contas",
+              "coluna": 1
+            },
+            {
+              "texto": "Anulação de ato ilegal já praticado",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Prévio vem antes do ato e condiciona sua validade ou eficácia. Posterior revê o que já foi feito, para confirmar, corrigir ou desfazer.",
+          "dica": "Antes ou depois do ato?",
+          "base": ["doutrina:classificacao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A fiscalização contábil, financeira e orçamentária da União é exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.",
+          "certo": true,
+          "explicacao": "É o art. 70 da Constituição: controle externo do Congresso e controle interno de cada Poder.",
+          "dica": "Dois sistemas.",
+          "base": ["cf:art70.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "O controle exercido pelo superior hierárquico sobre os atos do subordinado é:",
+          "opcoes": ["Externo", "Finalístico", "Interno e hierárquico", "Popular"],
+          "correta": 2,
+          "explicacao": "Dentro da mesma pessoa jurídica, o superior controla o subordinado de forma ampla, de ofício, por legalidade e mérito.",
+          "dica": "Mesma estrutura.",
+          "base": ["doutrina:classificacao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O controle finalístico (tutela) sobre as entidades da administração indireta pressupõe hierarquia.",
+          "certo": false,
+          "explicacao": "A tutela é controle de vinculação, sem hierarquia, e só nos limites da lei. O controle hierárquico é o que se dá entre órgãos.",
+          "dica": "Vinculação ou hierarquia?",
+          "base": ["doutrina:classificacao"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 3,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "quanto à legalidade, legitimidade, ___, aplicação das subvenções e renúncia de receitas",
+          "opcoes": ["economicidade", "conveniência", "oportunidade"],
+          "correta": 0,
+          "explicacao": "O art. 70 manda fiscalizar também a economicidade: a relação entre custo e benefício do gasto público.",
+          "dica": "Custo e benefício.",
+          "base": ["cf:art70.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Ele pode levar o caso ao Tribunal de Contas da União?",
+          "contexto": "Um cidadão descobre indícios de superfaturamento num contrato de um ministério.",
+          "opcoes": [
+            "Sim: qualquer cidadão é parte legítima para denunciar irregularidades ao Tribunal",
+            "Não: só parlamentares podem provocar o Tribunal",
+            "Só por meio de advogado",
+            "Só se for servidor do ministério"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 74, § 2º, legitima qualquer cidadão, partido, associação ou sindicato a denunciar irregularidades ao Tribunal de Contas da União.",
+          "dica": "Quem pode denunciar?",
+          "base": ["cf:art74.p2"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O controle exercido pelo cidadão, como na ação popular ou na denúncia ao Tribunal de Contas, é chamado de controle social ou popular.",
+          "certo": true,
+          "explicacao": "Além dos Poderes, a sociedade controla a Administração por instrumentos que a Constituição lhe dá.",
+          "dica": "Quem controla aqui?",
+          "base": ["doutrina:controle-social"]
+        }
+      ]
+    },
+    {
+      "nome": "Controle administrativo",
+      "nuance": "A Administração revendo os próprios atos: anulação, revogação, convalidação, recursos e súmulas.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A Administração ___ anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade",
+          "opcoes": ["pode", "costuma", "deve"],
+          "correta": 2,
+          "explicacao": "Anular ato ilegal é dever; revogar ato inconveniente é faculdade. É a autotutela, no art. 53 da Lei 9.784.",
+          "dica": "Dever ou faculdade?",
+          "base": ["9784:art53.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Pela Súmula 473 do STF, a Administração pode anular seus atos ilegais e revogar os inconvenientes, ressalvada a apreciação judicial.",
+          "certo": true,
+          "explicacao": "A Súmula 473 resume a autotutela: anulação por ilegalidade, revogação por conveniência, respeitados os direitos adquiridos.",
+          "dica": "Autotutela.",
+          "base": ["jurisprudencia:sumula-473"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Anulação ou revogação? Arraste.",
+          "colunas": ["Anulação", "Revogação"],
+          "itens": [
+            {
+              "texto": "Vício de legalidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Também cabe ao Poder Judiciário",
+              "coluna": 0
+            },
+            {
+              "texto": "Conveniência ou oportunidade",
+              "coluna": 1
+            },
+            {
+              "texto": "Só a própria Administração faz",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Anular é desfazer ato ilegal, pela Administração ou na via judicial. Revogar é retirar ato válido por mérito, e isso só a Administração faz.",
+          "dica": "Ilegal ou inconveniente?",
+          "base": ["9784:art53.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O direito da Administração de anular atos favoráveis aos destinatários decai em cinco anos, salvo comprovada má-fé.",
+          "certo": true,
+          "explicacao": "É o art. 54 da Lei 9.784. Passado o prazo, o ato se estabiliza, salvo má-fé do beneficiário.",
+          "dica": "Há prazo?",
+          "base": ["9784:art54.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pela Lei 9.784, a própria Administração pode convalidar ato com defeito sanável quando:",
+          "opcoes": [
+            "O defeito for de competência exclusiva",
+            "O ato tiver sido praticado há mais de cinco anos",
+            "Não houver lesão ao interesse público nem prejuízo a terceiros",
+            "O interessado pedir"
+          ],
+          "correta": 2,
+          "explicacao": "O art. 55 exige que o defeito seja sanável e que não haja lesão ao interesse público nem prejuízo a terceiros.",
+          "dica": "Duas condições.",
+          "base": ["9784:art55.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Das decisões administrativas cabe recurso só por razões de legalidade.",
+          "certo": false,
+          "explicacao": "O art. 56 admite recurso por razões de legalidade e de mérito.",
+          "dica": "E o mérito?",
+          "base": ["9784:art56.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "O recurso dirigido ao ministério contra decisão de uma autarquia vinculada chama-se:",
+          "opcoes": [
+            "Recurso hierárquico próprio",
+            "Pedido de reconsideração",
+            "Revisão",
+            "Recurso hierárquico impróprio"
+          ],
+          "correta": 3,
+          "explicacao": "É impróprio porque não há hierarquia entre autarquia e ministério. Só cabe quando a lei o prevê expressamente.",
+          "dica": "Há hierarquia?",
+          "base": ["doutrina:recurso-improprio"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Se o julgamento do recurso puder agravar a situação do recorrente, ele deve ser cientificado para formular alegações antes da decisão.",
+          "certo": true,
+          "explicacao": "O parágrafo único do art. 64 admite o agravamento no recurso, desde que o recorrente possa se manifestar antes.",
+          "dica": "Pode piorar?",
+          "base": ["9784:art64.pu"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Pela Súmula 346 do STF, a Administração Pública pode declarar a nulidade dos seus próprios atos.",
+          "certo": true,
+          "explicacao": "A Súmula 346 é a origem da autotutela; a Súmula 473 a completou, com a revogação e a ressalva da via judicial.",
+          "dica": "Nulidade pela própria Administração.",
+          "base": ["jurisprudencia:sumula-346"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Da revisão de processo que resultou em sanção não pode resultar agravamento da sanção.",
+          "certo": true,
+          "explicacao": "É o parágrafo único do art. 65. Diferente do recurso, a revisão nunca piora a situação do punido.",
+          "dica": "Revisão pode piorar?",
+          "base": ["9784:art65.pu"]
+        }
+      ]
+    },
+    {
+      "nome": "Controle legislativo",
+      "nuance": "O Congresso fiscalizando o Executivo: sustação de atos normativos, CPIs e julgamento das contas do Presidente.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração ___",
+          "opcoes": ["direta", "federal", "indireta"],
+          "correta": 2,
+          "explicacao": "O art. 49, X, dá ao Congresso o controle dos atos do Executivo, inclusive da administração indireta.",
+          "dica": "Até onde vai?",
+          "base": ["cf:art49.X"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O Congresso Nacional pode sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar.",
+          "certo": true,
+          "explicacao": "É o art. 49, V: o Congresso susta o regulamento que vai além da lei, e também o que excede a delegação legislativa.",
+          "dica": "Regulamento além da lei.",
+          "base": ["cf:art49.V"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "A comissão parlamentar de inquérito é criada mediante requerimento de:",
+          "opcoes": [
+            "Maioria absoluta da Casa",
+            "Um terço dos membros da Casa",
+            "Dois terços da Casa",
+            "Líderes de todos os partidos"
+          ],
+          "correta": 1,
+          "explicacao": "O art. 58, § 3º, exige requerimento de um terço dos membros, fato determinado e prazo certo.",
+          "dica": "É direito da minoria.",
+          "base": ["cf:art58.p3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A CPI pode condenar os investigados e aplicar penas.",
+          "certo": false,
+          "explicacao": "A CPI investiga. Suas conclusões, se for o caso, vão ao Ministério Público, que promove a responsabilidade civil ou criminal.",
+          "dica": "Investiga ou julga?",
+          "base": ["cf:art58.p3"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "O que ela faz com as conclusões?",
+          "contexto": "Uma CPI conclui que houve desvio de verbas por dirigentes de uma estatal.",
+          "opcoes": [
+            "Aplica as penas por conta própria",
+            "Demite os dirigentes",
+            "Encaminha ao Ministério Público, para que promova a responsabilidade dos infratores",
+            "Arquiva, porque CPI não tem efeito"
+          ],
+          "correta": 2,
+          "explicacao": "O art. 58, § 3º: a CPI tem poderes de investigação, mas quem promove a responsabilidade civil ou criminal é o Ministério Público.",
+          "dica": "Quem acusa?",
+          "base": ["cf:art58.p3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O controle externo a cargo do Congresso Nacional é exercido com o auxílio do Tribunal de Contas da União.",
+          "certo": true,
+          "explicacao": "É o caput do art. 71. O Tribunal auxilia o Congresso, com competências próprias.",
+          "dica": "Quem auxilia?",
+          "base": ["cf:art71.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "A Constituição dá ao Legislativo esse controle? Arraste.",
+          "colunas": ["Dá", "Não dá"],
+          "itens": [
+            {
+              "texto": "Sustar ato normativo que exorbite do poder regulamentar",
+              "coluna": 0
+            },
+            {
+              "texto": "Fiscalizar atos da administração indireta",
+              "coluna": 0
+            },
+            {
+              "texto": "Criar CPI para fato determinado",
+              "coluna": 0
+            },
+            {
+              "texto": "Revogar ato administrativo do Executivo por inconveniência",
+              "coluna": 1
+            },
+            {
+              "texto": "Punir servidor do Executivo por falta disciplinar",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O Legislativo susta, fiscaliza e investiga. Revogar ato por mérito e punir servidor cabem à própria Administração.",
+          "dica": "Controle ou administração?",
+          "base": ["cf:art49.V", "cf:art49.X", "cf:art58.p3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A CPI tem poderes de investigação próprios das autoridades judiciais.",
+          "certo": true,
+          "explicacao": "É o texto do art. 58, § 3º. Mas não pode tudo o que o juiz pode: medidas como prisão, fora do flagrante, ficam de fora.",
+          "dica": "Poderes de quem?",
+          "base": ["cf:art58.p3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "No caso de contrato, a sustação é adotada diretamente pelo Congresso Nacional, que pede ao Executivo as medidas cabíveis.",
+          "certo": true,
+          "explicacao": "O § 1º do art. 71 reserva ao Congresso a sustação de contrato. Atos administrativos, o próprio Tribunal de Contas pode sustar.",
+          "dica": "Ato ou contrato?",
+          "base": ["cf:art71.p1"]
+        }
+      ]
+    },
+    {
+      "nome": "Tribunal de Contas",
+      "nuance": "Parecer prévio e julgamento de contas, registro de admissões e aposentadorias, sanções e a Súmula Vinculante 3.",
+      "questoes": [
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 2,
+          "enunciado": "Competência do Tribunal de Contas da União (CF, art. 71, I): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "apreciar as contas prestadas anualmente pelo Presidente da República,",
+            "mediante julgamento definitivo,",
+            "que deverá ser elaborado em sessenta dias a contar de seu recebimento"
+          ],
+          "errado": 1,
+          "correcoes": ["mediante decisão irrecorrível,", "mediante parecer prévio,"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "Sobre as contas do Presidente, o Tribunal só emite parecer prévio. Quem as julga é o Congresso Nacional (art. 49, IX).",
+          "dica": "Parecer ou julgamento?",
+          "base": ["cf:art71.I"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O Tribunal de Contas da União julga as contas dos administradores e responsáveis por dinheiros públicos da administração direta e indireta.",
+          "certo": true,
+          "explicacao": "É o art. 71, II. Aqui o Tribunal julga de fato, e não só opina.",
+          "dica": "Gestores, não o Presidente.",
+          "base": ["cf:art71.II"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O Tribunal de Contas da União julga as contas anuais do Presidente da República.",
+          "certo": false,
+          "explicacao": "O Tribunal emite parecer prévio (art. 71, I). O julgamento é do Congresso Nacional (art. 49, IX).",
+          "dica": "Parecer ou julgamento?",
+          "base": ["cf:art71.I"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "As decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de ___",
+          "opcoes": ["título executivo", "sentença judicial", "coisa julgada"],
+          "correta": 0,
+          "explicacao": "Débito e multa imputados pelo Tribunal de Contas podem ser cobrados direto na execução, sem nova ação de conhecimento.",
+          "dica": "Pode ir direto à execução?",
+          "base": ["cf:art71.p3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Pela Súmula Vinculante 3, o TCU assegura contraditório e ampla defesa quando a decisão puder anular ato que beneficie o interessado, exceto na apreciação inicial de aposentadoria, reforma e pensão.",
+          "certo": true,
+          "explicacao": "A SV 3 exige contraditório quando o Tribunal pode desfazer ato favorável, mas dispensa no registro inicial da aposentadoria, ato complexo.",
+          "dica": "Regra e exceção.",
+          "base": ["jurisprudencia:sv-3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Cabe ao Tribunal de Contas da União apreciar, para fins de registro, a legalidade das nomeações para cargo em comissão.",
+          "certo": false,
+          "explicacao": "O art. 71, III, exclui do registro as nomeações para cargo em comissão. Entram admissões em geral e aposentadorias, reformas e pensões.",
+          "dica": "Qual nomeação fica de fora?",
+          "base": ["cf:art71.III"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que o Tribunal pode fazer?",
+          "contexto": "O Tribunal de Contas da União verifica que um órgão federal está pagando uma gratificação sem base legal.",
+          "opcoes": [
+            "Anular o ato de imediato, sem prazo",
+            "Assinar prazo para que o órgão corrija; se não atendido, sustar a execução do ato e comunicar à Câmara e ao Senado",
+            "Só comunicar ao Congresso, sem poder agir",
+            "Demitir o gestor responsável"
+          ],
+          "correta": 1,
+          "explicacao": "O art. 71, IX e X: primeiro o Tribunal dá prazo para cumprir a lei; não atendido, susta o ato e comunica às Casas do Congresso.",
+          "dica": "Primeiro o prazo.",
+          "base": ["cf:art71.IX", "cf:art71.X"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O Tribunal de Contas da União é integrado por nove Ministros e tem jurisdição em todo o território nacional.",
+          "certo": true,
+          "explicacao": "É o art. 73 da Constituição.",
+          "dica": "Quantos Ministros?",
+          "base": ["cf:art73.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "É vedada a criação de tribunais, conselhos ou órgãos de contas municipais.",
+          "certo": true,
+          "explicacao": "O art. 31, § 4º, proíbe criar novos. Os que já existiam, como os de São Paulo e do Rio, continuam.",
+          "dica": "Pode criar novos?",
+          "base": ["cf:art31.p4"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O Tribunal de Contas é órgão auxiliar do Legislativo no controle externo, mas não é subordinado a ele.",
+          "certo": true,
+          "explicacao": "A doutrina e o STF reconhecem ao Tribunal de Contas autonomia: auxilia o Congresso, com competências próprias, sem hierarquia.",
+          "dica": "Auxiliar é subordinado?",
+          "base": ["doutrina:tc-natureza"]
+        }
+      ]
+    },
+    {
+      "nome": "Controle interno",
+      "nuance": "O sistema integrado de cada Poder, suas finalidades e o dever de avisar o Tribunal de Contas.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "Os Poderes Legislativo, Executivo e Judiciário manterão, de forma ___, sistema de controle interno",
+          "opcoes": ["facultativa", "independente", "integrada"],
+          "correta": 2,
+          "explicacao": "O art. 74 obriga Legislativo, Executivo e Judiciário a manter controle interno, de forma integrada.",
+          "dica": "Como os Poderes mantêm o sistema?",
+          "base": ["cf:art74.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Os responsáveis pelo controle interno que souberem de irregularidade e não derem ciência ao Tribunal de Contas da União respondem solidariamente.",
+          "certo": true,
+          "explicacao": "É o § 1º do art. 74: quem se omite responde solidariamente.",
+          "dica": "E se ficar calado?",
+          "base": ["cf:art74.p1"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "É finalidade do controle interno no art. 74? Arraste.",
+          "colunas": ["É", "Não é"],
+          "itens": [
+            {
+              "texto": "Avaliar o cumprimento das metas do plano plurianual",
+              "coluna": 0
+            },
+            {
+              "texto": "Comprovar a legalidade da gestão orçamentária",
+              "coluna": 0
+            },
+            {
+              "texto": "Apoiar o controle externo",
+              "coluna": 0
+            },
+            {
+              "texto": "Julgar as contas anuais do Presidente",
+              "coluna": 1
+            },
+            {
+              "texto": "Aplicar multa a gestor por despesa ilegal",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O controle interno avalia, comprova e apoia. Julgar as contas do Presidente cabe ao Congresso; multar gestor, ao Tribunal de Contas.",
+          "dica": "Avaliar ou julgar?",
+          "base": ["cf:art74.I", "cf:art74.II", "cf:art74.IV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Só o Poder Executivo mantém sistema de controle interno.",
+          "certo": false,
+          "explicacao": "O art. 74 manda Legislativo, Executivo e Judiciário manterem controle interno.",
+          "dica": "Quantos Poderes?",
+          "base": ["cf:art74.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Uma das finalidades do controle interno, pela Constituição, é:",
+          "opcoes": [
+            "Substituir o Tribunal de Contas",
+            "Julgar os administradores",
+            "Sustar contratos",
+            "Apoiar o controle externo no exercício de sua missão institucional"
+          ],
+          "correta": 3,
+          "explicacao": "O inciso IV do art. 74: o controle interno apoia o externo, sem substituí-lo.",
+          "dica": "Apoio ou substituição?",
+          "base": ["cf:art74.IV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A fiscalização quanto à legalidade, legitimidade e economicidade também é feita pelo sistema de controle interno de cada Poder.",
+          "certo": true,
+          "explicacao": "O art. 70 entrega a fiscalização ao controle externo do Congresso e ao controle interno de cada Poder.",
+          "dica": "Só o externo fiscaliza?",
+          "base": ["cf:art70.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Qual a consequência pela Constituição?",
+          "contexto": "Um auditor do controle interno descobre um desvio num programa federal e decide não comunicar o Tribunal de Contas.",
+          "opcoes": [
+            "Ele responde solidariamente pela irregularidade",
+            "Nenhuma, porque comunicar é faculdade",
+            "Só uma advertência verbal",
+            "Perde o cargo automaticamente"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 74, § 1º, impõe responsabilidade solidária ao responsável pelo controle interno que não dá ciência ao Tribunal.",
+          "dica": "Omissão tem preço.",
+          "base": ["cf:art74.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A fiscalização do Município é exercida pelo Legislativo municipal, mediante controle externo, e pelo controle interno do Executivo municipal.",
+          "certo": true,
+          "explicacao": "O art. 31 repete no Município o modelo da União: controle externo da Câmara e controle interno do Executivo.",
+          "dica": "Mesmo modelo.",
+          "base": ["cf:art31.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O controle interno avalia a eficácia e a eficiência da gestão, e não só a legalidade.",
+          "certo": true,
+          "explicacao": "O art. 74, II, fala em comprovar a legalidade e avaliar os resultados quanto à eficácia e à eficiência.",
+          "dica": "Só legalidade?",
+          "base": ["cf:art74.II"]
+        }
+      ]
+    },
+    {
+      "nome": "Controle judicial",
+      "nuance": "Jurisdição una, limites do mérito e os remédios constitucionais contra a Administração.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "a lei não excluirá da apreciação do Poder Judiciário lesão ou ___ a direito",
+          "opcoes": ["suspeita", "dúvida", "ameaça"],
+          "correta": 2,
+          "explicacao": "É a inafastabilidade da jurisdição: lesão e também ameaça a direito podem ir ao Judiciário.",
+          "dica": "Só lesão?",
+          "base": ["cf:art5.XXXV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "No Brasil vigora a jurisdição una: as decisões administrativas podem ser revistas pelo Poder Judiciário.",
+          "certo": true,
+          "explicacao": "Não há contencioso administrativo com coisa julgada própria, como na França. A última palavra é do Judiciário.",
+          "dica": "Sistema inglês ou francês?",
+          "base": ["doutrina:controle-judicial"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O controle judicial do ato administrativo é de legalidade; a escolha de mérito (conveniência e oportunidade) fica com a Administração.",
+          "certo": true,
+          "explicacao": "O controle judicial verifica a conformidade com o direito. Substituir a escolha legítima do administrador violaria a separação dos Poderes.",
+          "dica": "Legalidade ou mérito?",
+          "base": ["doutrina:controle-judicial"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "É parte legítima para propor ação popular:",
+          "opcoes": ["Só o Ministério Público", "Qualquer pessoa jurídica", "Qualquer cidadão", "Só partido político"],
+          "correta": 2,
+          "explicacao": "O art. 5º, LXXIII, dá a ação popular a qualquer cidadão, para anular ato lesivo ao patrimônio público e à moralidade.",
+          "dica": "Quem é cidadão?",
+          "base": ["cf:art5.LXXIII"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "conceder-se-á mandado de segurança para proteger direito ___, não amparado por habeas corpus ou habeas data",
+          "opcoes": ["difuso", "líquido e certo", "eventual"],
+          "correta": 1,
+          "explicacao": "O mandado de segurança protege direito líquido e certo: provado de plano, por documentos, sem dilação de provas.",
+          "dica": "Que direito?",
+          "base": ["cf:art5.LXIX"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O autor da ação popular fica, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência.",
+          "certo": true,
+          "explicacao": "É a parte final do art. 5º, LXXIII: a isenção estimula o cidadão a controlar a Administração.",
+          "dica": "Quanto custa ao autor?",
+          "base": ["cf:art5.LXXIII"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O pedido:",
+          "contexto": "Um prefeito escolheu, entre duas opções legais e razoáveis, construir uma praça em vez de uma quadra. Um morador pede na Justiça que se troque a escolha.",
+          "opcoes": [
+            "Não deve ser acolhido: o controle judicial não substitui escolha legítima de mérito",
+            "Deve ser acolhido, porque a quadra seria melhor",
+            "Deve ser acolhido, se o morador provar prejuízo",
+            "Deve ser acolhido, porque todo ato discricionário é ilegal"
+          ],
+          "correta": 0,
+          "explicacao": "Sem ilegalidade, desvio de finalidade ou falta de razoabilidade, o mérito é do administrador.",
+          "dica": "Há ilegalidade?",
+          "base": ["doutrina:controle-judicial"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Pela Lei 12.016, o direito de impetrar mandado de segurança se extingue em cento e vinte dias, contados da ciência do ato impugnado.",
+          "certo": true,
+          "explicacao": "É o prazo decadencial do art. 23 da Lei 12.016/2009. Passado o prazo, resta a via ordinária.",
+          "dica": "Há prazo para o MS?",
+          "base": ["doutrina:mandado-seguranca"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O controle judicial alcança o ato discricionário quando há desvio de finalidade ou falta de razoabilidade.",
+          "certo": true,
+          "explicacao": "Discricionariedade não é arbítrio. Desvio de finalidade, motivos falsos e desproporção são vícios de legalidade em sentido amplo.",
+          "dica": "Discricionário é imune?",
+          "base": ["doutrina:controle-judicial"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Pela Súmula 473 do STF, a anulação de ato ilegal pela Administração depende de autorização judicial.",
+      "certo": false,
+      "explicacao": "A autotutela dispensa o Judiciário: a Administração anula seus atos ilegais por conta própria, ressalvada a apreciação judicial depois.",
+      "dica": "Precisa de juiz?",
+      "base": ["jurisprudencia:sumula-473"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "No caso de efeitos patrimoniais contínuos, o prazo de decadência para anular conta-se da percepção do primeiro pagamento.",
+      "certo": true,
+      "explicacao": "É o § 1º do art. 54 da Lei 9.784.",
+      "dica": "Desde quando conta?",
+      "base": ["9784:art54.p1"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Sobre as contas anuais do Presidente da República:",
+      "opcoes": [
+        "O Tribunal de Contas as julga, e o Congresso homologa",
+        "O Tribunal de Contas da União emite parecer prévio, e o Congresso Nacional as julga",
+        "O Senado sozinho decide sobre elas",
+        "Ninguém as aprecia: o Presidente só presta contas ao povo"
+      ],
+      "correta": 1,
+      "explicacao": "O art. 71, I, dá ao Tribunal o parecer prévio; o art. 49, IX, dá ao Congresso o julgamento.",
+      "dica": "Quem opina, quem julga.",
+      "base": ["cf:art71.I", "cf:art49.IX"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Se o Congresso ou o Executivo não efetivar a sustação de contrato em noventa dias, o Tribunal de Contas decidirá a respeito.",
+      "certo": true,
+      "explicacao": "É o § 2º do art. 71. Omisso o Congresso ou o Executivo, o Tribunal decide.",
+      "dica": "E se o Congresso não agir?",
+      "base": ["cf:art71.p2"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "O parecer prévio sobre as contas do Prefeito só deixa de prevalecer por decisão de dois terços dos membros da Câmara Municipal.",
+      "certo": true,
+      "explicacao": "É o § 2º do art. 31. No Município, o parecer tem peso maior que na União.",
+      "dica": "Que quórum derruba o parecer?",
+      "base": ["cf:art31.p2"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Em respeito à separação dos Poderes, o Poder Judiciário não pode anular ato administrativo discricionário.",
+      "certo": false,
+      "explicacao": "O ato discricionário também se sujeita ao controle de legalidade, inclusive de motivos, finalidade e razoabilidade.",
+      "dica": "Discricionário é imune?",
+      "base": ["doutrina:controle-judicial"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "O recurso administrativo é dirigido à autoridade que proferiu a decisão, que, se não a reconsiderar em cinco dias, o encaminha à autoridade superior.",
+      "certo": true,
+      "explicacao": "É o § 1º do art. 56 da Lei 9.784.",
+      "dica": "Para quem vai o recurso?",
+      "base": ["9784:art56.p1"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "O Tribunal de Contas da União aprecia, para fins de registro, a legalidade das concessões de aposentadorias, reformas e pensões.",
+      "certo": true,
+      "explicacao": "É o art. 71, III, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato.",
+      "dica": "Registro de quê?",
+      "base": ["cf:art71.III"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Pela Súmula Vinculante 3, o TCU deve garantir contraditório antes de negar registro à aposentadoria, mesmo na apreciação inicial.",
+      "certo": false,
+      "explicacao": "A SV 3 excetua justamente a apreciação da legalidade do ato inicial de aposentadoria, reforma e pensão.",
+      "dica": "Qual é a exceção?",
+      "base": ["jurisprudencia:sv-3"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Presta contas qualquer pessoa física ou jurídica, pública ou privada, que utilize ou administre dinheiros, bens e valores públicos.",
+      "certo": true,
+      "explicacao": "O parágrafo único do art. 70: o dever de prestar contas segue o dinheiro público, não a natureza de quem o gere.",
+      "dica": "Privado presta contas?",
+      "base": ["cf:art70.pu"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "As CPIs são criadas para apurar:",
+      "opcoes": [
+        "Qualquer fato, por prazo indeterminado",
+        "A gestão geral da Administração",
+        "Fato determinado, por prazo certo",
+        "Crimes já julgados"
+      ],
+      "correta": 2,
+      "explicacao": "O art. 58, § 3º, exige fato determinado e prazo certo.",
+      "dica": "Duas exigências.",
+      "base": ["cf:art58.p3"]
+    }
+  ]
+}

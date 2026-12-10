@@ -259,6 +259,22 @@
       "texto": "a responsabilidade civil por danos nucleares independe da existência de culpa;",
       "situacao": "vigente"
     },
+    "art31.caput": {
+      "texto": "A fiscalização do Município será exercida pelo Poder Legislativo municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo municipal, na forma da lei.",
+      "situacao": "vigente"
+    },
+    "art31.p1": {
+      "texto": "O controle externo da Câmara Municipal será exercido com o auxílio dos Tribunais de Contas dos Estados ou do Município ou dos Conselhos ou Tribunais de Contas dos Municípios, onde houver, vedada sua extinção, criação ou instalação.",
+      "situacao": "vigente"
+    },
+    "art31.p2": {
+      "texto": "O parecer prévio, emitido pelo órgão competente, sobre as contas que o Prefeito deve anualmente prestar, só deixará de prevalecer por decisão de dois terços dos membros da Câmara Municipal.",
+      "situacao": "vigente"
+    },
+    "art31.p4": {
+      "texto": "É vedada a criação de tribunais, Conselhos ou órgãos de contas municipais.",
+      "situacao": "vigente"
+    },
     "art37.caput": {
       "texto": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, ao seguinte:",
       "situacao": "vigente"
@@ -421,6 +437,106 @@
     },
     "art49.V": {
       "texto": "sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;",
+      "situacao": "vigente"
+    },
+    "art49.IX": {
+      "texto": "julgar anualmente as contas prestadas pelo Presidente da República e apreciar os relatórios sobre a execução dos planos de governo;",
+      "situacao": "vigente"
+    },
+    "art49.X": {
+      "texto": "fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta;",
+      "situacao": "vigente"
+    },
+    "art58.p3": {
+      "texto": "As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.",
+      "situacao": "vigente"
+    },
+    "art70.caput": {
+      "texto": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.",
+      "situacao": "vigente"
+    },
+    "art70.pu": {
+      "texto": "Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária.",
+      "situacao": "vigente"
+    },
+    "art71.caput": {
+      "texto": "O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete:",
+      "situacao": "vigente"
+    },
+    "art71.I": {
+      "texto": "apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio, que deverá ser elaborado em sessenta dias a contar de seu recebimento;",
+      "situacao": "vigente"
+    },
+    "art71.II": {
+      "texto": "julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo poder público federal, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário público;",
+      "situacao": "vigente"
+    },
+    "art71.III": {
+      "texto": "apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo poder público, excetuadas as nomeações para cargo de provimento em comissão, bem como a das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório;",
+      "situacao": "vigente"
+    },
+    "art71.IV": {
+      "texto": "realizar, por iniciativa própria, da Câmara dos Deputados, do Senado Federal, de comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial, nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário, e demais entidades referidas no inciso II;",
+      "situacao": "vigente"
+    },
+    "art71.VIII": {
+      "texto": "aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas em lei, que estabelecerá, entre outras cominações, multa proporcional ao dano causado ao erário;",
+      "situacao": "vigente"
+    },
+    "art71.IX": {
+      "texto": "assinar prazo para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;",
+      "situacao": "vigente"
+    },
+    "art71.X": {
+      "texto": "sustar, se não atendido, a execução do ato impugnado, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;",
+      "situacao": "vigente"
+    },
+    "art71.XI": {
+      "texto": "representar ao Poder competente sobre irregularidades ou abusos apurados.",
+      "situacao": "vigente"
+    },
+    "art71.p1": {
+      "texto": "No caso de contrato, o ato de sustação será adotado diretamente pelo Congresso Nacional, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.",
+      "situacao": "vigente"
+    },
+    "art71.p2": {
+      "texto": "Se o Congresso Nacional ou o Poder Executivo, no prazo de noventa dias, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.",
+      "situacao": "vigente"
+    },
+    "art71.p3": {
+      "texto": "As decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de título executivo.",
+      "situacao": "vigente"
+    },
+    "art73.caput": {
+      "texto": "O Tribunal de Contas da União, integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional, exercendo, no que couber, as atribuições previstas no art. 96.",
+      "situacao": "vigente"
+    },
+    "art74.caput": {
+      "texto": "Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de:",
+      "situacao": "vigente"
+    },
+    "art74.I": {
+      "texto": "avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos da União;",
+      "situacao": "vigente"
+    },
+    "art74.II": {
+      "texto": "comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da administração federal, bem como da aplicação de recursos públicos por entidades de direito privado;",
+      "situacao": "vigente"
+    },
+    "art74.IV": {
+      "texto": "apoiar o controle externo no exercício de sua missão institucional.",
+      "situacao": "vigente"
+    },
+    "art74.p1": {
+      "texto": "Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas da União, sob pena de responsabilidade solidária.",
+      "situacao": "vigente"
+    },
+    "art74.p2": {
+      "texto": "Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União.",
+      "situacao": "vigente"
+    },
+    "art75.caput": {
+      "texto": "Os Tribunais de Contas são instituições permanentes, essenciais ao exercício do controle externo, e as normas estabelecidas nesta Seção aplicam-se, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos Estados e do Distrito Federal, bem como dos Tribunais e Conselhos de Contas dos Municípios, vedada sua extinção, criação ou instalação.",
       "situacao": "vigente"
     },
     "art84.IV": {
