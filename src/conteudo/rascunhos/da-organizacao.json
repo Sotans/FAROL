@@ -1,0 +1,986 @@
+{
+  "id": "da-organizacao",
+  "materia": "administrativo",
+  "nome": "Organização administrativa",
+  "incidencia": 0.12,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/20-mapa-direito-administrativo.md, seções 1 e 4.5",
+    "Decreto-Lei 200/1967, texto atualizado da Câmara dos Deputados (arts. 4º e 5º, I e IV)",
+    "Constituição, arts. 37, II, XVII, XIX e XX, e 173, §§ 1º e 2º",
+    "Lei 9.784/1999, art. 1º, § 2º",
+    "Doutrina nas questões marcadas doutrina:; lista em docs/21-doutrina-para-revisar.md",
+    "docs/superpowers/specs/2026-12-10-organizacao-administrativa-design.md"
+  ],
+  "duvidas": [
+    "Incidência 0,12 é hipótese (doc 20, seção 2).",
+    "Decreto-Lei 200, art. 5º, II e III, ficou fora: superado pela CF, art. 37, XIX, e pela Lei 13.303 (lei autoriza a estatal, não cria).",
+    "Lei 13.303/2016 entrou como doutrina:estatais, sem texto de lei na base; conferir no doc 21.",
+    "Natureza da fundação pública é divergente: o módulo segue o STF (direito público ou privado, conforme a lei). Conferir no doc 21."
+  ],
+  "partes": [
+    {
+      "nome": "Centralização, descentralização e desconcentração",
+      "nuance": "Quem executa a atividade: o próprio ente, outra pessoa jurídica ou um órgão interno. E a diferença entre vínculo e hierarquia.",
+      "questoes": [
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Quando a União cria uma autarquia e lhe transfere a execução de um serviço, ocorre:",
+          "opcoes": ["Desconcentração", "Descentralização", "Centralização", "Delegação de competência entre órgãos"],
+          "correta": 1,
+          "explicacao": "Descentralizar é distribuir a atividade a outra pessoa jurídica. Desconcentrar é distribuí-la entre órgãos dentro da mesma pessoa.",
+          "dica": "Surgiu uma nova pessoa?",
+          "base": ["doutrina:descentralizacao"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Um ministério cria, dentro da sua estrutura, uma secretaria para cuidar de um tema. Isso é:",
+          "opcoes": [
+            "Descentralização por outorga",
+            "Descentralização por delegação",
+            "Desconcentração",
+            "Privatização"
+          ],
+          "correta": 2,
+          "explicacao": "Na desconcentração a atividade fica na mesma pessoa jurídica e é repartida entre órgãos, com hierarquia entre eles.",
+          "dica": "A secretaria tem personalidade própria?",
+          "base": ["doutrina:desconcentracao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Na desconcentração há hierarquia entre os órgãos; na descentralização, a relação entre o ente e a entidade criada é de vinculação, sem hierarquia.",
+          "certo": true,
+          "explicacao": "Órgãos da mesma pessoa se subordinam. Entre o ente político e a entidade da indireta há só controle finalístico, a tutela.",
+          "dica": "Subordinação ou vinculação?",
+          "base": ["doutrina:desconcentracao"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Descentralização ou desconcentração? Arraste.",
+          "colunas": ["Descentralização", "Desconcentração"],
+          "itens": [
+            {
+              "texto": "Criação de uma autarquia",
+              "coluna": 0
+            },
+            {
+              "texto": "Concessão de serviço a empresa privada",
+              "coluna": 0
+            },
+            {
+              "texto": "Criação de uma fundação pública",
+              "coluna": 0
+            },
+            {
+              "texto": "Criação de uma secretaria num ministério",
+              "coluna": 1
+            },
+            {
+              "texto": "Divisão de uma autarquia em superintendências regionais",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Descentralizar envolve outra pessoa: entidade da indireta ou particular. Desconcentrar é repartir entre órgãos, até dentro de uma autarquia.",
+          "dica": "Há duas pessoas ou uma só?",
+          "base": ["doutrina:descentralizacao", "doutrina:desconcentracao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Só a Administração direta pode desconcentrar; autarquias e fundações não se dividem em órgãos.",
+          "certo": false,
+          "explicacao": "Toda pessoa jurídica pode desconcentrar. Uma autarquia federal, por exemplo, tem órgãos internos e superintendências regionais.",
+          "dica": "A autarquia tem diretorias?",
+          "base": ["doutrina:desconcentracao"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Na descentralização por outorga (ou por serviços), a lei:",
+          "opcoes": [
+            "Transfere só a execução, por contrato, a um particular",
+            "Reparte a competência entre órgãos do mesmo ente",
+            "Extingue o serviço público",
+            "Cria a entidade e lhe transfere a titularidade e a execução do serviço"
+          ],
+          "correta": 3,
+          "explicacao": "Na outorga, feita por lei, a entidade da indireta recebe titularidade e execução. Na delegação, por contrato ou ato, o particular recebe só a execução.",
+          "dica": "Titularidade ou só execução?",
+          "base": ["doutrina:descentralizacao"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Que forma de descentralização é essa?",
+          "contexto": "O município firma contrato de concessão com uma empresa privada para operar o transporte coletivo.",
+          "opcoes": [
+            "Por delegação (ou por colaboração): o particular recebe só a execução do serviço",
+            "Por outorga: a empresa passa a ser titular do serviço",
+            "Desconcentração",
+            "Descentralização territorial"
+          ],
+          "correta": 0,
+          "explicacao": "A delegação a particular, por concessão ou permissão, transfere só a execução. A titularidade do serviço continua com o poder público.",
+          "dica": "O serviço deixa de ser do município?",
+          "base": ["doutrina:descentralizacao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A tutela (controle finalístico) do ente político sobre a autarquia só se exerce nos limites e pelas formas que a lei prevê.",
+          "certo": true,
+          "explicacao": "Não há hierarquia entre o ente e a autarquia. O controle é de finalidade e depende de previsão legal: não se presume.",
+          "dica": "Controle sem lei?",
+          "base": ["doutrina:tutela"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Pelo Decreto-Lei 200, as entidades da Administração Indireta vinculam-se ao Ministério em cuja área de competência estiver sua principal atividade.",
+          "certo": true,
+          "explicacao": "É o parágrafo único do art. 4º do Decreto-Lei 200. Vinculação, não subordinação: é a base da supervisão ministerial.",
+          "dica": "Vincula ou subordina?",
+          "base": ["dl200:art4.pu"]
+        }
+      ]
+    },
+    {
+      "nome": "Órgãos públicos",
+      "nuance": "Órgão como centro de competência sem personalidade, a teoria do órgão, a imputação e as classificações que mais caem.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração ___",
+          "opcoes": ["federal", "centralizada", "indireta"],
+          "correta": 2,
+          "explicacao": "A Lei 9.784 define órgão como unidade de atuação da direta e também da indireta: autarquias e fundações também têm órgãos.",
+          "dica": "Só a direta tem órgãos?",
+          "base": ["9784:art1.p2.I"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Para a Lei 9.784, a unidade de atuação dotada de personalidade jurídica é:",
+          "opcoes": ["Órgão", "Autoridade", "Entidade", "Secretaria"],
+          "correta": 2,
+          "explicacao": "Órgão não tem personalidade; entidade tem. A autoridade é o agente com poder de decisão.",
+          "dica": "Quem responde em nome próprio?",
+          "base": ["9784:art1.p2.II"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Pela teoria do órgão, adotada no Brasil, a atuação do agente é imputada à pessoa jurídica a que ele pertence.",
+          "certo": true,
+          "explicacao": "É a teoria de Otto Gierke: a vontade do agente é atribuída à pessoa jurídica. Substituiu as teorias do mandato e da representação.",
+          "dica": "De quem é o ato?",
+          "base": ["doutrina:teoria-do-orgao"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Os órgãos públicos têm personalidade jurídica própria e, por isso, respondem em nome próprio pelos danos que causam.",
+          "certo": false,
+          "explicacao": "Órgão é centro de competência sem personalidade. Quem responde é a pessoa jurídica a que ele pertence.",
+          "dica": "Quem tem personalidade?",
+          "base": ["doutrina:orgao"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Teoria do órgão ou teoria superada? Arraste.",
+          "colunas": ["Teoria do órgão", "Teoria superada"],
+          "itens": [
+            {
+              "texto": "O agente atua como parte da pessoa jurídica",
+              "coluna": 0
+            },
+            {
+              "texto": "A vontade do agente é imputada ao Estado",
+              "coluna": 0
+            },
+            {
+              "texto": "O agente é mandatário do Estado",
+              "coluna": 1
+            },
+            {
+              "texto": "O agente é representante, como um tutor",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "As teorias do mandato e da representação foram superadas: o Estado não outorga mandato nem é incapaz. Vale a imputação.",
+          "dica": "Mandato, tutela ou imputação?",
+          "base": ["doutrina:teoria-do-orgao"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Em regra, órgãos não têm capacidade processual. A doutrina e a jurisprudência admitem exceção para:",
+          "opcoes": [
+            "Qualquer órgão, em qualquer ação",
+            "Só os órgãos subalternos",
+            "Nenhum órgão, em caso algum",
+            "Órgãos independentes e autônomos, na defesa das suas prerrogativas"
+          ],
+          "correta": 3,
+          "explicacao": "Mesas das Casas legislativas e tribunais, por exemplo, podem ir a juízo para defender suas competências, por mandado de segurança.",
+          "dica": "Defesa de prerrogativas.",
+          "base": ["doutrina:orgao"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Classifique o órgão pela posição estatal. Arraste.",
+          "colunas": ["Independente", "Autônomo"],
+          "itens": [
+            {
+              "texto": "Câmara dos Deputados",
+              "coluna": 0
+            },
+            {
+              "texto": "Presidência da República",
+              "coluna": 0
+            },
+            {
+              "texto": "Tribunal de Contas",
+              "coluna": 0
+            },
+            {
+              "texto": "Ministério da Saúde",
+              "coluna": 1
+            },
+            {
+              "texto": "Secretaria de Estado da Fazenda",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Independentes vêm da Constituição e não se subordinam a ninguém. Autônomos ficam logo abaixo deles, com autonomia administrativa e financeira.",
+          "dica": "Vem direto da Constituição?",
+          "base": ["doutrina:classificacao-orgaos"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Órgão composto é o que reúne na sua estrutura outros órgãos menores; órgão simples não tem outros órgãos dentro de si.",
+          "certo": true,
+          "explicacao": "Quanto à estrutura, o órgão é simples (unitário) ou composto. Um ministério, com secretarias e departamentos, é composto.",
+          "dica": "Tem órgãos dentro?",
+          "base": ["doutrina:classificacao-orgaos"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Quanto à atuação funcional, um órgão cuja decisão depende da vontade de vários membros, como um conselho, é:",
+          "opcoes": ["Colegiado", "Singular", "Subalterno", "Simples"],
+          "correta": 0,
+          "explicacao": "Órgão singular decide pela vontade de um agente; colegiado, pela vontade conjunta de vários.",
+          "dica": "Uma pessoa ou várias?",
+          "base": ["doutrina:classificacao-orgaos"]
+        }
+      ]
+    },
+    {
+      "nome": "Administração direta e indireta",
+      "nuance": "Quem forma cada uma, como a lei autoriza ou cria as entidades e o que vale para todas.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A Administração Indireta, que compreende as seguintes categorias de entidades, dotadas de personalidade jurídica ___",
+          "opcoes": ["própria", "derivada", "do ente que as criou"],
+          "correta": 0,
+          "explicacao": "Toda entidade da indireta tem personalidade jurídica própria. Por isso responde em nome próprio.",
+          "dica": "É a marca da indireta.",
+          "base": ["dl200:art4.II"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "Administração direta ou indireta? Arraste.",
+          "colunas": ["Direta", "Indireta"],
+          "itens": [
+            {
+              "texto": "Ministério da Fazenda",
+              "coluna": 0
+            },
+            {
+              "texto": "Presidência da República",
+              "coluna": 0
+            },
+            {
+              "texto": "Autarquia",
+              "coluna": 1
+            },
+            {
+              "texto": "Empresa pública",
+              "coluna": 1
+            },
+            {
+              "texto": "Sociedade de economia mista",
+              "coluna": 1
+            },
+            {
+              "texto": "Fundação pública",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "A direta são os serviços da Presidência e dos Ministérios. A indireta tem quatro categorias: autarquias, empresas públicas, sociedades de economia mista e fundações.",
+          "dica": "Tem personalidade própria?",
+          "base": ["dl200:art4.I", "dl200:art4.II.a", "dl200:art4.II.b", "dl200:art4.II.c", "dl200:art4.II.d"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "somente por lei específica poderá ser ___ autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação",
+          "opcoes": ["autorizada", "criada", "proposta"],
+          "correta": 1,
+          "explicacao": "A lei específica cria a autarquia. Para empresa pública, sociedade de economia mista e fundação, a lei só autoriza: a instituição vem depois.",
+          "dica": "Cria ou autoriza?",
+          "base": ["cf:art37.XIX"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Pela Constituição, a empresa pública é criada diretamente por lei específica, como a autarquia.",
+          "certo": false,
+          "explicacao": "O art. 37, XIX, da Constituição separa: a lei cria a autarquia, mas só autoriza a instituição de empresa pública, de economia mista e de fundação.",
+          "dica": "Leia os dois verbos do inciso XIX.",
+          "base": ["cf:art37.XIX"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "depende de autorização ___, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior",
+          "opcoes": ["do Presidente da República", "do Tribunal de Contas", "legislativa"],
+          "correta": 2,
+          "explicacao": "O art. 37, XX: subsidiárias e participação em empresa privada dependem de autorização legislativa. O STF aceita autorização genérica na lei que cria a matriz.",
+          "dica": "Quem autoriza?",
+          "base": ["cf:art37.XX"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pelo art. 37, XIX, da Constituição, cabe à lei complementar:",
+          "opcoes": [
+            "Definir as áreas de atuação das fundações",
+            "Criar as autarquias",
+            "Autorizar as empresas públicas",
+            "Fixar o capital das sociedades de economia mista"
+          ],
+          "correta": 0,
+          "explicacao": "A parte final do inciso XIX remete à lei complementar só um tema: as áreas de atuação da fundação.",
+          "dica": "É o último caso do inciso.",
+          "base": ["cf:art37.XIX"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A proibição de acumular cargos públicos também alcança empregos e funções em autarquias, fundações, empresas públicas e sociedades de economia mista.",
+          "certo": true,
+          "explicacao": "O art. 37, XVII, estende a vedação de acumular a toda a indireta, às subsidiárias e às sociedades controladas pelo poder público.",
+          "dica": "A indireta escapa da regra?",
+          "base": ["cf:art37.XVII"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "A contratação é:",
+          "contexto": "Uma sociedade de economia mista quer contratar empregados sem concurso, alegando que segue o regime das empresas privadas.",
+          "opcoes": [
+            "Regular, porque o regime é de direito privado",
+            "Irregular: a investidura em emprego público depende de concurso",
+            "Regular, se o salário for de mercado",
+            "Regular só para cargos técnicos"
+          ],
+          "correta": 1,
+          "explicacao": "O art. 37, II, exige concurso para cargo ou emprego público. Vale para as estatais, mesmo com empregados celetistas.",
+          "dica": "Emprego público pede o quê?",
+          "base": ["cf:art37.II"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Toda entidade da Administração indireta está sujeita ao controle externo do Tribunal de Contas.",
+          "certo": true,
+          "explicacao": "Autarquias, fundações e estatais gerem recursos públicos e prestam contas. O controle do Tribunal de Contas alcança toda a indireta.",
+          "dica": "Há dinheiro público?",
+          "base": ["doutrina:administracao-indireta"]
+        }
+      ]
+    },
+    {
+      "nome": "Autarquias",
+      "nuance": "O conceito do Decreto-Lei 200, criação por lei, regime de direito público, prerrogativas e as autarquias especiais.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Autarquia - o serviço autônomo, ___, com personalidade jurídica, patrimônio e receita próprios",
+          "opcoes": ["autorizado por lei", "criado por decreto", "criado por lei"],
+          "correta": 2,
+          "explicacao": "A autarquia nasce da própria lei, sem registro. É o que também diz o art. 37, XIX, da Constituição.",
+          "dica": "Precisa de registro?",
+          "base": ["dl200:art5.I"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Pelo Decreto-Lei 200, a autarquia executa:",
+          "opcoes": [
+            "Atividade econômica em regime de mercado",
+            "Só atividades de apoio, sem poder de polícia",
+            "Atividades privadas de interesse social",
+            "Atividades típicas da Administração Pública"
+          ],
+          "correta": 3,
+          "explicacao": "O art. 5º, I, do Decreto-Lei 200: atividades típicas da Administração, que pedem gestão administrativa e financeira descentralizada.",
+          "dica": "Típicas de quem?",
+          "base": ["dl200:art5.I"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A autarquia é pessoa jurídica de direito público.",
+          "certo": true,
+          "explicacao": "Por executar atividade típica de Estado, a autarquia tem personalidade de direito público, com prerrogativas e sujeições desse regime.",
+          "dica": "Público ou privado?",
+          "base": ["doutrina:autarquia"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A autarquia é subordinada hierarquicamente ao ministério a que se vincula.",
+          "certo": false,
+          "explicacao": "A autarquia é vinculada, não subordinada: sofre só controle finalístico (supervisão ministerial). Não há hierarquia.",
+          "dica": "Vinculação não é hierarquia.",
+          "base": ["doutrina:autarquia"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Vale para a autarquia? Arraste.",
+          "colunas": ["Vale", "Não vale"],
+          "itens": [
+            {
+              "texto": "Bens públicos, impenhoráveis",
+              "coluna": 0
+            },
+            {
+              "texto": "Prazos processuais em dobro",
+              "coluna": 0
+            },
+            {
+              "texto": "Imunidade de impostos ligados às suas finalidades",
+              "coluna": 0
+            },
+            {
+              "texto": "Falência",
+              "coluna": 1
+            },
+            {
+              "texto": "Contratar sem licitação, como empresa privada",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "A autarquia tem as prerrogativas da Fazenda Pública: bens impenhoráveis, prazos diferenciados, imunidade recíproca. Não se sujeita à falência.",
+          "dica": "É Fazenda Pública?",
+          "base": ["doutrina:autarquia"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A autarquia responde objetivamente pelos danos que seus agentes causarem a terceiros, e o ente que a criou responde só de forma subsidiária.",
+          "certo": true,
+          "explicacao": "Pessoa de direito público, a autarquia responde de forma objetiva (CF, art. 37, § 6º). Esgotado o patrimônio dela, responde o ente político.",
+          "dica": "Primeiro quem paga?",
+          "base": ["doutrina:autarquia"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "As agências reguladoras federais são, em regra, criadas como:",
+          "opcoes": [
+            "Autarquias em regime especial",
+            "Empresas públicas",
+            "Órgãos da administração direta",
+            "Fundações privadas"
+          ],
+          "correta": 0,
+          "explicacao": "Agências reguladoras são autarquias especiais: dirigentes com mandato fixo e maior autonomia diante do ministério.",
+          "dica": "Que regime especial é esse?",
+          "base": ["doutrina:agencias-reguladoras"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Isso é possível?",
+          "contexto": "O Presidente quer exonerar, sem motivo, o diretor de uma agência reguladora no meio do mandato.",
+          "opcoes": [
+            "Sim, porque o cargo é de livre exoneração",
+            "Em regra, não: o mandato fixo é o que torna a agência uma autarquia especial",
+            "Sim, porque há hierarquia entre agência e Presidente",
+            "Só com autorização do Tribunal de Contas"
+          ],
+          "correta": 1,
+          "explicacao": "O mandato fixo dos dirigentes dá à agência autonomia reforçada. A perda do cargo antes do fim do mandato só ocorre nos casos que a lei prevê.",
+          "dica": "Mandato fixo.",
+          "base": ["doutrina:agencias-reguladoras"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 4,
+          "afirmacao": "Os conselhos de fiscalização profissional, como o CREA, têm natureza de autarquia, salvo a OAB, que o STF trata como entidade sui generis.",
+          "certo": true,
+          "explicacao": "O STF reconhece natureza autárquica aos conselhos profissionais (ADI 1.717). Para a OAB, decidiu na ADI 3.026 que não integra a indireta.",
+          "dica": "E a OAB?",
+          "base": ["doutrina:autarquia"]
+        }
+      ]
+    },
+    {
+      "nome": "Fundações públicas",
+      "nuance": "O conceito do Decreto-Lei 200, a fundação de direito privado autorizada por lei e a de direito público, que é espécie de autarquia.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Fundação Pública - a entidade dotada de personalidade jurídica de direito privado, sem fins lucrativos, criada em virtude de ___",
+          "opcoes": ["autorização legislativa", "lei complementar", "decreto do Executivo"],
+          "correta": 0,
+          "explicacao": "No conceito do Decreto-Lei 200, a fundação pública é de direito privado e nasce de autorização legislativa.",
+          "dica": "Lei cria ou autoriza?",
+          "base": ["dl200:art5.IV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Pelo Decreto-Lei 200, a fundação pública não tem fins lucrativos.",
+          "certo": true,
+          "explicacao": "O art. 5º, IV, a define como entidade sem fins lucrativos, para atividades que não exijam execução por entidades de direito público.",
+          "dica": "Fundação lucra?",
+          "base": ["dl200:art5.IV"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 2,
+          "enunciado": "Fundação pública (Decreto-Lei 200, art. 5º, § 3º): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "As entidades de que trata o inciso IV deste artigo adquirem personalidade jurídica",
+            "com a publicação da lei que autoriza a sua instituição."
+          ],
+          "errado": 1,
+          "correcoes": [
+            "com a posse dos seus dirigentes.",
+            "com a inscrição da escritura pública de sua constituição no Registro Civil de Pessoas Jurídicas"
+          ],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "A fundação de direito privado só ganha personalidade com o registro da escritura. A lei só autoriza.",
+          "dica": "Quando nasce a pessoa?",
+          "base": ["dl200:art5.p3"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Para o STF e a maioria da doutrina, a fundação pública pode ter personalidade:",
+          "opcoes": [
+            "De direito público ou de direito privado, conforme a lei que a institui",
+            "Só de direito privado",
+            "Só de direito público",
+            "Nenhuma: é órgão da direta"
+          ],
+          "correta": 0,
+          "explicacao": "O tema é divergente. Prevalece que o ente escolhe: a fundação de direito público é criada por lei; a de direito privado, autorizada por lei.",
+          "dica": "Quem escolhe o regime?",
+          "base": ["doutrina:fundacao-publica"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A fundação pública de direito público é espécie de autarquia, chamada fundação autárquica.",
+          "certo": true,
+          "explicacao": "Com personalidade de direito público, a fundação segue o regime das autarquias: criada por lei, com as mesmas prerrogativas.",
+          "dica": "Que nome ela recebe?",
+          "base": ["doutrina:fundacao-publica"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 3,
+          "enunciado": "Qual espécie de fundação pública? Arraste.",
+          "colunas": ["Direito público", "Direito privado"],
+          "itens": [
+            {
+              "texto": "Criada diretamente por lei",
+              "coluna": 0
+            },
+            {
+              "texto": "Tem as prerrogativas da autarquia",
+              "coluna": 0
+            },
+            {
+              "texto": "Nasce com o registro da escritura",
+              "coluna": 1
+            },
+            {
+              "texto": "A lei só autoriza a instituição",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "A de direito público nasce da lei, como autarquia. A de direito privado precisa de lei autorizadora e do registro.",
+          "dica": "Lei ou registro?",
+          "base": ["doutrina:fundacao-publica"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "Como deve pagar?",
+          "contexto": "Uma fundação de direito público estadual deve indenizar um particular e tenta fazer o pagamento fora da ordem de precatórios.",
+          "opcoes": [
+            "Por penhora dos seus bens, como empresa privada",
+            "Por precatório, como Fazenda Pública",
+            "Por acordo informal com o credor",
+            "Pelo regime da falência"
+          ],
+          "correta": 1,
+          "explicacao": "Fundação de direito público tem regime de autarquia: bens públicos, impenhoráveis, e pagamento de condenações por precatório.",
+          "dica": "É Fazenda Pública?",
+          "base": ["doutrina:fundacao-publica"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A lei complementar define as áreas de atuação das fundações, conforme o art. 37, XIX, da Constituição.",
+          "certo": true,
+          "explicacao": "A parte final do art. 37, XIX, reserva à lei complementar a definição das áreas de atuação das fundações.",
+          "dica": "Que lei?",
+          "base": ["cf:art37.XIX"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 4,
+          "afirmacao": "Os empregados de uma fundação pública de direito privado podem ser contratados sem concurso público.",
+          "certo": false,
+          "explicacao": "Mesmo de direito privado, a fundação integra a indireta e se sujeita ao art. 37 da Constituição, inclusive ao concurso.",
+          "dica": "É indireta?",
+          "base": ["doutrina:fundacao-publica"]
+        }
+      ]
+    },
+    {
+      "nome": "Empresas públicas e sociedades de economia mista",
+      "nuance": "As estatais: diferenças de capital e de forma, regime híbrido, privilégios vedados e o que a Lei 13.303 traz.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "Empresa pública ou sociedade de economia mista? Arraste.",
+          "colunas": ["Empresa pública", "Economia mista"],
+          "itens": [
+            {
+              "texto": "Capital 100% público",
+              "coluna": 0
+            },
+            {
+              "texto": "Pode adotar qualquer forma societária",
+              "coluna": 0
+            },
+            {
+              "texto": "Capital público e privado, com controle público",
+              "coluna": 1
+            },
+            {
+              "texto": "Sempre sociedade anônima",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "Na empresa pública o capital é todo público e a forma é livre. Na economia mista, há capital privado, a forma é S.A. e a maioria votante é pública.",
+          "dica": "Olhe o capital e a forma.",
+          "base": ["doutrina:estatais"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Empresas públicas e sociedades de economia mista são pessoas jurídicas de direito privado.",
+          "certo": true,
+          "explicacao": "Ambas têm personalidade de direito privado, ainda que sujeitas a regras de direito público, como concurso e licitação: o regime é híbrido.",
+          "dica": "Público ou privado?",
+          "base": ["doutrina:estatais"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da Constituição.",
+          "texto": "a sujeição ao regime jurídico próprio das empresas ___, inclusive quanto aos direitos e obrigações civis, comerciais, trabalhistas e tributários",
+          "opcoes": ["públicas", "privadas", "estatais"],
+          "correta": 1,
+          "explicacao": "O art. 173, § 1º, II, sujeita a estatal que explora atividade econômica ao regime das empresas privadas, inclusive no trabalho e nos tributos.",
+          "dica": "Concorre com quem?",
+          "base": ["cf:art173.p1.II"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 2,
+          "enunciado": "Estatais (CF, art. 173, § 2º): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "As empresas públicas e as sociedades de economia mista",
+            "poderão gozar de privilégios fiscais não extensivos às do setor privado."
+          ],
+          "errado": 1,
+          "correcoes": [
+            "poderão gozar de privilégios fiscais, se a lei autorizar.",
+            "não poderão gozar de privilégios fiscais não extensivos às do setor privado."
+          ],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O art. 173, § 2º, veda privilégios fiscais que as empresas privadas não tenham: é a garantia da livre concorrência.",
+          "dica": "Concorrência leal.",
+          "base": ["cf:art173.p2"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "O estatuto jurídico das estatais que exploram atividade econômica, previsto no art. 173, § 1º, da Constituição, é estabelecido por:",
+          "opcoes": ["Lei", "Decreto do Presidente", "Resolução do Senado", "Estatuto social de cada empresa, sem lei"],
+          "correta": 0,
+          "explicacao": "O § 1º do art. 173 manda a lei fixar o estatuto da empresa pública, da economia mista e das subsidiárias. Hoje é a Lei 13.303/2016.",
+          "dica": "Que ato?",
+          "base": ["cf:art173.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "As estatais são instituídas por autorização em lei específica e adquirem personalidade com o registro dos atos constitutivos.",
+          "certo": true,
+          "explicacao": "A lei autoriza (CF, art. 37, XIX). A pessoa nasce depois, com o registro na Junta Comercial, como as empresas privadas.",
+          "dica": "Lei e registro.",
+          "base": ["doutrina:estatais"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "A penhora:",
+          "contexto": "Uma empresa pública federal sofre condenação e o credor pede a penhora de um imóvel dela, usado na atividade econômica que explora em concorrência.",
+          "opcoes": [
+            "É sempre vedada, porque os bens são públicos",
+            "Em regra, é possível: a estatal que explora atividade econômica em concorrência segue o regime privado",
+            "Depende de autorização do Congresso",
+            "Só cabe se a empresa falir"
+          ],
+          "correta": 1,
+          "explicacao": "Bens de estatal são privados. O STF afasta a penhora só quando a estatal presta serviço público em regime não concorrencial, como os Correios.",
+          "dica": "Atividade econômica ou serviço público?",
+          "base": ["doutrina:estatais"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Pela Lei 11.101/2005, empresas públicas e sociedades de economia mista não se sujeitam à falência.",
+          "certo": true,
+          "explicacao": "O art. 2º, I, da Lei 11.101 exclui as estatais da falência. Há debate doutrinário quanto às que exploram atividade econômica.",
+          "dica": "Estatal pode falir?",
+          "base": ["doutrina:estatais"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 4,
+          "enunciado": "A Justiça competente para julgar as causas de uma sociedade de economia mista federal é, em regra:",
+          "opcoes": ["A Justiça Federal", "O STF", "A Justiça estadual", "A Justiça Militar"],
+          "correta": 2,
+          "explicacao": "O art. 109, I, da Constituição só leva à Justiça Federal a União, as autarquias e as empresas públicas federais. A economia mista fica na estadual (Súmula 556 do STF).",
+          "dica": "A lista do art. 109, I.",
+          "base": ["jurisprudencia:sumula-556"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Em regra, as licitações e os contratos das estatais seguem a Lei 13.303/2016, e não a Lei 14.133.",
+          "certo": true,
+          "explicacao": "A Lei 14.133 exclui de seu âmbito as estatais, que seguem a Lei 13.303 em licitações e contratos.",
+          "dica": "Qual lei de licitações?",
+          "base": ["doutrina:estatais"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "O Estado cria por lei uma autarquia e lhe transfere um serviço; depois, a autarquia cria superintendências regionais. Há, nessa ordem:",
+      "opcoes": [
+        "Desconcentração e descentralização",
+        "Duas descentralizações",
+        "Duas desconcentrações",
+        "Descentralização e desconcentração"
+      ],
+      "correta": 3,
+      "explicacao": "Criar a autarquia é descentralizar: nasce outra pessoa. Dividi-la em superintendências é desconcentrar: ficam órgãos da mesma pessoa.",
+      "dica": "Conte as pessoas jurídicas.",
+      "base": ["doutrina:descentralizacao"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Sociedade de economia mista é criada por lei específica, e a sua extinção dispensa lei.",
+      "certo": false,
+      "explicacao": "A lei só autoriza a instituição da economia mista (CF, art. 37, XIX). Pelo paralelismo das formas, a extinção também depende de lei autorizadora.",
+      "dica": "Cria ou autoriza?",
+      "base": ["cf:art37.XIX"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Entre a União e uma autarquia federal há hierarquia, o que permite ao ministro rever de ofício qualquer ato da autarquia.",
+      "certo": false,
+      "explicacao": "Há só vinculação e tutela. O recurso hierárquico impróprio, ao ministério, só cabe quando a lei o prevê.",
+      "dica": "Vinculação não é hierarquia.",
+      "base": ["doutrina:autarquia"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 3,
+      "enunciado": "Quem deve figurar no polo passivo?",
+      "contexto": "Um servidor de uma secretaria estadual causa um acidente com o carro oficial. A vítima quer processar a secretaria.",
+      "opcoes": [
+        "O Estado, pessoa jurídica a que a secretaria pertence",
+        "A secretaria, em nome próprio",
+        "Só o servidor",
+        "O secretário, pessoalmente"
+      ],
+      "correta": 0,
+      "explicacao": "A secretaria é órgão, sem personalidade. Pela teoria do órgão, a conduta se imputa ao Estado, que responde de forma objetiva.",
+      "dica": "Quem tem personalidade?",
+      "base": ["doutrina:orgao"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Pelo Decreto-Lei 200, a autarquia tem patrimônio e receita próprios.",
+      "certo": true,
+      "explicacao": "O art. 5º, I, do Decreto-Lei 200 define a autarquia com personalidade jurídica, patrimônio e receita próprios.",
+      "dica": "Patrimônio de quem?",
+      "base": ["dl200:art5.I"]
+    },
+    {
+      "tipo": "certoErradoCorrige",
+      "nivel": 3,
+      "enunciado": "Supervisão ministerial (Decreto-Lei 200, art. 4º, parágrafo único): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+      "trechos": [
+        "As entidades compreendidas na Administração Indireta",
+        "subordinam-se ao Ministério",
+        "em cuja área de competência estiver enquadrada sua principal atividade."
+      ],
+      "errado": 1,
+      "correcoes": ["integram o Ministério", "vinculam-se ao Ministério"],
+      "correcao": 1,
+      "literal": true,
+      "explicacao": "O art. 4º, parágrafo único, fala em vinculação. A entidade da indireta não é subordinada nem integra o ministério.",
+      "dica": "Subordinar ou vincular?",
+      "base": ["dl200:art4.pu"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 4,
+      "enunciado": "Uma fundação pública de direito privado:",
+      "opcoes": [
+        "É criada diretamente pela lei, sem registro",
+        "Tem as prerrogativas da Fazenda Pública",
+        "É instituída por autorização legislativa e nasce com o registro da escritura",
+        "Não integra a Administração indireta"
+      ],
+      "correta": 2,
+      "explicacao": "A de direito privado segue o Decreto-Lei 200: autorização legislativa e registro civil. Quem nasce da lei é a de direito público.",
+      "dica": "Qual das duas espécies?",
+      "base": ["doutrina:fundacao-publica"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Uma empresa pública que explora atividade econômica pode receber isenção de imposto que não alcance as concorrentes privadas.",
+      "certo": false,
+      "explicacao": "O art. 173, § 2º, da Constituição veda às estatais privilégios fiscais que não se estendam ao setor privado.",
+      "dica": "E a livre concorrência?",
+      "base": ["cf:art173.p2"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Pelo Decreto-Lei 200, se a sociedade de economia mista atua em regime de monopólio estatal, a maioria acionária cabe só à União, em caráter permanente.",
+      "certo": true,
+      "explicacao": "É o § 1º do art. 5º do Decreto-Lei 200. Fora do monopólio, a maioria votante pode estar com entidade da indireta.",
+      "dica": "Monopólio muda o quê?",
+      "base": ["dl200:art5.p1"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "Para o STF:",
+      "contexto": "Os Correios, empresa pública que presta serviço postal em regime de exclusividade, sofrem execução de dívida.",
+      "opcoes": [
+        "Seguem o regime privado, com penhora livre",
+        "Podem falir",
+        "Estão fora da Administração indireta",
+        "Têm prerrogativas de Fazenda Pública, como impenhorabilidade dos bens e pagamento por precatório"
+      ],
+      "correta": 3,
+      "explicacao": "O STF estende à estatal que presta serviço público sem concorrência algumas prerrogativas da Fazenda: bens impenhoráveis e precatório.",
+      "dica": "Serviço público exclusivo.",
+      "base": ["jurisprudencia:correios"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "A participação de uma sociedade de economia mista em empresa privada depende de autorização legislativa.",
+      "certo": true,
+      "explicacao": "O art. 37, XX, da Constituição exige autorização legislativa, em cada caso, para criar subsidiárias e para participar de empresa privada.",
+      "dica": "Mesma regra das subsidiárias.",
+      "base": ["cf:art37.XX"]
+    },
+    {
+      "tipo": "classificar",
+      "nivel": 3,
+      "enunciado": "Regime predominante: direito público ou privado? Arraste.",
+      "colunas": ["Público", "Privado"],
+      "itens": [
+        {
+          "texto": "Autarquia",
+          "coluna": 0
+        },
+        {
+          "texto": "Fundação autárquica",
+          "coluna": 0
+        },
+        {
+          "texto": "Agência reguladora",
+          "coluna": 0
+        },
+        {
+          "texto": "Empresa pública",
+          "coluna": 1
+        },
+        {
+          "texto": "Sociedade de economia mista",
+          "coluna": 1
+        },
+        {
+          "texto": "Fundação autorizada por lei e registrada",
+          "coluna": 1
+        }
+      ],
+      "explicacao": "Autarquias, fundações autárquicas e agências são de direito público. Estatais e fundações registradas são de direito privado, com regime híbrido.",
+      "dica": "Criada pela lei ou autorizada?",
+      "base": ["doutrina:administracao-indireta"]
+    }
+  ]
+}

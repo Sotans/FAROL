@@ -44,7 +44,7 @@ Critério: o que mais cai nas três carreiras e **pode ser conferido contra a le
 4. **Atos administrativos:** feito, em revisão (`da-atos`, seção 4.2), em duas camadas: o que tem base na Lei 9.784 passa pela conferência; o que é doutrina fica marcado e vai para a lista do doc 21.
 5. **Poderes administrativos:** feito, em revisão (`da-poderes`, seção 4.3), em duas camadas como Atos, com uma marca própria para jurisprudência do STF.
 6. **Processo administrativo (Lei 9.784):** feito, em revisão (`da-processo`, seção 4.4), quase todo conferido contra a lei; o que Atos e Poderes já cobram aparece só no farol.
-7. **Organização administrativa.**
+7. **Organização administrativa:** feito, em revisão (`da-organizacao`, seção 4.5), com base no Decreto-Lei 200 (só o que segue válido), na Constituição e na doutrina; a Lei 13.303 entra como doutrina.
 8. **Responsabilidade civil do Estado** (base: CF, art. 37, § 6º, já na referência).
 9. **Controle da administração.**
 
@@ -133,6 +133,19 @@ Desenho em `docs/superpowers/specs/2026-12-10-processo-administrativo-design.md`
 | 6. Desistência, recurso e revisão       | Dez dias, três instâncias, efeito suspensivo, agravamento, revisão; SV 21  | `art51`, `art52`, `art56` a `art65` |
 | 7. Prazos, sanções e prioridade         | Contagem, sem suspensão, sanções, lei própria, prioridade aos 60 anos      | `art66` a `art69A`                  |
 
+## 4.5. Módulo 7: Organização administrativa
+
+Desenho em `docs/superpowers/specs/2026-12-10-organizacao-administrativa-design.md`. Seis partes e o farol, 67 questões. Com texto de lei na base: Decreto-Lei 200, arts. 4º e 5º, I e IV (prefixo `dl200:`); Constituição, arts. 37, II, XVII, XIX e XX, e 173, §§ 1º e 2º; Lei 9.784, art. 1º, § 2º. O art. 5º, II e III, do Decreto-Lei 200 (estatal "criada por lei") está em `DECISOES_CONHECIDAS`, superado pela CF, art. 37, XIX, e pela Lei 13.303, e um teste reprova questão que diga que empresa pública ou economia mista é criada por lei, salvo afirmação falsa. O resto é doutrina (inclusive a Lei 13.303, marcada `doutrina:estatais`) ou jurisprudência (Súmula 556 do STF; Correios), listado no doc 21.
+
+| Parte                                                | O que cobra                                                                 | Base                                 |
+| ---------------------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------ |
+| 1. Centralização, descentralização e desconcentração | Outorga e delegação, órgãos × pessoas, vinculação × hierarquia, tutela      | doutrina; `dl200:art4.pu`            |
+| 2. Órgãos públicos                                   | Teoria do órgão, imputação, capacidade processual, classificações           | `9784:art1.p2`; doutrina             |
+| 3. Administração direta e indireta                   | Quem é quem, lei que cria ou autoriza, subsidiárias, concurso e acumulação  | `dl200:art4`; `cf:art37`             |
+| 4. Autarquias                                        | Conceito, direito público, vinculação, prerrogativas, agências e conselhos  | `dl200:art5.I`; doutrina             |
+| 5. Fundações públicas                                | Direito privado (registro) × direito público (fundação autárquica)          | `dl200:art5.IV`, `art5.p3`; doutrina |
+| 6. Empresas públicas e sociedades de economia mista  | Capital e forma, regime privado, privilégios fiscais vedados, penhora, foro | `cf:art173`; doutrina                |
+
 ## 5. Dúvidas para o fundador
 
 1. **Incidência:** os números da seção 2 são estimativas; vale conferir com provas recentes, como no doc 15.
@@ -147,3 +160,4 @@ Desenho em `docs/superpowers/specs/2026-12-10-processo-administrativo-design.md`
 10. **Doutrina em Atos administrativos:** 42 questões não têm texto de lei para conferir. Cada uma está no doc 21 com resposta e explicação; o módulo só sai de "em revisão" depois dessa conferência. Pontos com divergência: o exemplo de ato complexo (decreto com referendo de Ministro) e quais vícios se convalidam.
 11. **Poderes administrativos:** 41 questões com doutrina ou jurisprudência estão no doc 21. Pontos a conferir: sanção a empresa contratada como poder disciplinar (Di Pietro; há quem a ligue ao contrato); a ordem de polícia como fase que não se delega no Tema 532; decreto autônomo só no art. 84, VI. Incidência 0,12 é hipótese.
 12. **Processo administrativo:** conferir no doc 21 as Súmulas Vinculantes 3, 5 e 21 e a questão de doutrina sobre impedimento e suspeição. Os arts. 49-A a 49-G (decisão coordenada, Lei 14.210/2021) ficaram fora; conferir se vale cobrar. Incidência 0,12 é hipótese.
+13. **Organização administrativa:** a natureza da fundação pública é divergente; o módulo segue o STF (direito público ou privado, conforme a lei). A Lei 13.303 entrou como doutrina, sem texto de lei na base: conferir no doc 21 essas questões, as de autarquia e as de órgãos. Incidência 0,12 é hipótese.

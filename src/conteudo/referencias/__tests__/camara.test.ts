@@ -88,6 +88,13 @@ describe('situacaoPelasNotas', () => {
 });
 
 describe('textoSemNotas', () => {
+  it('tira a nota de parágrafo transformado (Decreto-Lei 200)', () => {
+    expect(
+      textoSemNotas(
+        'vinculam-se ao Ministério. (Primitivo § 1º transformado em parágrafo único pela Lei nº 7.596, de 10/4/1987)',
+      ),
+    ).toBe('vinculam-se ao Ministério.');
+  });
   it('tira notas de redação, acréscimo e "Vide", e o espaço antes da pontuação', () => {
     expect(
       textoSemNotas(
@@ -121,6 +128,16 @@ describe('lerDispositivo', () => {
   it('CTN (Lei 5.172): dispositivo sem nota fica vigente', () => {
     const bruto = 'Considera-se poder de polícia atividade da administração pública.';
     expect(lerDispositivo('5172', 'art78.caput', bruto)).toEqual({ texto: bruto, situacao: 'vigente' });
+  });
+  it('Decreto-Lei 200: art. 5º, II, superado pela CF, fica fora da base', () => {
+    expect(lerDispositivo('dl200', 'art5.II', 'Empresa Pública - a entidade criada por lei.').situacao).toBe(
+      'decisaoJudicial',
+    );
+  });
+  it('Decreto-Lei 200: art. 5º, I, segue vigente', () => {
+    expect(lerDispositivo('dl200', 'art5.I', 'Autarquia - o serviço autônomo, criado por lei.').situacao).toBe(
+      'vigente',
+    );
   });
   it('sem decisão e sem nota, vigente e sem notas no texto', () => {
     expect(lerDispositivo('8112', 'art132.IV', 'improbidade administrativa;')).toEqual({

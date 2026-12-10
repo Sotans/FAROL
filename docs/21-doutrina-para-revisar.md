@@ -184,6 +184,188 @@ Gerado por `node scripts/listar-doutrina.mts`; não edite à mão. Estas questõ
   - Resposta: Atestado
   - Explicação: Atos enunciativos certificam ou atestam um fato ou dão uma opinião: certidão, atestado e parecer.
 
+## Organização administrativa (`da-organizacao`)
+
+### Parte 1: Centralização, descentralização e desconcentração
+
+- [ ] `da-organizacao p1-1` (descentralizacao): Quando a União cria uma autarquia e lhe transfere a execução de um serviço, ocorre:
+  - Resposta: Descentralização
+  - Explicação: Descentralizar é distribuir a atividade a outra pessoa jurídica. Desconcentrar é distribuí-la entre órgãos dentro da mesma pessoa.
+
+- [ ] `da-organizacao p1-2` (desconcentracao): Um ministério cria, dentro da sua estrutura, uma secretaria para cuidar de um tema. Isso é:
+  - Resposta: Desconcentração
+  - Explicação: Na desconcentração a atividade fica na mesma pessoa jurídica e é repartida entre órgãos, com hierarquia entre eles.
+
+- [ ] `da-organizacao p1-3` (desconcentracao): Na desconcentração há hierarquia entre os órgãos; na descentralização, a relação entre o ente e a entidade criada é de vinculação, sem hierarquia.
+  - Resposta: Certo
+  - Explicação: Órgãos da mesma pessoa se subordinam. Entre o ente político e a entidade da indireta há só controle finalístico, a tutela.
+
+- [ ] `da-organizacao p1-4` (descentralizacao, desconcentracao): Descentralização ou desconcentração? Arraste.
+  - Resposta: Criação de uma autarquia → Descentralização; Concessão de serviço a empresa privada → Descentralização; Criação de uma fundação pública → Descentralização; Criação de uma secretaria num ministério → Desconcentração; Divisão de uma autarquia em superintendências regionais → Desconcentração
+  - Explicação: Descentralizar envolve outra pessoa: entidade da indireta ou particular. Desconcentrar é repartir entre órgãos, até dentro de uma autarquia.
+
+- [ ] `da-organizacao p1-5` (desconcentracao): Só a Administração direta pode desconcentrar; autarquias e fundações não se dividem em órgãos.
+  - Resposta: Errado
+  - Explicação: Toda pessoa jurídica pode desconcentrar. Uma autarquia federal, por exemplo, tem órgãos internos e superintendências regionais.
+
+- [ ] `da-organizacao p1-6` (descentralizacao): Na descentralização por outorga (ou por serviços), a lei:
+  - Resposta: Cria a entidade e lhe transfere a titularidade e a execução do serviço
+  - Explicação: Na outorga, feita por lei, a entidade da indireta recebe titularidade e execução. Na delegação, por contrato ou ato, o particular recebe só a execução.
+
+- [ ] `da-organizacao p1-7` (descentralizacao): O município firma contrato de concessão com uma empresa privada para operar o transporte coletivo. Que forma de descentralização é essa?
+  - Resposta: Por delegação (ou por colaboração): o particular recebe só a execução do serviço
+  - Explicação: A delegação a particular, por concessão ou permissão, transfere só a execução. A titularidade do serviço continua com o poder público.
+
+- [ ] `da-organizacao p1-8` (tutela): A tutela (controle finalístico) do ente político sobre a autarquia só se exerce nos limites e pelas formas que a lei prevê.
+  - Resposta: Certo
+  - Explicação: Não há hierarquia entre o ente e a autarquia. O controle é de finalidade e depende de previsão legal: não se presume.
+
+### Parte 2: Órgãos públicos
+
+- [ ] `da-organizacao p2-3` (teoria-do-orgao): Pela teoria do órgão, adotada no Brasil, a atuação do agente é imputada à pessoa jurídica a que ele pertence.
+  - Resposta: Certo
+  - Explicação: É a teoria de Otto Gierke: a vontade do agente é atribuída à pessoa jurídica. Substituiu as teorias do mandato e da representação.
+
+- [ ] `da-organizacao p2-4` (orgao): Os órgãos públicos têm personalidade jurídica própria e, por isso, respondem em nome próprio pelos danos que causam.
+  - Resposta: Errado
+  - Explicação: Órgão é centro de competência sem personalidade. Quem responde é a pessoa jurídica a que ele pertence.
+
+- [ ] `da-organizacao p2-5` (teoria-do-orgao): Teoria do órgão ou teoria superada? Arraste.
+  - Resposta: O agente atua como parte da pessoa jurídica → Teoria do órgão; A vontade do agente é imputada ao Estado → Teoria do órgão; O agente é mandatário do Estado → Teoria superada; O agente é representante, como um tutor → Teoria superada
+  - Explicação: As teorias do mandato e da representação foram superadas: o Estado não outorga mandato nem é incapaz. Vale a imputação.
+
+- [ ] `da-organizacao p2-6` (orgao): Em regra, órgãos não têm capacidade processual. A doutrina e a jurisprudência admitem exceção para:
+  - Resposta: Órgãos independentes e autônomos, na defesa das suas prerrogativas
+  - Explicação: Mesas das Casas legislativas e tribunais, por exemplo, podem ir a juízo para defender suas competências, por mandado de segurança.
+
+- [ ] `da-organizacao p2-7` (classificacao-orgaos): Classifique o órgão pela posição estatal. Arraste.
+  - Resposta: Câmara dos Deputados → Independente; Presidência da República → Independente; Tribunal de Contas → Independente; Ministério da Saúde → Autônomo; Secretaria de Estado da Fazenda → Autônomo
+  - Explicação: Independentes vêm da Constituição e não se subordinam a ninguém. Autônomos ficam logo abaixo deles, com autonomia administrativa e financeira.
+
+- [ ] `da-organizacao p2-8` (classificacao-orgaos): Órgão composto é o que reúne na sua estrutura outros órgãos menores; órgão simples não tem outros órgãos dentro de si.
+  - Resposta: Certo
+  - Explicação: Quanto à estrutura, o órgão é simples (unitário) ou composto. Um ministério, com secretarias e departamentos, é composto.
+
+- [ ] `da-organizacao p2-9` (classificacao-orgaos): Quanto à atuação funcional, um órgão cuja decisão depende da vontade de vários membros, como um conselho, é:
+  - Resposta: Colegiado
+  - Explicação: Órgão singular decide pela vontade de um agente; colegiado, pela vontade conjunta de vários.
+
+### Parte 3: Administração direta e indireta
+
+- [ ] `da-organizacao p3-9` (administracao-indireta): Toda entidade da Administração indireta está sujeita ao controle externo do Tribunal de Contas.
+  - Resposta: Certo
+  - Explicação: Autarquias, fundações e estatais gerem recursos públicos e prestam contas. O controle do Tribunal de Contas alcança toda a indireta.
+
+### Parte 4: Autarquias
+
+- [ ] `da-organizacao p4-3` (autarquia): A autarquia é pessoa jurídica de direito público.
+  - Resposta: Certo
+  - Explicação: Por executar atividade típica de Estado, a autarquia tem personalidade de direito público, com prerrogativas e sujeições desse regime.
+
+- [ ] `da-organizacao p4-4` (autarquia): A autarquia é subordinada hierarquicamente ao ministério a que se vincula.
+  - Resposta: Errado
+  - Explicação: A autarquia é vinculada, não subordinada: sofre só controle finalístico (supervisão ministerial). Não há hierarquia.
+
+- [ ] `da-organizacao p4-5` (autarquia): Vale para a autarquia? Arraste.
+  - Resposta: Bens públicos, impenhoráveis → Vale; Prazos processuais em dobro → Vale; Imunidade de impostos ligados às suas finalidades → Vale; Falência → Não vale; Contratar sem licitação, como empresa privada → Não vale
+  - Explicação: A autarquia tem as prerrogativas da Fazenda Pública: bens impenhoráveis, prazos diferenciados, imunidade recíproca. Não se sujeita à falência.
+
+- [ ] `da-organizacao p4-6` (autarquia): A autarquia responde objetivamente pelos danos que seus agentes causarem a terceiros, e o ente que a criou responde só de forma subsidiária.
+  - Resposta: Certo
+  - Explicação: Pessoa de direito público, a autarquia responde de forma objetiva (CF, art. 37, § 6º). Esgotado o patrimônio dela, responde o ente político.
+
+- [ ] `da-organizacao p4-7` (agencias-reguladoras): As agências reguladoras federais são, em regra, criadas como:
+  - Resposta: Autarquias em regime especial
+  - Explicação: Agências reguladoras são autarquias especiais: dirigentes com mandato fixo e maior autonomia diante do ministério.
+
+- [ ] `da-organizacao p4-8` (agencias-reguladoras): O Presidente quer exonerar, sem motivo, o diretor de uma agência reguladora no meio do mandato. Isso é possível?
+  - Resposta: Em regra, não: o mandato fixo é o que torna a agência uma autarquia especial
+  - Explicação: O mandato fixo dos dirigentes dá à agência autonomia reforçada. A perda do cargo antes do fim do mandato só ocorre nos casos que a lei prevê.
+
+- [ ] `da-organizacao p4-9` (autarquia): Os conselhos de fiscalização profissional, como o CREA, têm natureza de autarquia, salvo a OAB, que o STF trata como entidade sui generis.
+  - Resposta: Certo
+  - Explicação: O STF reconhece natureza autárquica aos conselhos profissionais (ADI 1.717). Para a OAB, decidiu na ADI 3.026 que não integra a indireta.
+
+### Parte 5: Fundações públicas
+
+- [ ] `da-organizacao p5-4` (fundacao-publica): Para o STF e a maioria da doutrina, a fundação pública pode ter personalidade:
+  - Resposta: De direito público ou de direito privado, conforme a lei que a institui
+  - Explicação: O tema é divergente. Prevalece que o ente escolhe: a fundação de direito público é criada por lei; a de direito privado, autorizada por lei.
+
+- [ ] `da-organizacao p5-5` (fundacao-publica): A fundação pública de direito público é espécie de autarquia, chamada fundação autárquica.
+  - Resposta: Certo
+  - Explicação: Com personalidade de direito público, a fundação segue o regime das autarquias: criada por lei, com as mesmas prerrogativas.
+
+- [ ] `da-organizacao p5-6` (fundacao-publica): Qual espécie de fundação pública? Arraste.
+  - Resposta: Criada diretamente por lei → Direito público; Tem as prerrogativas da autarquia → Direito público; Nasce com o registro da escritura → Direito privado; A lei só autoriza a instituição → Direito privado
+  - Explicação: A de direito público nasce da lei, como autarquia. A de direito privado precisa de lei autorizadora e do registro.
+
+- [ ] `da-organizacao p5-7` (fundacao-publica): Uma fundação de direito público estadual deve indenizar um particular e tenta fazer o pagamento fora da ordem de precatórios. Como deve pagar?
+  - Resposta: Por precatório, como Fazenda Pública
+  - Explicação: Fundação de direito público tem regime de autarquia: bens públicos, impenhoráveis, e pagamento de condenações por precatório.
+
+- [ ] `da-organizacao p5-9` (fundacao-publica): Os empregados de uma fundação pública de direito privado podem ser contratados sem concurso público.
+  - Resposta: Errado
+  - Explicação: Mesmo de direito privado, a fundação integra a indireta e se sujeita ao art. 37 da Constituição, inclusive ao concurso.
+
+### Parte 6: Empresas públicas e sociedades de economia mista
+
+- [ ] `da-organizacao p6-1` (estatais): Empresa pública ou sociedade de economia mista? Arraste.
+  - Resposta: Capital 100% público → Empresa pública; Pode adotar qualquer forma societária → Empresa pública; Capital público e privado, com controle público → Economia mista; Sempre sociedade anônima → Economia mista
+  - Explicação: Na empresa pública o capital é todo público e a forma é livre. Na economia mista, há capital privado, a forma é S.A. e a maioria votante é pública.
+
+- [ ] `da-organizacao p6-2` (estatais): Empresas públicas e sociedades de economia mista são pessoas jurídicas de direito privado.
+  - Resposta: Certo
+  - Explicação: Ambas têm personalidade de direito privado, ainda que sujeitas a regras de direito público, como concurso e licitação: o regime é híbrido.
+
+- [ ] `da-organizacao p6-6` (estatais): As estatais são instituídas por autorização em lei específica e adquirem personalidade com o registro dos atos constitutivos.
+  - Resposta: Certo
+  - Explicação: A lei autoriza (CF, art. 37, XIX). A pessoa nasce depois, com o registro na Junta Comercial, como as empresas privadas.
+
+- [ ] `da-organizacao p6-7` (estatais): Uma empresa pública federal sofre condenação e o credor pede a penhora de um imóvel dela, usado na atividade econômica que explora em concorrência. A penhora:
+  - Resposta: Em regra, é possível: a estatal que explora atividade econômica em concorrência segue o regime privado
+  - Explicação: Bens de estatal são privados. O STF afasta a penhora só quando a estatal presta serviço público em regime não concorrencial, como os Correios.
+
+- [ ] `da-organizacao p6-8` (estatais): Pela Lei 11.101/2005, empresas públicas e sociedades de economia mista não se sujeitam à falência.
+  - Resposta: Certo
+  - Explicação: O art. 2º, I, da Lei 11.101 exclui as estatais da falência. Há debate doutrinário quanto às que exploram atividade econômica.
+
+- [ ] `da-organizacao p6-10` (estatais): Em regra, as licitações e os contratos das estatais seguem a Lei 13.303/2016, e não a Lei 14.133.
+  - Resposta: Certo
+  - Explicação: A Lei 14.133 exclui de seu âmbito as estatais, que seguem a Lei 13.303 em licitações e contratos.
+
+### Farol
+
+- [ ] `da-organizacao farol-1` (descentralizacao): O Estado cria por lei uma autarquia e lhe transfere um serviço; depois, a autarquia cria superintendências regionais. Há, nessa ordem:
+  - Resposta: Descentralização e desconcentração
+  - Explicação: Criar a autarquia é descentralizar: nasce outra pessoa. Dividi-la em superintendências é desconcentrar: ficam órgãos da mesma pessoa.
+
+- [ ] `da-organizacao farol-3` (autarquia): Entre a União e uma autarquia federal há hierarquia, o que permite ao ministro rever de ofício qualquer ato da autarquia.
+  - Resposta: Errado
+  - Explicação: Há só vinculação e tutela. O recurso hierárquico impróprio, ao ministério, só cabe quando a lei o prevê.
+
+- [ ] `da-organizacao farol-4` (orgao): Um servidor de uma secretaria estadual causa um acidente com o carro oficial. A vítima quer processar a secretaria. Quem deve figurar no polo passivo?
+  - Resposta: O Estado, pessoa jurídica a que a secretaria pertence
+  - Explicação: A secretaria é órgão, sem personalidade. Pela teoria do órgão, a conduta se imputa ao Estado, que responde de forma objetiva.
+
+- [ ] `da-organizacao farol-7` (fundacao-publica): Uma fundação pública de direito privado:
+  - Resposta: É instituída por autorização legislativa e nasce com o registro da escritura
+  - Explicação: A de direito privado segue o Decreto-Lei 200: autorização legislativa e registro civil. Quem nasce da lei é a de direito público.
+
+- [ ] `da-organizacao farol-12` (administracao-indireta): Regime predominante: direito público ou privado? Arraste.
+  - Resposta: Autarquia → Público; Fundação autárquica → Público; Agência reguladora → Público; Empresa pública → Privado; Sociedade de economia mista → Privado; Fundação autorizada por lei e registrada → Privado
+  - Explicação: Autarquias, fundações autárquicas e agências são de direito público. Estatais e fundações registradas são de direito privado, com regime híbrido.
+
+### Jurisprudência
+
+- [ ] `da-organizacao p6-9` (sumula-556): A Justiça competente para julgar as causas de uma sociedade de economia mista federal é, em regra:
+  - Resposta: A Justiça estadual
+  - Explicação: O art. 109, I, da Constituição só leva à Justiça Federal a União, as autarquias e as empresas públicas federais. A economia mista fica na estadual (Súmula 556 do STF).
+
+- [ ] `da-organizacao farol-10` (correios): Os Correios, empresa pública que presta serviço postal em regime de exclusividade, sofrem execução de dívida. Para o STF:
+  - Resposta: Têm prerrogativas de Fazenda Pública, como impenhorabilidade dos bens e pagamento por precatório
+  - Explicação: O STF estende à estatal que presta serviço público sem concorrência algumas prerrogativas da Fazenda: bens impenhoráveis e precatório.
+
 ## Poderes administrativos (`da-poderes`)
 
 ### Parte 1: Vinculado, discricionário e abuso de poder
