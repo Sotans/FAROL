@@ -23,4 +23,5 @@ export const modulosEmRevisao: ReadonlySet<string> = new Set([
   'da-improbidade',
   'da-licitacoes',
   'da-atos',
+  'da-poderes',
 ]);

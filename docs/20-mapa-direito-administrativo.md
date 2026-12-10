@@ -42,7 +42,7 @@ Critério: o que mais cai nas três carreiras e **pode ser conferido contra a le
 2. **Improbidade administrativa (Lei 8.429):** "questão certa" (F3), refeita pela Lei 14.230/2021: é onde a letra da lei mais pega quem estudou pelo texto antigo.
 3. **Licitações e contratos (Lei 14.133):** o tema mais cobrado no geral (F3, F5, F7). Feito, em revisão (`da-licitacoes`, seção 4.1); o texto vem da Câmara, como o das outras leis.
 4. **Atos administrativos:** feito, em revisão (`da-atos`, seção 4.2), em duas camadas: o que tem base na Lei 9.784 passa pela conferência; o que é doutrina fica marcado e vai para a lista do doc 21.
-5. **Poderes administrativos.**
+5. **Poderes administrativos:** feito, em revisão (`da-poderes`, seção 4.3), em duas camadas como Atos, com uma marca própria para jurisprudência do STF.
 6. **Processo administrativo (Lei 9.784).**
 7. **Organização administrativa.**
 8. **Responsabilidade civil do Estado** (base: CF, art. 37, § 6º, já na referência).
@@ -106,6 +106,19 @@ Desenho em `docs/superpowers/specs/2026-12-10-atos-administrativos-design.md`. S
 | 5. Motivação                         | Quando a lei exige motivação, como deve ser, motivos determinantes                     | `9784:art50`; `doutrina:motivos-determinantes` |
 | 6. Extinção                          | Anulação, revogação, decadência de cinco anos, convalidação                            | `9784:art53` a `art55`; `doutrina:extincao`    |
 
+## 4.3. Módulo 5: Poderes administrativos
+
+Desenho em `docs/superpowers/specs/2026-12-10-poderes-administrativos-design.md`. Seis partes e o farol, 66 questões: 25 só com base em lei (Constituição, CTN, Lei 9.784 e Lei 8.112), 36 com doutrina e 5 com jurisprudência (`jurisprudencia:tema-532`), essas duas listadas no doc 21.
+
+| Parte                                         | O que cobra                                                                 | Base                                                     |
+| --------------------------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------- |
+| 1. Vinculado, discricionário e abuso de poder | Margem de escolha, controle judicial, poder-dever, excesso e desvio         | `doutrina:*`; `8112:art116.XII`; `5172:art78.pu`         |
+| 2. Hierárquico                                | Ordens, revisão, delegação e avocação; hierarquia só dentro da mesma pessoa | `9784:art11` a `art17`; `8112:art116.IV`                 |
+| 3. Disciplinar                                | Quem está sujeito, dever de apurar, penalidades e quem as aplica            | `8112:art127` a `art143`; `doutrina:disciplinar`         |
+| 4. Regulamentar                               | Decreto de execução, decreto autônomo, sustação pelo Congresso              | `cf:art84.IV`, `cf:art84.VI`, `cf:art49.V`; `doutrina:*` |
+| 5. Poder de polícia: conceito e atributos     | Conceito do CTN, taxa, atributos, polícia administrativa e judiciária       | `5172:art77`, `5172:art78`; `doutrina:atributos-policia` |
+| 6. Poder de polícia: ciclo e delegação        | Quatro fases do ciclo; delegação a estatal (STF, Tema 532)                  | `doutrina:ciclo-de-policia`; `jurisprudencia:tema-532`   |
+
 ## 5. Dúvidas para o fundador
 
 1. **Incidência:** os números da seção 2 são estimativas; vale conferir com provas recentes, como no doc 15.
@@ -118,3 +131,4 @@ Desenho em `docs/superpowers/specs/2026-12-10-atos-administrativos-design.md`. S
 8. **Valores da dispensa (Lei 14.133, art. 75, I e II):** um decreto atualiza os valores todo ano. O módulo de Licitações cobra só a regra (obras e engenharia com o dobro do limite de compras; duplicação para consórcio e agência executiva), e um teste reprova questão `da-*` com "100.000" ou "50.000". Conferir se vale cobrar o valor do decreto do ano.
 9. **Emergência e calamidade (Lei 14.133, art. 75, VIII):** a página da Câmara marca o inciso com decisão judicial, e ele ficou fora do módulo. Conferir a decisão.
 10. **Doutrina em Atos administrativos:** 42 questões não têm texto de lei para conferir. Cada uma está no doc 21 com resposta e explicação; o módulo só sai de "em revisão" depois dessa conferência. Pontos com divergência: o exemplo de ato complexo (decreto com referendo de Ministro) e quais vícios se convalidam.
+11. **Poderes administrativos:** 41 questões com doutrina ou jurisprudência estão no doc 21. Pontos a conferir: sanção a empresa contratada como poder disciplinar (Di Pietro; há quem a ligue ao contrato); a ordem de polícia como fase que não se delega no Tema 532; decreto autônomo só no art. 84, VI. Incidência 0,12 é hipótese.
