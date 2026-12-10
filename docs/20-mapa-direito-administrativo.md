@@ -43,7 +43,7 @@ Critério: o que mais cai nas três carreiras e **pode ser conferido contra a le
 3. **Licitações e contratos (Lei 14.133):** o tema mais cobrado no geral (F3, F5, F7). Feito, em revisão (`da-licitacoes`, seção 4.1); o texto vem da Câmara, como o das outras leis.
 4. **Atos administrativos:** feito, em revisão (`da-atos`, seção 4.2), em duas camadas: o que tem base na Lei 9.784 passa pela conferência; o que é doutrina fica marcado e vai para a lista do doc 21.
 5. **Poderes administrativos:** feito, em revisão (`da-poderes`, seção 4.3), em duas camadas como Atos, com uma marca própria para jurisprudência do STF.
-6. **Processo administrativo (Lei 9.784).**
+6. **Processo administrativo (Lei 9.784):** feito, em revisão (`da-processo`, seção 4.4), quase todo conferido contra a lei; o que Atos e Poderes já cobram aparece só no farol.
 7. **Organização administrativa.**
 8. **Responsabilidade civil do Estado** (base: CF, art. 37, § 6º, já na referência).
 9. **Controle da administração.**
@@ -119,6 +119,20 @@ Desenho em `docs/superpowers/specs/2026-12-10-poderes-administrativos-design.md`
 | 5. Poder de polícia: conceito e atributos     | Conceito do CTN, taxa, atributos, polícia administrativa e judiciária       | `5172:art77`, `5172:art78`; `doutrina:atributos-policia` |
 | 6. Poder de polícia: ciclo e delegação        | Quatro fases do ciclo; delegação a estatal (STF, Tema 532)                  | `doutrina:ciclo-de-policia`; `jurisprudencia:tema-532`   |
 
+## 4.4. Módulo 6: Processo administrativo (Lei 9.784)
+
+Desenho em `docs/superpowers/specs/2026-12-10-processo-administrativo-design.md`. Sete partes e o farol, 78 questões: 74 com base só na Lei 9.784 (prefixo `9784:`), 3 com súmula vinculante (`jurisprudencia:sv-3`, `sv-5`, `sv-21`) e 1 de doutrina (impedimento × suspeição), essas quatro listadas no doc 21. Delegação, motivação e anulação (arts. 11 a 17, 50 e 53 a 55) ficam só no farol. O gerador reprova questão cujo prazo ou número não esteja no texto da lei da base.
+
+| Parte                                   | O que cobra                                                                | Base                                |
+| --------------------------------------- | -------------------------------------------------------------------------- | ----------------------------------- |
+| 1. Abrangência e princípios             | Âmbito da lei, órgão, entidade e autoridade, princípios e critérios        | `art1`, `art2`                      |
+| 2. Administrados, início e interessados | Direitos e deveres, início de ofício ou a pedido, interessados, capacidade | `art3` a `art10`                    |
+| 3. Impedimento e suspeição              | Hipóteses, dever de comunicar, falta grave, recurso sem efeito suspensivo  | `art18` a `art21`                   |
+| 4. Forma, tempo, lugar e comunicação    | Informalismo, dias úteis, prazo geral de cinco dias, intimação             | `art22` a `art28`                   |
+| 5. Instrução e dever de decidir         | Provas, pareceres, alegações em dez dias, decisão em trinta                | `art29` a `art49`                   |
+| 6. Desistência, recurso e revisão       | Dez dias, três instâncias, efeito suspensivo, agravamento, revisão; SV 21  | `art51`, `art52`, `art56` a `art65` |
+| 7. Prazos, sanções e prioridade         | Contagem, sem suspensão, sanções, lei própria, prioridade aos 60 anos      | `art66` a `art69A`                  |
+
 ## 5. Dúvidas para o fundador
 
 1. **Incidência:** os números da seção 2 são estimativas; vale conferir com provas recentes, como no doc 15.
@@ -132,3 +146,4 @@ Desenho em `docs/superpowers/specs/2026-12-10-poderes-administrativos-design.md`
 9. **Emergência e calamidade (Lei 14.133, art. 75, VIII):** a página da Câmara marca o inciso com decisão judicial, e ele ficou fora do módulo. Conferir a decisão.
 10. **Doutrina em Atos administrativos:** 42 questões não têm texto de lei para conferir. Cada uma está no doc 21 com resposta e explicação; o módulo só sai de "em revisão" depois dessa conferência. Pontos com divergência: o exemplo de ato complexo (decreto com referendo de Ministro) e quais vícios se convalidam.
 11. **Poderes administrativos:** 41 questões com doutrina ou jurisprudência estão no doc 21. Pontos a conferir: sanção a empresa contratada como poder disciplinar (Di Pietro; há quem a ligue ao contrato); a ordem de polícia como fase que não se delega no Tema 532; decreto autônomo só no art. 84, VI. Incidência 0,12 é hipótese.
+12. **Processo administrativo:** conferir no doc 21 as Súmulas Vinculantes 3, 5 e 21 e a questão de doutrina sobre impedimento e suspeição. Os arts. 49-A a 49-G (decisão coordenada, Lei 14.210/2021) ficaram fora; conferir se vale cobrar. Incidência 0,12 é hipótese.

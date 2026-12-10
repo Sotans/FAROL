@@ -1,14 +1,194 @@
 {
   "fonte": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html",
   "extraidoEm": "2026-12-10",
-  "atualizadoAte": "Lei nº 11.417, de 19/12/2006",
+  "atualizadoAte": "Lei nº 14.210, de 30/9/2021",
   "dispositivos": {
+    "art1.caput": {
+      "texto": "Esta Lei estabelece normas básicas sobre o processo administrativo no âmbito da Administração Federal direta e indireta, visando, em especial, à proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração.",
+      "situacao": "vigente"
+    },
+    "art1.p1": {
+      "texto": "Os preceitos desta Lei também se aplicam aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa.",
+      "situacao": "vigente"
+    },
+    "art1.p2": {
+      "texto": "Para os fins desta Lei, consideram-se:",
+      "situacao": "vigente"
+    },
+    "art1.p2.I": {
+      "texto": "órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta;",
+      "situacao": "vigente"
+    },
+    "art1.p2.II": {
+      "texto": "entidade - a unidade de atuação dotada de personalidade jurídica;",
+      "situacao": "vigente"
+    },
+    "art1.p2.III": {
+      "texto": "autoridade - o servidor ou agente público dotado de poder de decisão.",
+      "situacao": "vigente"
+    },
     "art2.caput": {
       "texto": "A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.",
       "situacao": "vigente"
     },
+    "art2.pu": {
+      "texto": "Nos processos administrativos serão observados, entre outros, os critérios de:",
+      "situacao": "vigente"
+    },
+    "art2.pu.I": {
+      "texto": "atuação conforme a lei e o Direito;",
+      "situacao": "vigente"
+    },
+    "art2.pu.II": {
+      "texto": "atendimento a fins de interesse geral, vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei;",
+      "situacao": "vigente"
+    },
+    "art2.pu.III": {
+      "texto": "objetividade no atendimento do interesse público, vedada a promoção pessoal de agentes ou autoridades;",
+      "situacao": "vigente"
+    },
+    "art2.pu.IV": {
+      "texto": "atuação segundo padrões éticos de probidade, decoro e boa-fé;",
+      "situacao": "vigente"
+    },
+    "art2.pu.IX": {
+      "texto": "adoção de formas simples, suficientes para propiciar adequado grau de certeza, segurança e respeito aos direitos dos administrados;",
+      "situacao": "vigente"
+    },
+    "art2.pu.V": {
+      "texto": "divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas na Constituição;",
+      "situacao": "vigente"
+    },
+    "art2.pu.VI": {
+      "texto": "adequação entre meios e fins, vedada a imposição de obrigações, restrições e sanções em medida superior àquelas estritamente necessárias ao atendimento do interesse público;",
+      "situacao": "vigente"
+    },
     "art2.pu.VII": {
       "texto": "indicação dos pressupostos de fato e de direito que determinarem a decisão;",
+      "situacao": "vigente"
+    },
+    "art2.pu.VIII": {
+      "texto": "observância das formalidades essenciais à garantia dos direitos dos administrados;",
+      "situacao": "vigente"
+    },
+    "art2.pu.X": {
+      "texto": "garantia dos direitos à comunicação, à apresentação de alegações finais, à produção de provas e à interposição de recursos, nos processos de que possam resultar sanções e nas situações de litígio;",
+      "situacao": "vigente"
+    },
+    "art2.pu.XI": {
+      "texto": "proibição de cobrança de despesas processuais, ressalvadas as previstas em lei;",
+      "situacao": "vigente"
+    },
+    "art2.pu.XII": {
+      "texto": "impulsão, de ofício, do processo administrativo, sem prejuízo da atuação dos interessados;",
+      "situacao": "vigente"
+    },
+    "art2.pu.XIII": {
+      "texto": "interpretação da norma administrativa da forma que melhor garanta o atendimento do fim público a que se dirige, vedada aplicação retroativa de nova interpretação.",
+      "situacao": "vigente"
+    },
+    "art3.caput": {
+      "texto": "O administrado tem os seguintes direitos perante a Administração, sem prejuízo de outros que lhe sejam assegurados:",
+      "situacao": "vigente"
+    },
+    "art3.I": {
+      "texto": "ser tratado com respeito pelas autoridades e servidores, que deverão facilitar o exercício de seus direitos e o cumprimento de suas obrigações;",
+      "situacao": "vigente"
+    },
+    "art3.II": {
+      "texto": "ter ciência da tramitação dos processos administrativos em que tenha a condição de interessado, ter vista dos autos, obter cópias de documentos neles contidos e conhecer as decisões proferidas;",
+      "situacao": "vigente"
+    },
+    "art3.III": {
+      "texto": "formular alegações e apresentar documentos antes da decisão, os quais serão objeto de consideração pelo órgão competente;",
+      "situacao": "vigente"
+    },
+    "art3.IV": {
+      "texto": "fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação, por força de lei.",
+      "situacao": "vigente"
+    },
+    "art4.caput": {
+      "texto": "São deveres do administrado perante a Administração, sem prejuízo de outros previstos em ato normativo:",
+      "situacao": "vigente"
+    },
+    "art4.I": {
+      "texto": "expor os fatos conforme a verdade;",
+      "situacao": "vigente"
+    },
+    "art4.II": {
+      "texto": "proceder com lealdade, urbanidade e boa-fé;",
+      "situacao": "vigente"
+    },
+    "art4.III": {
+      "texto": "não agir de modo temerário;",
+      "situacao": "vigente"
+    },
+    "art4.IV": {
+      "texto": "prestar as informações que lhe forem solicitadas e colaborar para o esclarecimento dos fatos.",
+      "situacao": "vigente"
+    },
+    "art5.caput": {
+      "texto": "O processo administrativo pode iniciar-se de ofício ou a pedido de interessado.",
+      "situacao": "vigente"
+    },
+    "art6.caput": {
+      "texto": "O requerimento inicial do interessado, salvo casos em que for admitida solicitação oral, deve ser formulado por escrito e conter os seguintes dados:",
+      "situacao": "vigente"
+    },
+    "art6.I": {
+      "texto": "órgão ou autoridade administrativa a que se dirige;",
+      "situacao": "vigente"
+    },
+    "art6.II": {
+      "texto": "identificação do interessado ou de quem o represente;",
+      "situacao": "vigente"
+    },
+    "art6.III": {
+      "texto": "domicílio do requerente ou local para recebimento de comunicações;",
+      "situacao": "vigente"
+    },
+    "art6.IV": {
+      "texto": "formulação do pedido, com exposição dos fatos e de seus fundamentos;",
+      "situacao": "vigente"
+    },
+    "art6.pu": {
+      "texto": "É vedada à Administração a recusa imotivada de recebimento de documentos, devendo o servidor orientar o interessado quanto ao suprimento de eventuais falhas.",
+      "situacao": "vigente"
+    },
+    "art6.V": {
+      "texto": "data e assinatura do requerente ou de seu representante.",
+      "situacao": "vigente"
+    },
+    "art7.caput": {
+      "texto": "Os órgãos e entidades administrativas deverão elaborar modelos ou formulários padronizados para assuntos que importem pretensões equivalentes.",
+      "situacao": "vigente"
+    },
+    "art8.caput": {
+      "texto": "Quando os pedidos de uma pluralidade de interessados tiverem conteúdo e fundamentos idênticos, poderão ser formulados em um único requerimento, salvo preceito legal em contrário.",
+      "situacao": "vigente"
+    },
+    "art9.caput": {
+      "texto": "São legitimados como interessados no processo administrativo:",
+      "situacao": "vigente"
+    },
+    "art9.I": {
+      "texto": "pessoas físicas ou jurídicas que o iniciem como titulares de direitos ou interesses individuais ou no exercício do direito de representação;",
+      "situacao": "vigente"
+    },
+    "art9.II": {
+      "texto": "aqueles que, sem terem iniciado o processo, têm direitos ou interesses que possam ser afetados pela decisão a ser adotada;",
+      "situacao": "vigente"
+    },
+    "art9.III": {
+      "texto": "as organizações e associações representativas, no tocante a direitos e interesses coletivos;",
+      "situacao": "vigente"
+    },
+    "art9.IV": {
+      "texto": "as pessoas ou as associações legalmente constituídas quanto a direitos ou interesses difusos.",
+      "situacao": "vigente"
+    },
+    "art10.caput": {
+      "texto": "São capazes, para fins de processo administrativo, os maiores de dezoito anos, ressalvada previsão especial em ato normativo próprio.",
       "situacao": "vigente"
     },
     "art11.caput": {
@@ -59,6 +239,378 @@
       "texto": "Inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante a autoridade de menor grau hierárquico para decidir.",
       "situacao": "vigente"
     },
+    "art18.caput": {
+      "texto": "É impedido de atuar em processo administrativo o servidor ou autoridade que:",
+      "situacao": "vigente"
+    },
+    "art18.I": {
+      "texto": "tenha interesse direto ou indireto na matéria;",
+      "situacao": "vigente"
+    },
+    "art18.II": {
+      "texto": "tenha participado ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau;",
+      "situacao": "vigente"
+    },
+    "art18.III": {
+      "texto": "esteja litigando judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro.",
+      "situacao": "vigente"
+    },
+    "art19.caput": {
+      "texto": "A autoridade ou servidor que incorrer em impedimento deve comunicar o fato à autoridade competente, abstendo-se de atuar.",
+      "situacao": "vigente"
+    },
+    "art19.pu": {
+      "texto": "A omissão do dever de comunicar o impedimento constitui falta grave, para efeitos disciplinares.",
+      "situacao": "vigente"
+    },
+    "art20.caput": {
+      "texto": "Pode ser argüida a suspeição de autoridade ou servidor que tenha amizade íntima ou inimizade notória com algum dos interessados ou com os respectivos cônjuges, companheiros, parentes e afins até o terceiro grau.",
+      "situacao": "vigente"
+    },
+    "art21.caput": {
+      "texto": "O indeferimento de alegação de suspeição poderá ser objeto de recurso, sem efeito suspensivo.",
+      "situacao": "vigente"
+    },
+    "art22.caput": {
+      "texto": "Os atos do processo administrativo não dependem de forma determinada senão quando a lei expressamente a exigir.",
+      "situacao": "vigente"
+    },
+    "art22.p1": {
+      "texto": "Os atos do processo devem ser produzidos por escrito, em vernáculo, com a data e o local de sua realização e a assinatura da autoridade responsável.",
+      "situacao": "vigente"
+    },
+    "art22.p2": {
+      "texto": "Salvo imposição legal, o reconhecimento de firma somente será exigido quando houver dúvida de autenticidade.",
+      "situacao": "vigente"
+    },
+    "art22.p3": {
+      "texto": "A autenticação de documentos exigidos em cópia poderá ser feita pelo órgão administrativo.",
+      "situacao": "vigente"
+    },
+    "art22.p4": {
+      "texto": "O processo deverá ter suas páginas numeradas seqüencialmente e rubricadas.",
+      "situacao": "vigente"
+    },
+    "art23.caput": {
+      "texto": "Os atos do processo devem realizar-se em dias úteis, no horário normal de funcionamento da repartição na qual tramitar o processo.",
+      "situacao": "vigente"
+    },
+    "art23.pu": {
+      "texto": "Serão concluídos depois do horário normal os atos já iniciados, cujo adiamento prejudique o curso regular do procedimento ou cause dano ao interessado ou à Administração.",
+      "situacao": "vigente"
+    },
+    "art24.caput": {
+      "texto": "Inexistindo disposição específica, os atos do órgão ou autoridade responsável pelo processo e dos administrados que dele participem devem ser praticados no prazo de cinco dias, salvo motivo de força maior.",
+      "situacao": "vigente"
+    },
+    "art24.pu": {
+      "texto": "O prazo previsto neste artigo pode ser dilatado até o dobro, mediante comprovada justificação.",
+      "situacao": "vigente"
+    },
+    "art25.caput": {
+      "texto": "Os atos do processo devem realizar-se preferencialmente na sede do órgão, cientificando-se o interessado se outro for o local de realização.",
+      "situacao": "vigente"
+    },
+    "art26.caput": {
+      "texto": "O órgão competente perante o qual tramita o processo administrativo determinará a intimação do interessado para ciência de decisão ou a efetivação de diligências.",
+      "situacao": "vigente"
+    },
+    "art26.p1": {
+      "texto": "A intimação deverá conter:",
+      "situacao": "vigente"
+    },
+    "art26.p1.I": {
+      "texto": "identificação do intimado e nome do órgão ou entidade administrativa;",
+      "situacao": "vigente"
+    },
+    "art26.p1.II": {
+      "texto": "finalidade da intimação;",
+      "situacao": "vigente"
+    },
+    "art26.p1.III": {
+      "texto": "data, hora e local em que deve comparecer;",
+      "situacao": "vigente"
+    },
+    "art26.p1.IV": {
+      "texto": "se o intimado deve comparecer pessoalmente, ou fazer-se representar;",
+      "situacao": "vigente"
+    },
+    "art26.p1.V": {
+      "texto": "informação da continuidade do processo independentemente do seu comparecimento;",
+      "situacao": "vigente"
+    },
+    "art26.p1.VI": {
+      "texto": "indicação dos fatos e fundamentos legais pertinentes.",
+      "situacao": "vigente"
+    },
+    "art26.p2": {
+      "texto": "A intimação observará a antecedência mínima de três dias úteis quanto à data de comparecimento.",
+      "situacao": "vigente"
+    },
+    "art26.p3": {
+      "texto": "A intimação pode ser efetuada por ciência no processo, por via postal com aviso de recebimento, por telegrama ou outro meio que assegure a certeza da ciência do interessado.",
+      "situacao": "vigente"
+    },
+    "art26.p4": {
+      "texto": "No caso de interessados indeterminados, desconhecidos ou com domicílio indefinido, a intimação deve ser efetuada por meio de publicação oficial.",
+      "situacao": "vigente"
+    },
+    "art26.p5": {
+      "texto": "As intimações serão nulas quando feitas sem observância das prescrições legais, mas o comparecimento do administrado supre sua falta ou irregularidade.",
+      "situacao": "vigente"
+    },
+    "art27.caput": {
+      "texto": "O desatendimento da intimação não importa o reconhecimento da verdade dos fatos, nem a renúncia a direito pelo administrado.",
+      "situacao": "vigente"
+    },
+    "art27.pu": {
+      "texto": "No prosseguimento do processo, será garantido direito de ampla defesa ao interessado.",
+      "situacao": "vigente"
+    },
+    "art28.caput": {
+      "texto": "Devem ser objeto de intimação os atos do processo que resultem para o interessado em imposição de deveres, ônus, sanções ou restrição ao exercício de direitos e atividades e os atos de outra natureza, de seu interesse.",
+      "situacao": "vigente"
+    },
+    "art29.caput": {
+      "texto": "As atividades de instrução destinadas a averiguar e comprovar os dados necessários à tomada de decisão realizam-se de ofício ou mediante impulsão do órgão responsável pelo processo, sem prejuízo do direito dos interessados de propor atuações probatórias.",
+      "situacao": "vigente"
+    },
+    "art29.p1": {
+      "texto": "O órgão competente para a instrução fará constar dos autos os dados necessários à decisão do processo.",
+      "situacao": "vigente"
+    },
+    "art29.p2": {
+      "texto": "Os atos de instrução que exijam a atuação dos interessados devem realizar-se do modo menos oneroso para estes.",
+      "situacao": "vigente"
+    },
+    "art30.caput": {
+      "texto": "São inadmissíveis no processo administrativo as provas obtidas por meios ilícitos.",
+      "situacao": "vigente"
+    },
+    "art31.caput": {
+      "texto": "Quando a matéria do processo envolver assunto de interesse geral, o órgão competente poderá, mediante despacho motivado, abrir período de consulta pública para manifestação de terceiros, antes da decisão do pedido, se não houver prejuízo para a parte interessada.",
+      "situacao": "vigente"
+    },
+    "art31.p1": {
+      "texto": "A abertura da consulta pública será objeto de divulgação pelos meios oficiais, a fim de que pessoas físicas ou jurídicas possam examinar os autos, fixando-se prazo para oferecimento de alegações escritas.",
+      "situacao": "vigente"
+    },
+    "art31.p2": {
+      "texto": "O comparecimento à consulta pública não confere, por si, a condição de interessado do processo, mas confere o direito de obter da Administração resposta fundamentada, que poderá ser comum a todas as alegações substancialmente iguais.",
+      "situacao": "vigente"
+    },
+    "art32.caput": {
+      "texto": "Antes da tomada de decisão, a juízo da autoridade, diante da relevância da questão, poderá ser realizada audiência pública para debates sobre a matéria do processo.",
+      "situacao": "vigente"
+    },
+    "art33.caput": {
+      "texto": "Os órgãos e entidades administrativas, em matéria relevante, poderão estabelecer outros meios de participação de administrados, diretamente ou por meio de organizações e associações legalmente reconhecidas.",
+      "situacao": "vigente"
+    },
+    "art34.caput": {
+      "texto": "Os resultados da consulta e audiência pública e de outros meios de participação de administrados deverão ser apresentados com a indicação do procedimento adotado.",
+      "situacao": "vigente"
+    },
+    "art35.caput": {
+      "texto": "Quando necessária à instrução do processo, a audiência de outros órgãos ou entidades administrativas poderá ser realizada em reunião conjunta, com a participação de titulares ou representantes dos órgãos competentes, lavrando-se a respectiva ata, a ser juntada aos autos.",
+      "situacao": "vigente"
+    },
+    "art36.caput": {
+      "texto": "Cabe ao interessado a prova dos fatos que tenha alegado, sem prejuízo do dever atribuído ao órgão competente para a instrução e do disposto no art. 37 desta Lei.",
+      "situacao": "vigente"
+    },
+    "art37.caput": {
+      "texto": "Quando o interessado declarar que fatos e dados estão registrados em documentos existentes na própria Administração responsável pelo processo ou em outro órgão administrativo, o órgão competente para a instrução proverá, de ofício, à obtenção dos documentos ou das respectivas cópias.",
+      "situacao": "vigente"
+    },
+    "art38.caput": {
+      "texto": "O interessado poderá, na fase instrutória e antes da tomada da decisão, juntar documentos e pareceres, requerer diligências e perícias, bem como aduzir alegações referentes à matéria objeto do processo.",
+      "situacao": "vigente"
+    },
+    "art38.p1": {
+      "texto": "Os elementos probatórios deverão ser considerados na motivação do relatório e da decisão.",
+      "situacao": "vigente"
+    },
+    "art38.p2": {
+      "texto": "Somente poderão ser recusadas, mediante decisão fundamentada, as provas propostas pelos interessados quando sejam ilícitas, impertinentes, desnecessárias ou protelatórias.",
+      "situacao": "vigente"
+    },
+    "art39.caput": {
+      "texto": "Quando for necessária a prestação de informações ou a apresentação de provas pelos interessados ou terceiros, serão expedidas intimações para esse fim, mencionando-se data, prazo, forma e condições de atendimento.",
+      "situacao": "vigente"
+    },
+    "art39.pu": {
+      "texto": "Não sendo atendida a intimação, poderá o órgão competente, se entender relevante a matéria, suprir de ofício a omissão, não se eximindo de proferir a decisão.",
+      "situacao": "vigente"
+    },
+    "art40.caput": {
+      "texto": "Quando dados, atuações ou documentos solicitados ao interessado forem necessários à apreciação de pedido formulado, o não atendimento no prazo fixado pela Administração para a respectiva apresentação implicará arquivamento do processo.",
+      "situacao": "vigente"
+    },
+    "art41.caput": {
+      "texto": "Os interessados serão intimados de prova ou diligência ordenada, com antecedência mínima de três dias úteis, mencionando-se data, hora e local de realização.",
+      "situacao": "vigente"
+    },
+    "art42.caput": {
+      "texto": "Quando deva ser obrigatoriamente ouvido um órgão consultivo, o parecer deverá ser emitido no prazo máximo de quinze dias, salvo norma especial ou comprovada necessidade de maior prazo.",
+      "situacao": "vigente"
+    },
+    "art42.p1": {
+      "texto": "Se um parecer obrigatório e vinculante deixar de ser emitido no prazo fixado, o processo não terá seguimento até a respectiva apresentação, responsabilizando-se quem der causa ao atraso.",
+      "situacao": "vigente"
+    },
+    "art42.p2": {
+      "texto": "Se um parecer obrigatório e não vinculante deixar de ser emitido no prazo fixado, o processo poderá ter prosseguimento e ser decidido com sua dispensa, sem prejuízo da responsabilidade de quem se omitiu no atendimento.",
+      "situacao": "vigente"
+    },
+    "art43.caput": {
+      "texto": "Quando por disposição de ato normativo devam ser previamente obtidos laudos técnicos de órgãos administrativos e estes não cumprirem o encargo no prazo assinalado, o órgão responsável pela instrução deverá solicitar laudo técnico de outro órgão dotado de qualificação e capacidade técnica equivalentes.",
+      "situacao": "vigente"
+    },
+    "art44.caput": {
+      "texto": "Encerrada a instrução, o interessado terá o direito de manifestar-se no prazo máximo de dez dias, salvo se outro prazo for legalmente fixado.",
+      "situacao": "vigente"
+    },
+    "art45.caput": {
+      "texto": "Em caso de risco iminente, a Administração Pública poderá motivadamente adotar providências acauteladoras sem a prévia manifestação do interessado.",
+      "situacao": "vigente"
+    },
+    "art46.caput": {
+      "texto": "Os interessados têm direito à vista do processo e a obter certidões ou cópias reprográficas dos dados e documentos que o integram, ressalvados os dados e documentos de terceiros protegidos por sigilo ou pelo direito à privacidade, à honra e à imagem.",
+      "situacao": "vigente"
+    },
+    "art47.caput": {
+      "texto": "O órgão de instrução que não for competente para emitir a decisão final elaborará relatório indicando o pedido inicial, o conteúdo das fases do procedimento e formulará proposta de decisão, objetivamente justificada, encaminhando o processo à autoridade competente.",
+      "situacao": "vigente"
+    },
+    "art48.caput": {
+      "texto": "A Administração tem o dever de explicitamente emitir decisão nos processos administrativos e sobre solicitações ou reclamações, em matéria de sua competência.",
+      "situacao": "vigente"
+    },
+    "art49.caput": {
+      "texto": "Concluída a instrução de processo administrativo, a Administração tem o prazo de até trinta dias para decidir, salvo prorrogação por igual período expressamente motivada.",
+      "situacao": "vigente"
+    },
+    "art49A.caput": {
+      "texto": "No âmbito da Administração Pública federal, as decisões administrativas que exijam a participação de 3 (três) ou mais setores, órgãos ou entidades poderão ser tomadas mediante decisão coordenada, sempre que:",
+      "situacao": "vigente"
+    },
+    "art49A.I": {
+      "texto": "for justificável pela relevância da matéria; e",
+      "situacao": "vigente"
+    },
+    "art49A.II": {
+      "texto": "houver discordância que prejudique a celeridade do processo administrativo decisório.",
+      "situacao": "vigente"
+    },
+    "art49A.p1": {
+      "texto": "Para os fins desta Lei, considera-se decisão coordenada a instância de natureza interinstitucional ou intersetorial que atua de forma compartilhada com a finalidade de simplificar o processo administrativo mediante participação concomitante de todas as autoridades e agentes decisórios e dos responsáveis pela instrução técnico-jurídica, observada a natureza do objeto e a compatibilidade do procedimento e de sua formalização com a legislação pertinente.",
+      "situacao": "vigente"
+    },
+    "art49A.p2": {
+      "texto": "",
+      "situacao": "revogado"
+    },
+    "art49A.p3": {
+      "texto": "",
+      "situacao": "revogado"
+    },
+    "art49A.p4": {
+      "texto": "A decisão coordenada não exclui a responsabilidade originária de cada órgão ou autoridade envolvida.",
+      "situacao": "vigente"
+    },
+    "art49A.p5": {
+      "texto": "A decisão coordenada obedecerá aos princípios da legalidade, da eficiência e da transparência, com utilização, sempre que necessário, da simplificação do procedimento e da concentração das instâncias decisórias.",
+      "situacao": "vigente"
+    },
+    "art49A.p6": {
+      "texto": "Não se aplica a decisão coordenada aos processos administrativos:",
+      "situacao": "vigente"
+    },
+    "art49A.p6.I": {
+      "texto": "de licitação;",
+      "situacao": "vigente"
+    },
+    "art49A.p6.II": {
+      "texto": "relacionados ao poder sancionador; ou",
+      "situacao": "vigente"
+    },
+    "art49A.p6.III": {
+      "texto": "em que estejam envolvidas autoridades de Poderes distintos.",
+      "situacao": "vigente"
+    },
+    "art49B.caput": {
+      "texto": "Poderão habilitar-se a participar da decisão coordenada, na qualidade de ouvintes, os interessados de que trata o art. 9º desta Lei.",
+      "situacao": "vigente"
+    },
+    "art49B.pu": {
+      "texto": "A participação na reunião, que poderá incluir direito a voz, será deferida por decisão irrecorrível da autoridade responsável pela convocação da decisão coordenada.",
+      "situacao": "vigente"
+    },
+    "art49C.caput": {
+      "texto": "",
+      "situacao": "revogado"
+    },
+    "art49D.caput": {
+      "texto": "Os participantes da decisão coordenada deverão ser intimados na forma do art. 26 desta Lei.",
+      "situacao": "vigente"
+    },
+    "art49E.caput": {
+      "texto": "Cada órgão ou entidade participante é responsável pela elaboração de documento específico sobre o tema atinente à respectiva competência, a fim de subsidiar os trabalhos e integrar o processo da decisão coordenada.",
+      "situacao": "vigente"
+    },
+    "art49E.pu": {
+      "texto": "O documento previsto no caput deste artigo abordará a questão objeto da decisão coordenada e eventuais precedentes.",
+      "situacao": "vigente"
+    },
+    "art49F.caput": {
+      "texto": "Eventual dissenso na solução do objeto da decisão coordenada deverá ser manifestado durante as reuniões, de forma fundamentada, acompanhado das propostas de solução e de alteração necessárias para a resolução da questão.",
+      "situacao": "vigente"
+    },
+    "art49F.pu": {
+      "texto": "Não poderá ser arguida matéria estranha ao objeto da convocação.",
+      "situacao": "vigente"
+    },
+    "art49G.caput": {
+      "texto": "A conclusão dos trabalhos da decisão coordenada será consolidada em ata, que conterá as seguintes informações:",
+      "situacao": "vigente"
+    },
+    "art49G.I": {
+      "texto": "relato sobre os itens da pauta;",
+      "situacao": "vigente"
+    },
+    "art49G.II": {
+      "texto": "síntese dos fundamentos aduzidos;",
+      "situacao": "vigente"
+    },
+    "art49G.III": {
+      "texto": "síntese das teses pertinentes ao objeto da convocação;",
+      "situacao": "vigente"
+    },
+    "art49G.IV": {
+      "texto": "registro das orientações, das diretrizes, das soluções ou das propostas de atos governamentais relativos ao objeto da convocação;",
+      "situacao": "vigente"
+    },
+    "art49G.p1": {
+      "texto": "Até a assinatura da ata, poderá ser complementada a fundamentação da decisão da autoridade ou do agente a respeito de matéria de competência do órgão ou da entidade representada.",
+      "situacao": "vigente"
+    },
+    "art49G.p2": {
+      "texto": "",
+      "situacao": "revogado"
+    },
+    "art49G.p3": {
+      "texto": "A ata será publicada por extrato no Diário Oficial da União, do qual deverão constar, além do registro referido no inciso IV do caput deste artigo, os dados identificadores da decisão coordenada e o órgão e o local em que se encontra a ata em seu inteiro teor, para conhecimento dos interessados.",
+      "situacao": "vigente"
+    },
+    "art49G.V": {
+      "texto": "posicionamento dos participantes para subsidiar futura atuação governamental em matéria idêntica ou similar; e",
+      "situacao": "vigente"
+    },
+    "art49G.VI": {
+      "texto": "decisão de cada órgão ou entidade relativa à matéria sujeita à sua competência.",
+      "situacao": "vigente"
+    },
     "art50.caput": {
       "texto": "Os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando:",
       "situacao": "vigente"
@@ -99,6 +651,22 @@
       "texto": "importem anulação, revogação, suspensão ou convalidação de ato administrativo.",
       "situacao": "vigente"
     },
+    "art51.caput": {
+      "texto": "O interessado poderá, mediante manifestação escrita, desistir total ou parcialmente do pedido formulado ou, ainda, renunciar a direitos disponíveis.",
+      "situacao": "vigente"
+    },
+    "art51.p1": {
+      "texto": "Havendo vários interessados, a desistência ou renúncia atinge somente quem a tenha formulado.",
+      "situacao": "vigente"
+    },
+    "art51.p2": {
+      "texto": "A desistência ou renúncia do interessado, conforme o caso, não prejudica o prosseguimento do processo, se a Administração considerar que o interesse público assim o exige.",
+      "situacao": "vigente"
+    },
+    "art52.caput": {
+      "texto": "O órgão competente poderá declarar extinto o processo quando exaurida sua finalidade ou o objeto da decisão se tornar impossível, inútil ou prejudicado por fato superveniente.",
+      "situacao": "vigente"
+    },
     "art53.caput": {
       "texto": "A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
       "situacao": "vigente"
@@ -118,6 +686,190 @@
     "art55.caput": {
       "texto": "Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração.",
       "situacao": "vigente"
+    },
+    "art56.caput": {
+      "texto": "Das decisões administrativas cabe recurso, em face de razões de legalidade e de mérito.",
+      "situacao": "vigente"
+    },
+    "art56.p1": {
+      "texto": "O recurso será dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar no prazo de cinco dias, o encaminhará à autoridade superior.",
+      "situacao": "vigente"
+    },
+    "art56.p2": {
+      "texto": "Salvo exigência legal, a interposição de recurso administrativo independe de caução.",
+      "situacao": "vigente"
+    },
+    "art56.p3": {
+      "texto": "Se o recorrente alegar que a decisão administrativa contraria enunciado da súmula vinculante, caberá à autoridade prolatora da decisão impugnada, se não a reconsiderar, explicitar, antes de encaminhar o recurso à autoridade superior, as razões da aplicabilidade ou inaplicabilidade da súmula, conforme o caso. (Parágrafo acrescido pela Lei nº 11.417, de 19/12/2006, publicada no DOU de 20/12/2006, em vigor 3 (três) meses após a publicação)",
+      "situacao": "vigente"
+    },
+    "art57.caput": {
+      "texto": "O recurso administrativo tramitará no máximo por três instâncias administrativas, salvo disposição legal diversa.",
+      "situacao": "vigente"
+    },
+    "art58.caput": {
+      "texto": "Têm legitimidade para interpor recurso administrativo:",
+      "situacao": "vigente"
+    },
+    "art58.I": {
+      "texto": "os titulares de direitos e interesses que forem parte no processo;",
+      "situacao": "vigente"
+    },
+    "art58.II": {
+      "texto": "aqueles cujos direitos ou interesses forem indiretamente afetados pela decisão recorrida;",
+      "situacao": "vigente"
+    },
+    "art58.III": {
+      "texto": "as organizações e associações representativas, no tocante a direitos e interesses coletivos;",
+      "situacao": "vigente"
+    },
+    "art58.IV": {
+      "texto": "os cidadãos ou associações, quanto a direitos ou interesses difusos.",
+      "situacao": "vigente"
+    },
+    "art59.caput": {
+      "texto": "Salvo disposição legal específica, é de dez dias o prazo para interposição de recurso administrativo, contado a partir da ciência ou divulgação oficial da decisão recorrida.",
+      "situacao": "vigente"
+    },
+    "art59.p1": {
+      "texto": "Quando a lei não fixar prazo diferente, o recurso administrativo deverá ser decidido no prazo máximo de trinta dias, a partir do recebimento dos autos pelo órgão competente.",
+      "situacao": "vigente"
+    },
+    "art59.p2": {
+      "texto": "O prazo mencionado no parágrafo anterior poderá ser prorrogado por igual período, ante justificativa explícita.",
+      "situacao": "vigente"
+    },
+    "art60.caput": {
+      "texto": "O recurso interpõe-se por meio de requerimento no qual o recorrente deverá expor os fundamentos do pedido de reexame, podendo juntar os documentos que julgar convenientes.",
+      "situacao": "vigente"
+    },
+    "art61.caput": {
+      "texto": "Salvo disposição legal em contrário, o recurso não tem efeito suspensivo.",
+      "situacao": "vigente"
+    },
+    "art61.pu": {
+      "texto": "Havendo justo receio de prejuízo de difícil ou incerta reparação decorrente da execução, a autoridade recorrida ou a imediatamente superior poderá, de ofício ou a pedido, dar efeito suspensivo ao recurso.",
+      "situacao": "vigente"
+    },
+    "art62.caput": {
+      "texto": "Interposto o recurso, o órgão competente para dele conhecer deverá intimar os demais interessados para que, no prazo de cinco dias úteis, apresentem alegações.",
+      "situacao": "vigente"
+    },
+    "art63.caput": {
+      "texto": "O recurso não será conhecido quando interposto:",
+      "situacao": "vigente"
+    },
+    "art63.I": {
+      "texto": "fora do prazo;",
+      "situacao": "vigente"
+    },
+    "art63.II": {
+      "texto": "perante órgão incompetente;",
+      "situacao": "vigente"
+    },
+    "art63.III": {
+      "texto": "por quem não seja legitimado;",
+      "situacao": "vigente"
+    },
+    "art63.IV": {
+      "texto": "após exaurida a esfera administrativa.",
+      "situacao": "vigente"
+    },
+    "art63.p1": {
+      "texto": "Na hipótese do inciso II, será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.",
+      "situacao": "vigente"
+    },
+    "art63.p2": {
+      "texto": "O não conhecimento do recurso não impede a Administração de rever de ofício o ato ilegal, desde que não ocorrida preclusão administrativa.",
+      "situacao": "vigente"
+    },
+    "art64.caput": {
+      "texto": "O órgão competente para decidir o recurso poderá confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão recorrida, se a matéria for de sua competência.",
+      "situacao": "vigente"
+    },
+    "art64.pu": {
+      "texto": "Se da aplicação do disposto neste artigo puder decorrer gravame à situação do recorrente, este deverá ser cientificado para que formule suas alegações antes da decisão.",
+      "situacao": "vigente"
+    },
+    "art64A.caput": {
+      "texto": "Se o recorrente alegar violação de enunciado da súmula vinculante, o órgão competente para decidir o recurso explicitará as razões da aplicabilidade ou inaplicabilidade da súmula, conforme o caso. (Artigo acrescido pela Lei nº 11.417, de 19/12/2006, publicada no DOU de 20/12/2006, em vigor 3 (três) meses após a publicação)",
+      "situacao": "vigente"
+    },
+    "art64B.caput": {
+      "texto": "Acolhida pelo Supremo Tribunal Federal a reclamação fundada em violação de enunciado da súmula vinculante, dar-se-á ciência à autoridade prolatora e ao órgão competente para o julgamento do recurso, que deverão adequar as futuras decisões administrativas em casos semelhantes, sob pena de responsabilização pessoal nas esferas cível, administrativa e penal. (Artigo acrescido pela Lei nº 11.417, de 19/12/2006, publicada no DOU de 20/12/2006, em vigor 3 (três) meses após a publicação)",
+      "situacao": "vigente"
+    },
+    "art65.caput": {
+      "texto": "Os processos administrativos de que resultem sanções poderão ser revistos, a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias relevantes suscetíveis de justificar a inadequação da sanção aplicada.",
+      "situacao": "vigente"
+    },
+    "art65.pu": {
+      "texto": "Da revisão do processo não poderá resultar agravamento da sanção.",
+      "situacao": "vigente"
+    },
+    "art66.caput": {
+      "texto": "Os prazos começam a correr a partir da data da cientificação oficial, excluindo-se da contagem o dia do começo e incluindo-se o do vencimento.",
+      "situacao": "vigente"
+    },
+    "art66.p1": {
+      "texto": "Considera-se prorrogado o prazo até o primeiro dia útil seguinte se o vencimento cair em dia em que não houver expediente ou este for encerrado antes da hora normal.",
+      "situacao": "vigente"
+    },
+    "art66.p2": {
+      "texto": "Os prazos expressos em dias contam-se de modo contínuo.",
+      "situacao": "vigente"
+    },
+    "art66.p3": {
+      "texto": "Os prazos fixados em meses ou anos contam-se de data a data. Se no mês do vencimento não houver o dia equivalente àquele do início do prazo, tem-se como termo o último dia do mês.",
+      "situacao": "vigente"
+    },
+    "art67.caput": {
+      "texto": "Salvo motivo de força maior devidamente comprovado, os prazos processuais não se suspendem.",
+      "situacao": "vigente"
+    },
+    "art68.caput": {
+      "texto": "As sanções, a serem aplicadas por autoridade competente, terão natureza pecuniária ou consistirão em obrigação de fazer ou de não fazer, assegurado sempre o direito de defesa.",
+      "situacao": "vigente"
+    },
+    "art69.caput": {
+      "texto": "Os processos administrativos específicos continuarão a reger-se por lei própria, aplicando-se-lhes apenas subsidiariamente os preceitos desta Lei.",
+      "situacao": "vigente"
+    },
+    "art69A.caput": {
+      "texto": "Terão prioridade na tramitação, em qualquer órgão ou instância, os procedimentos administrativos em que figure como parte ou interessado:",
+      "situacao": "vigente"
+    },
+    "art69A.I": {
+      "texto": "pessoa com idade igual ou superior a 60 (sessenta) anos;",
+      "situacao": "vigente"
+    },
+    "art69A.II": {
+      "texto": "pessoa portadora de deficiência, física ou mental;",
+      "situacao": "vigente"
+    },
+    "art69A.III": {
+      "texto": "",
+      "situacao": "revogado"
+    },
+    "art69A.IV": {
+      "texto": "pessoa portadora de tuberculose ativa, esclerose múltipla, neoplasia maligna, hanseníase, paralisia irreversível e incapacitante, cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, nefropatia grave, hepatopatia grave, estados avançados da doença de Paget (osteíte deformante), contaminação por radiação, síndrome de imunodeficiência adquirida, ou outra doença grave, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída após o início do processo.",
+      "situacao": "vigente"
+    },
+    "art69A.p1": {
+      "texto": "A pessoa interessada na obtenção do benefício, juntando prova de sua condição, deverá requerê-lo à autoridade administrativa competente, que determinará as providências a serem cumpridas.",
+      "situacao": "vigente"
+    },
+    "art69A.p2": {
+      "texto": "Deferida a prioridade, os autos receberão identificação própria que evidencie o regime de tramitação prioritária.",
+      "situacao": "vigente"
+    },
+    "art69A.p3": {
+      "texto": "",
+      "situacao": "revogado"
+    },
+    "art69A.p4": {
+      "texto": "",
+      "situacao": "revogado"
     }
   }
 }

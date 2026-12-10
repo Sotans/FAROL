@@ -1,0 +1,1118 @@
+{
+  "id": "da-processo",
+  "materia": "administrativo",
+  "nome": "Processo administrativo (Lei 9.784)",
+  "incidencia": 0.12,
+  "banca": "Cebraspe, FCC, FGV e Vunesp",
+  "fontes": [
+    "docs/20-mapa-direito-administrativo.md, seções 1 e 4.4",
+    "Lei 9.784/1999, texto atualizado da Câmara dos Deputados",
+    "STF, Súmulas Vinculantes 3, 5 e 21, nas questões marcadas jurisprudencia:; lista em docs/21-doutrina-para-revisar.md",
+    "docs/superpowers/specs/2026-12-10-processo-administrativo-design.md"
+  ],
+  "duvidas": [
+    "Incidência 0,12 é hipótese (doc 20, seção 2).",
+    "Delegação, motivação e anulação (arts. 11 a 17, 50 e 53 a 55) só no farol, para não repetir Atos e Poderes.",
+    "Súmulas Vinculantes 3, 5 e 21 marcadas jurisprudencia:; conferir o texto de cada uma no doc 21.",
+    "Os arts. 49-A a 49-G (decisão coordenada, Lei 14.210/2021) ficaram fora: conferir se vale cobrar."
+  ],
+  "partes": [
+    {
+      "nome": "Abrangência e princípios",
+      "nuance": "A quem a Lei 9.784 se aplica, as definições de órgão, entidade e autoridade, e os princípios e critérios do art. 2º.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Os preceitos desta Lei também se aplicam aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função ___.",
+          "opcoes": ["legislativa", "administrativa", "jurisdicional"],
+          "correta": 1,
+          "explicacao": "O § 1º do art. 1º estende a Lei 9.784 ao Legislativo e ao Judiciário da União quando exercem função administrativa, como ao contratar ou punir servidor.",
+          "dica": "Que função eles exercem aí?",
+          "base": ["9784:art1.p1"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Para a Lei 9.784, a unidade de atuação dotada de personalidade jurídica é:",
+          "opcoes": ["Órgão", "Autoridade", "Entidade", "Repartição"],
+          "correta": 2,
+          "explicacao": "O art. 1º, § 2º: órgão é unidade sem personalidade jurídica; entidade tem personalidade; autoridade é o agente com poder de decisão.",
+          "dica": "Quem tem personalidade própria?",
+          "base": ["9784:art1.p2.II"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A Lei 9.784 estabelece normas sobre o processo administrativo dos estados e dos municípios.",
+          "certo": false,
+          "explicacao": "O art. 1º fala da Administração Federal direta e indireta. Estados e municípios podem ter leis próprias de processo.",
+          "dica": "Leia o âmbito no art. 1º.",
+          "base": ["9784:art1.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Está na lista de princípios do art. 2º da Lei 9.784? Arraste.",
+          "colunas": ["Está na lista", "Não está"],
+          "itens": [
+            {
+              "texto": "Razoabilidade",
+              "coluna": 0
+            },
+            {
+              "texto": "Segurança jurídica",
+              "coluna": 0
+            },
+            {
+              "texto": "Contraditório",
+              "coluna": 0
+            },
+            {
+              "texto": "Interesse público",
+              "coluna": 0
+            },
+            {
+              "texto": "Publicidade",
+              "coluna": 1
+            },
+            {
+              "texto": "Impessoalidade",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 2º lista legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.",
+          "dica": "Não é a lista do art. 37 da Constituição.",
+          "base": ["9784:art2.caput"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Critério do processo administrativo (Lei 9.784, art. 2º): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "interpretação da norma administrativa da forma que melhor garanta o atendimento do fim público a que se dirige,",
+            "permitida aplicação retroativa de nova interpretação."
+          ],
+          "errado": 1,
+          "correcoes": [
+            "permitida aplicação retroativa, se mais favorável.",
+            "vedada aplicação retroativa de nova interpretação."
+          ],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O inciso XIII do art. 2º veda aplicar de forma retroativa uma nova interpretação: protege a segurança jurídica.",
+          "dica": "Mudou o entendimento: vale para trás?",
+          "base": ["9784:art2.pu.XIII"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Pela Lei 9.784, é proibida a cobrança de despesas processuais, ressalvadas as previstas em lei.",
+          "certo": true,
+          "explicacao": "É o critério do art. 2º, parágrafo único, XI: o processo administrativo é, em regra, gratuito.",
+          "dica": "O processo custa?",
+          "base": ["9784:art2.pu.XI"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pela Lei 9.784, quem dá andamento ao processo administrativo?",
+          "opcoes": [
+            "A Administração, de ofício, sem prejuízo da atuação dos interessados",
+            "Só o interessado; parado, o processo é arquivado",
+            "Só o Ministério Público",
+            "O juiz competente"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 2º, parágrafo único, XII, prevê a impulsão de ofício do processo, sem prejuízo da atuação dos interessados.",
+          "dica": "Impulsão de ofício.",
+          "base": ["9784:art2.pu.XII"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Que critério da Lei 9.784 foi desrespeitado?",
+          "contexto": "Para punir um atraso de um dia na entrega de um documento, a autoridade aplica a sanção mais grave que a norma prevê.",
+          "opcoes": [
+            "Divulgação oficial dos atos",
+            "Adequação entre meios e fins",
+            "Adoção de formas simples",
+            "Impulsão de ofício"
+          ],
+          "correta": 1,
+          "explicacao": "O art. 2º, parágrafo único, VI, veda impor sanções em medida superior à estritamente necessária ao interesse público. É a proporcionalidade.",
+          "dica": "A pena cabe no tamanho da falta?",
+          "base": ["9784:art2.pu.VI"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "adoção de formas ___, suficientes para propiciar adequado grau de certeza, segurança e respeito aos direitos dos administrados",
+          "opcoes": ["simples", "solenes", "rígidas"],
+          "correta": 0,
+          "explicacao": "O processo administrativo é informal: o art. 2º, parágrafo único, IX, pede formas simples, suficientes para dar certeza e segurança.",
+          "dica": "Formalismo moderado.",
+          "base": ["9784:art2.pu.IX"]
+        }
+      ]
+    },
+    {
+      "nome": "Administrados, início e interessados",
+      "nuance": "Direitos e deveres do administrado, como o processo começa, o requerimento inicial, quem é interessado e quem é capaz.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "fazer-se assistir, ___, por advogado, salvo quando obrigatória a representação, por força de lei.",
+          "opcoes": ["obrigatoriamente", "facultativamente", "excepcionalmente"],
+          "correta": 1,
+          "explicacao": "O art. 3º, IV, dá ao administrado o direito de ter advogado, mas como faculdade, salvo quando a lei exigir a representação.",
+          "dica": "Advogado é obrigatório?",
+          "base": ["9784:art3.IV"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "Direito ou dever do administrado? Arraste.",
+          "colunas": ["Direito", "Dever"],
+          "itens": [
+            {
+              "texto": "Ter vista dos autos e obter cópias",
+              "coluna": 0
+            },
+            {
+              "texto": "Formular alegações antes da decisão",
+              "coluna": 0
+            },
+            {
+              "texto": "Expor os fatos conforme a verdade",
+              "coluna": 1
+            },
+            {
+              "texto": "Não agir de modo temerário",
+              "coluna": 1
+            },
+            {
+              "texto": "Prestar as informações solicitadas",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 3º lista os direitos do administrado; o art. 4º, os deveres: verdade, lealdade, não agir de modo temerário e colaborar.",
+          "dica": "O que ele pode e o que ele deve.",
+          "base": ["9784:art3.II", "9784:art3.III", "9784:art4.I", "9784:art4.III", "9784:art4.IV"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O processo administrativo só pode começar a pedido do interessado.",
+          "certo": false,
+          "explicacao": "O art. 5º diz que o processo pode iniciar-se de ofício ou a pedido de interessado.",
+          "dica": "A Administração pode começar sozinha?",
+          "base": ["9784:art5.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Pela regra do art. 6º, o requerimento inicial do interessado deve ser feito:",
+          "opcoes": [
+            "Por escrito, salvo quando admitida solicitação oral",
+            "Sempre oralmente",
+            "Sempre por advogado",
+            "Só por meio eletrônico"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 6º exige requerimento escrito, salvo casos em que se admite solicitação oral, com órgão, identificação, domicílio, pedido, data e assinatura.",
+          "dica": "Regra e exceção.",
+          "base": ["9784:art6.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "A conduta é:",
+          "contexto": "O protocolo recusa um requerimento porque falta o endereço do interessado e não explica o que corrigir.",
+          "opcoes": [
+            "Regular, porque o requerimento está incompleto",
+            "Irregular: a recusa imotivada é vedada, e o servidor deve orientar o interessado a suprir a falha",
+            "Regular, se o chefe autorizar",
+            "Irregular só se o interessado tiver advogado"
+          ],
+          "correta": 1,
+          "explicacao": "O parágrafo único do art. 6º veda a recusa imotivada de documentos e manda o servidor orientar o interessado sobre as falhas.",
+          "dica": "O servidor deve ajudar.",
+          "base": ["9784:art6.pu"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Pedidos de vários interessados com conteúdo e fundamentos idênticos podem ser feitos em um único requerimento, salvo preceito legal em contrário.",
+          "certo": true,
+          "explicacao": "É o art. 8º: pedidos idênticos de uma pluralidade de interessados podem vir num só requerimento.",
+          "dica": "Economia processual.",
+          "base": ["9784:art8.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "É interessado no processo, pela Lei 9.784? Arraste.",
+          "colunas": ["É interessado", "Não é, só por isso"],
+          "itens": [
+            {
+              "texto": "Quem iniciou o processo como titular de direito",
+              "coluna": 0
+            },
+            {
+              "texto": "Quem não iniciou o processo, mas pode ter direitos afetados pela decisão",
+              "coluna": 0
+            },
+            {
+              "texto": "Associação representativa, quanto a direitos coletivos",
+              "coluna": 0
+            },
+            {
+              "texto": "Quem só compareceu a uma consulta pública",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 9º lista os interessados. Comparecer à consulta pública não dá, por si, essa condição, mas dá direito a resposta fundamentada (art. 31, § 2º).",
+          "dica": "Participar da consulta basta?",
+          "base": ["9784:art9.I", "9784:art9.II", "9784:art9.III", "9784:art31.p2"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "São capazes, para fins de processo administrativo, os maiores de ___ anos, ressalvada previsão especial em ato normativo próprio.",
+          "opcoes": ["dezesseis", "dezoito", "vinte e um"],
+          "correta": 1,
+          "explicacao": "O art. 10 fixa a capacidade aos dezoito anos, ressalvada previsão especial em ato normativo próprio.",
+          "dica": "A maioridade civil.",
+          "base": ["9784:art10.caput"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Sobre formulários padronizados (Lei 9.784, art. 7º): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "Os órgãos e entidades administrativas",
+            "poderão",
+            "elaborar modelos ou formulários padronizados para assuntos que importem pretensões equivalentes."
+          ],
+          "errado": 1,
+          "correcoes": ["estão proibidos de", "deverão"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O art. 7º é um dever: os órgãos e entidades deverão elaborar modelos ou formulários padronizados para pretensões equivalentes.",
+          "dica": "É faculdade ou obrigação?",
+          "base": ["9784:art7.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Impedimento e suspeição",
+      "nuance": "Quando o servidor não pode atuar no processo, quando pode ser afastado e o que acontece se ele se cala.",
+      "questoes": [
+        {
+          "tipo": "classificar",
+          "nivel": 1,
+          "enunciado": "Impedimento ou suspeição? Arraste.",
+          "colunas": ["Impedimento", "Suspeição"],
+          "itens": [
+            {
+              "texto": "Interesse direto ou indireto na matéria",
+              "coluna": 0
+            },
+            {
+              "texto": "Estar litigando com o interessado",
+              "coluna": 0
+            },
+            {
+              "texto": "Ter atuado como perito ou testemunha",
+              "coluna": 0
+            },
+            {
+              "texto": "Amizade íntima com o interessado",
+              "coluna": 1
+            },
+            {
+              "texto": "Inimizade notória com o interessado",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 18 lista o impedimento: interesse na matéria, atuação como perito, testemunha ou representante, e litígio. Amizade íntima e inimizade notória são suspeição (art. 20).",
+          "dica": "Sentimento pessoal é suspeição.",
+          "base": ["9784:art18.I", "9784:art18.II", "9784:art18.III", "9784:art20.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "A autoridade impedida deve comunicar o fato à autoridade competente e abster-se de atuar.",
+          "certo": true,
+          "explicacao": "O art. 19 obriga quem está impedido a comunicar o fato e a não atuar no processo.",
+          "dica": "Pode ficar calado e decidir?",
+          "base": ["9784:art19.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A omissão do dever de comunicar o impedimento constitui falta ___, para efeitos disciplinares.",
+          "opcoes": ["grave", "leve", "média"],
+          "correta": 0,
+          "explicacao": "O parágrafo único do art. 19 diz que deixar de comunicar o impedimento é falta grave, para efeitos disciplinares.",
+          "dica": "A lei leva isso a sério.",
+          "base": ["9784:art19.pu"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "O impedimento por atuação de cônjuge, companheiro ou parente como perito, testemunha ou representante vai até qual grau?",
+          "opcoes": ["Segundo grau", "Terceiro grau", "Quarto grau", "Primeiro grau"],
+          "correta": 1,
+          "explicacao": "O art. 18, II, alcança cônjuge, companheiro ou parente e afins até o terceiro grau. O mesmo grau aparece na suspeição (art. 20).",
+          "dica": "O mesmo grau do art. 20.",
+          "base": ["9784:art18.II"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "O que o interessado pode fazer?",
+          "contexto": "O servidor que vai instruir um processo é inimigo declarado do interessado, fato conhecido por todos na cidade.",
+          "opcoes": [
+            "Arguir o impedimento do servidor",
+            "Nada: inimizade não afeta o processo",
+            "Arguir a suspeição do servidor",
+            "Pedir ao Judiciário que suspenda o processo antes de tudo"
+          ],
+          "correta": 2,
+          "explicacao": "Inimizade notória é causa de suspeição (art. 20), que pode ser arguida pelo interessado.",
+          "dica": "Sentimento pessoal.",
+          "base": ["9784:art20.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "O indeferimento da alegação de suspeição pode ser objeto de recurso, com efeito suspensivo.",
+          "certo": false,
+          "explicacao": "O art. 21 admite recurso contra o indeferimento da suspeição, mas sem efeito suspensivo.",
+          "dica": "O processo para?",
+          "base": ["9784:art21.caput"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Hipótese de impedimento (Lei 9.784, art. 18): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "esteja litigando judicial ou administrativamente com o interessado ou respectivo",
+            "parente até o quarto grau."
+          ],
+          "errado": 1,
+          "correcoes": ["amigo íntimo.", "cônjuge ou companheiro."],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O art. 18, III, prevê impedimento de quem litiga com o interessado ou com o respectivo cônjuge ou companheiro.",
+          "dica": "Com quem é o litígio?",
+          "base": ["9784:art18.III"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "A suspeição por amizade íntima alcança também a amizade com o cônjuge ou parente do interessado até o terceiro grau.",
+          "certo": true,
+          "explicacao": "O art. 20 fala em amizade íntima ou inimizade notória com o interessado ou com cônjuges, companheiros, parentes e afins até o terceiro grau.",
+          "dica": "Releia o fim do art. 20.",
+          "base": ["9784:art20.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Para a doutrina, o impedimento gera presunção absoluta de parcialidade; a suspeição, presunção relativa, que depende de arguição.",
+          "certo": true,
+          "explicacao": "O impedido deve se afastar de qualquer modo; a suspeição precisa ser alegada e provada. A lei reflete isso: \"deve comunicar\" no art. 19, \"pode ser arguida\" no art. 20.",
+          "dica": "Um é objetivo, o outro subjetivo.",
+          "base": ["doutrina:impedimento-suspeicao"]
+        }
+      ]
+    },
+    {
+      "nome": "Forma, tempo, lugar e comunicação",
+      "nuance": "Forma dos atos, dias e horários, o prazo geral de cinco dias, o lugar e como e quando intimar.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Os atos do processo administrativo não dependem de forma determinada senão quando a lei ___ a exigir.",
+          "opcoes": ["implicitamente", "expressamente", "eventualmente"],
+          "correta": 1,
+          "explicacao": "O art. 22 adota o informalismo: os atos não dependem de forma determinada, salvo quando a lei a exigir expressamente.",
+          "dica": "Só quando a lei manda.",
+          "base": ["9784:art22.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Salvo imposição legal, o reconhecimento de firma só é exigido quando houver dúvida de autenticidade.",
+          "certo": true,
+          "explicacao": "É o § 2º do art. 22: reconhecimento de firma só com dúvida de autenticidade, salvo imposição legal.",
+          "dica": "Exigir sempre seria formalismo.",
+          "base": ["9784:art22.p2"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Os atos do processo devem realizar-se em dias úteis, no horário normal de funcionamento da repartição.",
+          "certo": true,
+          "explicacao": "É o art. 23. Atos já iniciados podem terminar depois do horário, se o adiamento prejudicar o processo ou causar dano.",
+          "dica": "Quando a repartição funciona.",
+          "base": ["9784:art23.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Sem disposição específica, qual é o prazo para os atos do órgão e dos administrados no processo?",
+          "opcoes": [
+            "Dez dias, improrrogáveis",
+            "Cinco dias, que podem ir até o dobro com justificação",
+            "Quinze dias úteis",
+            "Trinta dias, prorrogáveis por igual período"
+          ],
+          "correta": 1,
+          "explicacao": "O art. 24 fixa cinco dias, salvo força maior, e o parágrafo único permite dilatar até o dobro, mediante comprovada justificação.",
+          "dica": "O prazo geral é curto.",
+          "base": ["9784:art24.caput", "9784:art24.pu"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "A intimação observará a antecedência mínima de ___ dias úteis quanto à data de comparecimento.",
+          "opcoes": ["três", "cinco", "dez"],
+          "correta": 0,
+          "explicacao": "O § 2º do art. 26 exige antecedência mínima de três dias úteis entre a intimação e a data de comparecimento.",
+          "dica": "O mesmo prazo do art. 41.",
+          "base": ["9784:art26.p2"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "Interessados indeterminados, desconhecidos ou com domicílio indefinido são intimados:",
+          "opcoes": [
+            "Por telegrama",
+            "Pessoalmente, por oficial de justiça",
+            "Por aviso afixado só na repartição",
+            "Por meio de publicação oficial"
+          ],
+          "correta": 3,
+          "explicacao": "O § 4º do art. 26 manda intimar por publicação oficial quem é indeterminado, desconhecido ou tem domicílio indefinido.",
+          "dica": "Não há endereço para mandar.",
+          "base": ["9784:art26.p4"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Se o interessado não atende à intimação, presume-se verdadeiro o que a Administração alegou.",
+          "certo": false,
+          "explicacao": "O art. 27 diz que o desatendimento da intimação não importa reconhecimento da verdade dos fatos nem renúncia a direito.",
+          "dica": "Não há revelia como no processo civil.",
+          "base": ["9784:art27.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "E a falha da intimação?",
+          "contexto": "O interessado foi intimado sem a indicação da finalidade da intimação, mas compareceu na data marcada e se defendeu.",
+          "opcoes": [
+            "O comparecimento do administrado supre a falta ou irregularidade",
+            "A intimação é nula e o processo recomeça",
+            "O interessado perde o direito de defesa",
+            "Só o Judiciário pode suprir a falha"
+          ],
+          "correta": 0,
+          "explicacao": "O § 5º do art. 26 diz que a intimação irregular é nula, mas o comparecimento do administrado supre a falta ou irregularidade.",
+          "dica": "O objetivo foi alcançado.",
+          "base": ["9784:art26.p5"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Lugar dos atos (Lei 9.784, art. 25): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": [
+            "Os atos do processo devem realizar-se",
+            "obrigatoriamente",
+            "na sede do órgão, cientificando-se o interessado se outro for o local de realização."
+          ],
+          "errado": 1,
+          "correcoes": ["exclusivamente", "preferencialmente"],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O art. 25 prefere a sede do órgão, mas admite outro local, desde que o interessado seja cientificado.",
+          "dica": "Pode ser em outro lugar?",
+          "base": ["9784:art25.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Instrução e dever de decidir",
+      "nuance": "Provas, ônus da prova, pareceres, alegações finais, medidas de urgência e os prazos para decidir.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "São inadmissíveis no processo administrativo as provas obtidas por meios ___.",
+          "opcoes": ["informais", "ilícitos", "eletrônicos"],
+          "correta": 1,
+          "explicacao": "O art. 30 repete a regra da Constituição: provas obtidas por meios ilícitos são inadmissíveis no processo administrativo.",
+          "dica": "A mesma regra da Constituição.",
+          "base": ["9784:art30.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Cabe ao interessado a prova dos fatos que tenha alegado.",
+          "certo": true,
+          "explicacao": "É a regra do art. 36, sem prejuízo do dever do órgão de instruir e do art. 37, sobre documentos que a própria Administração tem.",
+          "dica": "Quem alega prova.",
+          "base": ["9784:art36.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "O interessado diz que a prova de seu pedido está num documento do próprio órgão que conduz o processo. O que acontece?",
+          "opcoes": [
+            "O interessado tem de trazer o documento",
+            "O pedido é indeferido por falta de prova",
+            "O processo fica parado até ordem judicial",
+            "O órgão obtém o documento de ofício"
+          ],
+          "correta": 3,
+          "explicacao": "O art. 37 manda o órgão de instrução obter de ofício documentos que já estão na própria Administração ou em outro órgão.",
+          "dica": "A Administração já tem o papel.",
+          "base": ["9784:art37.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "A prova proposta pelo interessado pode ser recusada por esse motivo? Arraste.",
+          "colunas": ["Pode recusar", "Não pode recusar"],
+          "itens": [
+            {
+              "texto": "Ilícita",
+              "coluna": 0
+            },
+            {
+              "texto": "Impertinente",
+              "coluna": 0
+            },
+            {
+              "texto": "Desnecessária",
+              "coluna": 0
+            },
+            {
+              "texto": "Protelatória",
+              "coluna": 0
+            },
+            {
+              "texto": "Desfavorável à Administração",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O § 2º do art. 38 só permite recusar, com decisão fundamentada, provas ilícitas, impertinentes, desnecessárias ou protelatórias.",
+          "dica": "Prova contra a Administração continua prova.",
+          "base": ["9784:art38.p2"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Encerrada a instrução, o interessado terá o direito de manifestar-se no prazo máximo de ___ dias, salvo se outro prazo for legalmente fixado.",
+          "opcoes": ["dez", "cinco", "quinze"],
+          "correta": 0,
+          "explicacao": "O art. 44 dá ao interessado até dez dias para se manifestar depois da instrução, salvo outro prazo legal.",
+          "dica": "O mesmo número do prazo de recurso.",
+          "base": ["9784:art44.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Concluída a instrução de processo administrativo, a Administração tem o prazo de até ___ dias para decidir, salvo prorrogação por igual período expressamente motivada.",
+          "opcoes": ["dez", "trinta", "sessenta"],
+          "correta": 1,
+          "explicacao": "O art. 49 dá à Administração até trinta dias para decidir, prorrogáveis por igual período com motivação expressa.",
+          "dica": "Um mês.",
+          "base": ["9784:art49.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "A Administração pode deixar sem decisão pedidos que considere sem importância.",
+          "certo": false,
+          "explicacao": "O art. 48 impõe o dever de emitir decisão explícita nos processos e sobre solicitações ou reclamações de sua competência.",
+          "dica": "Silêncio é opção?",
+          "base": ["9784:art48.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "Um parecer obrigatório e vinculante não foi emitido no prazo. O que acontece com o processo?",
+          "opcoes": [
+            "Segue e é decidido sem o parecer",
+            "É arquivado",
+            "Não tem seguimento até a apresentação do parecer",
+            "É decidido pelo superior hierárquico"
+          ],
+          "correta": 2,
+          "explicacao": "O § 1º do art. 42: sem o parecer obrigatório e vinculante, o processo não segue até sua apresentação, e responde quem deu causa ao atraso.",
+          "dica": "Vinculante: a decisão depende dele.",
+          "base": ["9784:art42.p1"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "A medida é:",
+          "contexto": "Um laboratório vende remédio contaminado. A agência suspende a venda na hora, motivando a decisão, antes de ouvir a empresa.",
+          "opcoes": [
+            "Nula: o interessado sempre deve ser ouvido antes",
+            "Válida só com ordem judicial",
+            "Nula: falta parecer jurídico",
+            "Válida: em risco iminente, cabe providência acauteladora sem a prévia manifestação do interessado"
+          ],
+          "correta": 3,
+          "explicacao": "O art. 45 permite, em caso de risco iminente, providências acauteladoras motivadas sem a prévia manifestação do interessado.",
+          "dica": "Há urgência?",
+          "base": ["9784:art45.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O parecer obrigatório de órgão consultivo deve ser emitido em até quinze dias, salvo norma especial ou comprovada necessidade de maior prazo.",
+          "certo": true,
+          "explicacao": "É o art. 42: prazo máximo de quinze dias para o parecer obrigatório, salvo norma especial ou comprovada necessidade.",
+          "dica": "Duas semanas e um dia.",
+          "base": ["9784:art42.caput"]
+        }
+      ]
+    },
+    {
+      "nome": "Desistência, recurso e revisão",
+      "nuance": "Desistência, prazo e caminho do recurso, efeito suspensivo, quando não se conhece, agravamento e revisão.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 1,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Salvo disposição legal específica, é de ___ dias o prazo para interposição de recurso administrativo",
+          "opcoes": ["cinco", "dez", "quinze"],
+          "correta": 1,
+          "explicacao": "O art. 59 fixa dez dias para recorrer, contados da ciência ou divulgação oficial da decisão, salvo lei específica.",
+          "dica": "O mesmo das alegações finais.",
+          "base": ["9784:art59.caput"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 2,
+          "enunciado": "A quem é dirigido o recurso administrativo?",
+          "opcoes": [
+            "Diretamente à autoridade máxima do órgão",
+            "À autoridade que proferiu a decisão, que pode reconsiderá-la em cinco dias",
+            "Ao Judiciário",
+            "À ouvidoria do órgão"
+          ],
+          "correta": 1,
+          "explicacao": "O § 1º do art. 56: o recurso vai a quem decidiu; se não reconsiderar em cinco dias, essa autoridade o encaminha à superior.",
+          "dica": "Primeiro, chance de reconsiderar.",
+          "base": ["9784:art56.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "O recurso administrativo tramita no máximo por três instâncias, salvo disposição legal diversa.",
+          "certo": true,
+          "explicacao": "É o art. 57: no máximo três instâncias administrativas, salvo lei diversa.",
+          "dica": "Quantas instâncias?",
+          "base": ["9784:art57.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Em regra, o recurso administrativo tem efeito suspensivo.",
+          "certo": false,
+          "explicacao": "O art. 61 diz que, salvo disposição em contrário, o recurso não tem efeito suspensivo. Ele pode ser dado se houver justo receio de prejuízo.",
+          "dica": "A decisão continua valendo?",
+          "base": ["9784:art61.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "O recurso deixa de ser conhecido por esse motivo? Arraste.",
+          "colunas": ["Não é conhecido", "Não impede o conhecimento"],
+          "itens": [
+            {
+              "texto": "Interposto fora do prazo",
+              "coluna": 0
+            },
+            {
+              "texto": "Interposto por quem não é legitimado",
+              "coluna": 0
+            },
+            {
+              "texto": "Interposto após exaurida a esfera administrativa",
+              "coluna": 0
+            },
+            {
+              "texto": "Interposto sem caução",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 63 lista as causas de não conhecimento. Caução não é exigida, salvo exigência legal (art. 56, § 2º).",
+          "dica": "Recorrer não depende de garantia.",
+          "base": ["9784:art63.I", "9784:art63.III", "9784:art63.IV", "9784:art56.p2"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 2,
+          "enunciado": "Revisão do processo (Lei 9.784, art. 65): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["Da revisão do processo", "poderá", "resultar agravamento da sanção."],
+          "errado": 1,
+          "correcoes": ["não poderá", "só poderá, com parecer jurídico,"],
+          "correcao": 0,
+          "literal": true,
+          "explicacao": "O parágrafo único do art. 65 proíbe agravar a sanção na revisão. No recurso, o agravamento é possível, com ciência prévia (art. 64).",
+          "dica": "Revisão é para ajudar.",
+          "base": ["9784:art65.pu"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Para o STF, é inconstitucional exigir depósito ou arrolamento prévio de dinheiro ou bens para admitir recurso administrativo.",
+          "certo": true,
+          "explicacao": "É a Súmula Vinculante 21. A Lei 9.784 vai no mesmo sentido: recorrer independe de caução, salvo exigência legal.",
+          "dica": "Recorrer não pode custar caro.",
+          "base": ["jurisprudencia:sv-21"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 3,
+          "enunciado": "O que ela deve fazer antes de agravar a sanção?",
+          "contexto": "Ao julgar o recurso de uma empresa multada, a autoridade superior conclui que a multa deveria ser maior.",
+          "opcoes": [
+            "Nada: pode agravar diretamente",
+            "Não pode agravar em nenhuma hipótese",
+            "Devolver o processo à primeira instância",
+            "Cientificar a recorrente para que formule alegações antes da decisão"
+          ],
+          "correta": 3,
+          "explicacao": "No recurso, a decisão pode piorar a situação do recorrente, mas o parágrafo único do art. 64 exige que ele seja ouvido antes.",
+          "dica": "Recurso pode piorar, com aviso.",
+          "base": ["9784:art64.pu"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 3,
+          "enunciado": "O interessado desiste do pedido, mas a Administração entende que o interesse público exige continuar. O processo:",
+          "opcoes": [
+            "Pode prosseguir",
+            "É extinto obrigatoriamente",
+            "Só continua com ordem judicial",
+            "É convertido em processo judicial"
+          ],
+          "correta": 0,
+          "explicacao": "O § 2º do art. 51: a desistência não impede o prosseguimento do processo se o interesse público o exigir.",
+          "dica": "O interesse é só do particular?",
+          "base": ["9784:art51.p2"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "O não conhecimento do recurso não impede a Administração de rever de ofício o ato ilegal, desde que não ocorrida preclusão administrativa.",
+          "certo": true,
+          "explicacao": "É o § 2º do art. 63: mesmo sem conhecer o recurso, a Administração pode corrigir de ofício o ato ilegal, se não houver preclusão.",
+          "dica": "A autotutela continua.",
+          "base": ["9784:art63.p2"]
+        }
+      ]
+    },
+    {
+      "nome": "Prazos, sanções e prioridade",
+      "nuance": "Contagem dos prazos, prazos que não se suspendem, tipos de sanção, lei própria e prioridade de tramitação.",
+      "questoes": [
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Os prazos começam a correr a partir da data da cientificação oficial, ___ da contagem o dia do começo e incluindo-se o do vencimento.",
+          "opcoes": ["excluindo-se", "incluindo-se", "dobrando-se"],
+          "correta": 0,
+          "explicacao": "O art. 66 exclui o dia do começo e inclui o do vencimento, contando da cientificação oficial.",
+          "dica": "O primeiro dia conta?",
+          "base": ["9784:art66.caput"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 1,
+          "afirmacao": "Os prazos expressos em dias contam-se de modo contínuo.",
+          "certo": true,
+          "explicacao": "O § 2º do art. 66 manda contar os prazos em dias de modo contínuo, diferente do processo civil, que conta só dias úteis.",
+          "dica": "Fim de semana conta?",
+          "base": ["9784:art66.p2"]
+        },
+        {
+          "tipo": "multipla",
+          "nivel": 1,
+          "enunciado": "Se o prazo vence num dia sem expediente, ele:",
+          "opcoes": [
+            "Vence no dia útil anterior",
+            "Fica perdido",
+            "Fica prorrogado até o primeiro dia útil seguinte",
+            "Recomeça do início"
+          ],
+          "correta": 2,
+          "explicacao": "O § 1º do art. 66 prorroga o prazo até o primeiro dia útil seguinte se o vencimento cair em dia sem expediente ou com expediente encerrado antes.",
+          "dica": "Para frente.",
+          "base": ["9784:art66.p1"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 2,
+          "afirmacao": "Os prazos processuais se suspendem durante as férias do servidor responsável pelo processo.",
+          "certo": false,
+          "explicacao": "O art. 67 diz que, salvo força maior devidamente comprovada, os prazos processuais não se suspendem.",
+          "dica": "Só uma exceção.",
+          "base": ["9784:art67.caput"]
+        },
+        {
+          "tipo": "classificar",
+          "nivel": 2,
+          "enunciado": "Pode ser sanção pela Lei 9.784 (art. 68)? Arraste.",
+          "colunas": ["Pode", "Não pode"],
+          "itens": [
+            {
+              "texto": "Multa",
+              "coluna": 0
+            },
+            {
+              "texto": "Obrigação de fazer",
+              "coluna": 0
+            },
+            {
+              "texto": "Obrigação de não fazer",
+              "coluna": 0
+            },
+            {
+              "texto": "Prisão",
+              "coluna": 1
+            }
+          ],
+          "explicacao": "O art. 68 prevê sanções de natureza pecuniária ou obrigações de fazer ou de não fazer, sempre com direito de defesa.",
+          "dica": "Administração não prende.",
+          "base": ["9784:art68.caput"]
+        },
+        {
+          "tipo": "lacunaLei",
+          "nivel": 2,
+          "enunciado": "Complete com a palavra da lei.",
+          "texto": "Os processos administrativos específicos continuarão a reger-se por lei própria, aplicando-se-lhes apenas ___ os preceitos desta Lei.",
+          "opcoes": ["prioritariamente", "integralmente", "subsidiariamente"],
+          "correta": 2,
+          "explicacao": "O art. 69: processos com lei própria, como o disciplinar da Lei 8.112, seguem essa lei, e a Lei 9.784 só preenche lacunas.",
+          "dica": "A 9.784 entra quando a outra lei silencia.",
+          "base": ["9784:art69.caput"]
+        },
+        {
+          "tipo": "casoConcreto",
+          "nivel": 2,
+          "enunciado": "Ela tem prioridade de tramitação?",
+          "contexto": "Uma senhora de 62 anos pede a revisão de um benefício no órgão federal.",
+          "opcoes": [
+            "Sim: pessoa com 60 anos ou mais tem prioridade, em qualquer órgão ou instância",
+            "Não: a prioridade começa aos 65 anos",
+            "Só se tiver doença grave",
+            "Só na primeira instância"
+          ],
+          "correta": 0,
+          "explicacao": "O art. 69-A dá prioridade a quem tem idade igual ou superior a 60 anos, em qualquer órgão ou instância.",
+          "dica": "A idade do Estatuto da Pessoa Idosa.",
+          "base": ["9784:art69A.caput", "9784:art69A.I"]
+        },
+        {
+          "tipo": "certoErradoCorrige",
+          "nivel": 3,
+          "enunciado": "Contagem de prazos (Lei 9.784, art. 66): certo ou errado? Se estiver errado, toque no trecho e escolha a correção.",
+          "trechos": ["Os prazos fixados em meses ou anos contam-se", "em dias corridos."],
+          "errado": 1,
+          "correcoes": ["em dias úteis.", "de data a data."],
+          "correcao": 1,
+          "literal": true,
+          "explicacao": "O § 3º do art. 66: prazos em meses ou anos contam-se de data a data; sem o dia equivalente, termina no último dia do mês.",
+          "dica": "Mês não é contado em dias.",
+          "base": ["9784:art66.p3"]
+        },
+        {
+          "tipo": "certoErrado",
+          "nivel": 3,
+          "afirmacao": "Para ter a prioridade, o interessado deve requerê-la à autoridade competente, juntando prova de sua condição.",
+          "certo": true,
+          "explicacao": "O § 1º do art. 69-A exige requerimento com prova da condição. Deferida, os autos recebem identificação própria.",
+          "dica": "É automática?",
+          "base": ["9784:art69A.p1"]
+        }
+      ]
+    }
+  ],
+  "farol": [
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Segundo súmula vinculante do STF, a falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição.",
+      "certo": true,
+      "explicacao": "É a Súmula Vinculante 5. Coincide com a Lei 9.784, que trata o advogado como faculdade do administrado (art. 3º, IV).",
+      "dica": "Advogado é obrigatório no PAD?",
+      "base": ["jurisprudencia:sv-5"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "No TCU, contraditório e ampla defesa são assegurados quando a decisão puder anular ato que beneficie o interessado, salvo no registro inicial de aposentadoria, reforma e pensão.",
+      "certo": true,
+      "explicacao": "É a Súmula Vinculante 3: a exceção é a apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma e pensão.",
+      "dica": "Há uma exceção conhecida.",
+      "base": ["jurisprudencia:sv-3"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 3,
+      "enunciado": "A delegação é:",
+      "contexto": "Um diretor delega a um assessor a decisão dos recursos contra os próprios atos do diretor.",
+      "opcoes": [
+        "Válida, se publicada",
+        "Válida, porque o assessor é subordinado",
+        "Inválida: a decisão de recursos administrativos não pode ser delegada",
+        "Inválida só porque o assessor não é servidor efetivo"
+      ],
+      "correta": 2,
+      "explicacao": "O art. 13, II, da Lei 9.784 proíbe delegar a decisão de recursos administrativos.",
+      "dica": "Lembre do NOREX.",
+      "base": ["9784:art13.II"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Deve ser motivado, com indicação dos fatos e fundamentos jurídicos, o ato que:",
+      "opcoes": [
+        "Concede férias que o servidor pediu",
+        "Marca a data de uma reunião interna",
+        "Manda arquivar um ofício recebido",
+        "Decide recurso administrativo"
+      ],
+      "correta": 3,
+      "explicacao": "O art. 50, V, exige motivação dos atos que decidam recursos administrativos.",
+      "dica": "Está na lista do art. 50.",
+      "base": ["9784:art50.V"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "O direito de anular atos com efeitos favoráveis aos destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+      "certo": true,
+      "explicacao": "É o art. 54 da Lei 9.784. Com má-fé comprovada, não há esse prazo de decadência.",
+      "dica": "Prazo e exceção.",
+      "base": ["9784:art54.caput"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 3,
+      "enunciado": "O recurso:",
+      "contexto": "O interessado toma ciência da decisão e recorre doze dias depois. Não há lei específica sobre o prazo.",
+      "opcoes": [
+        "Não será conhecido, por estar fora do prazo de dez dias",
+        "Será conhecido, pois o prazo é de quinze dias",
+        "Será conhecido, pois prazos administrativos são flexíveis",
+        "Será recebido como pedido de revisão"
+      ],
+      "correta": 0,
+      "explicacao": "O prazo é de dez dias (art. 59), e o recurso fora do prazo não é conhecido (art. 63, I).",
+      "dica": "Conte os dias.",
+      "base": ["9784:art59.caput", "9784:art63.I"]
+    },
+    {
+      "tipo": "multipla",
+      "nivel": 3,
+      "enunciado": "Sem prazo diferente em lei, o recurso administrativo deve ser decidido:",
+      "opcoes": [
+        "Em até dez dias da interposição, sem prorrogação",
+        "Em até trinta dias do recebimento dos autos, prorrogáveis por igual período com justificativa explícita",
+        "Em até sessenta dias da decisão recorrida",
+        "Sem prazo, conforme a pauta do órgão"
+      ],
+      "correta": 1,
+      "explicacao": "O § 1º do art. 59 fixa até trinta dias a partir do recebimento dos autos; o § 2º permite prorrogar por igual período, com justificativa explícita.",
+      "dica": "O mesmo número do art. 49.",
+      "base": ["9784:art59.p1", "9784:art59.p2"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Processos de que resultem sanções podem ser revistos a qualquer tempo, de ofício ou a pedido, quando surgirem fatos novos ou circunstâncias relevantes.",
+      "certo": true,
+      "explicacao": "É o art. 65. A revisão não tem prazo, mas exige fato novo ou circunstância relevante, e não pode agravar a sanção.",
+      "dica": "Revisão tem prazo?",
+      "base": ["9784:art65.caput"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "A avocação de competência de órgão inferior é permitida em caráter excepcional e temporário, por motivos relevantes devidamente justificados.",
+      "certo": true,
+      "explicacao": "É o art. 15 da Lei 9.784: avocação excepcional, temporária e justificada.",
+      "dica": "Três condições.",
+      "base": ["9784:art15.caput"]
+    },
+    {
+      "tipo": "casoConcreto",
+      "nivel": 4,
+      "enunciado": "O processo:",
+      "contexto": "Um parecer obrigatório, mas não vinculante, não foi emitido no prazo.",
+      "opcoes": [
+        "Fica parado até o parecer chegar",
+        "É arquivado",
+        "Pode prosseguir e ser decidido com a dispensa do parecer, sem prejuízo da responsabilidade de quem se omitiu",
+        "Só segue com ordem do superior hierárquico"
+      ],
+      "correta": 2,
+      "explicacao": "O § 2º do art. 42: sem o parecer obrigatório e não vinculante, o processo pode seguir e ser decidido, respondendo quem se omitiu.",
+      "dica": "Compare com o vinculante.",
+      "base": ["9784:art42.p2"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Atos com defeitos sanáveis podem ser convalidados pela própria Administração, se não houver lesão ao interesse público nem prejuízo a terceiros.",
+      "certo": true,
+      "explicacao": "É o art. 55 da Lei 9.784: convalidação de defeitos sanáveis, sem lesão ao interesse público nem prejuízo a terceiros.",
+      "dica": "Duas condições.",
+      "base": ["9784:art55.caput"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 3,
+      "afirmacao": "Nos processos de que possam resultar sanções, a Lei 9.784 garante direito à comunicação, a alegações finais, à produção de provas e a recursos.",
+      "certo": true,
+      "explicacao": "É o critério do art. 2º, parágrafo único, X, que vale também nas situações de litígio.",
+      "dica": "Quatro garantias.",
+      "base": ["9784:art2.pu.X"]
+    },
+    {
+      "tipo": "certoErrado",
+      "nivel": 4,
+      "afirmacao": "Havendo justo receio de prejuízo de difícil reparação, só o Judiciário pode dar efeito suspensivo ao recurso administrativo.",
+      "certo": false,
+      "explicacao": "O parágrafo único do art. 61 permite à autoridade recorrida ou à imediatamente superior dar efeito suspensivo, de ofício ou a pedido.",
+      "dica": "Quem pode dar o efeito?",
+      "base": ["9784:art61.pu"]
+    }
+  ]
+}

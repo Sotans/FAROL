@@ -47,6 +47,10 @@ describe('rascunhos de Direito Administrativo', () => {
     expect(arquivos).toContain('da-lei-8112.json');
   });
 
+  it('existe o rascunho de Processo administrativo', () => {
+    expect(arquivos).toContain('da-processo.json');
+  });
+
   it.each(arquivos)('%s: toda questão bate com a letra da lei', (arquivo) => {
     const problemas = todas(ler(arquivo)).flatMap(([onde, q]) => conferirQuestao(q, referencias, onde));
     expect(problemas).toEqual([]);
