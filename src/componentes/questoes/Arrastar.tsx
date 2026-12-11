@@ -1,16 +1,29 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from 'react';
 import { View, type StyleProp, type ViewInstance, type ViewStyle } from 'react-native';
 import { GestureDetector, useExclusiveGestures, usePanGesture, useTapGesture } from 'react-native-gesture-handler';
 import Animated, {
+  cancelAnimation,
   useAnimatedStyle,
   useReducedMotion,
   useSharedValue,
   withSpring,
   type SharedValue,
 } from 'react-native-reanimated';
+import { scheduleOnRN } from 'react-native-worklets';
 
 import { haptico } from '@/servicos/haptico';
-import { mola } from '@/tema/movimento';
+import { molaDeGesto } from '@/tema/movimento';
+import { origemDoArraste, zonaNoPonto, type Retangulo } from './gestos';
 
 /**
  * Arrastar e soltar das questões: fichas (Arrastavel) que a pessoa leva com o dedo até uma
@@ -21,39 +34,41 @@ import { mola } from '@/tema/movimento';
  * cima de tudo na área da questão. A ficha original fica invisível no lugar. Assim a ficha
  * nunca passa por trás de outra parte da tela: no Android, o zIndex só vale entre irmãos.
  *
- * As zonas são medidas na janela quando o dedo encosta; ao soltar, vale a zona sob o dedo.
+ * O gesto roda no worklet, junto com a animação: a tela só é chamada quando o arraste começa,
+ * quando a zona sob o dedo muda e na soltura. As zonas são medidas na janela quando o dedo
+ * encosta; ao soltar, vale a zona sob o dedo. Fora de uma zona, a ficha volta com uma mola que
+ * herda a velocidade do dedo, e pegá-la de novo no caminho continua de onde ela está.
  */
 
-type Retangulo = { id: string; x: number; y: number; largura: number; altura: number };
 type Fantasma = { conteudo: ReactNode; x: number; y: number; largura: number; altura: number };
 
 type Contexto = {
   registrar: (id: string, ref: ViewInstance | null) => void;
   medir: () => Promise<void>;
-  zonaEm: (x: number, y: number) => string | null;
   sobre: string | null;
   setSobre: (id: string | null) => void;
-  iniciarFantasma: (conteudo: ReactNode, origem: ViewInstance | null) => void;
-  moverFantasma: (dx: number, dy: number) => void;
-  /** Some com o fantasma; `voltar` o leva de volta ao lugar com uma mola antes. */
-  encerrarFantasma: (voltar: boolean, depois: () => void) => void;
+  /**
+   * Mostra o fantasma da ficha. `continuar`: a mesma ficha foi pega de novo durante a volta,
+   * e o fantasma que já está na tela segue de onde está. `mostrarOriginal` reaparece a ficha
+   * no lugar quando o fantasma some.
+   */
+  iniciarFantasma: (
+    conteudo: ReactNode,
+    origem: ViewInstance | null,
+    continuar: boolean,
+    mostrarOriginal: () => void,
+  ) => void;
+  /** Some com o fantasma e mostra a ficha original. */
+  encerrarFantasma: () => void;
+  /** Deslocamento do fantasma, de quem é ele, se está voltando e as zonas medidas. */
+  dx: SharedValue<number>;
+  dy: SharedValue<number>;
+  dono: SharedValue<string>;
+  voltando: SharedValue<boolean>;
+  medidas: SharedValue<Retangulo[]>;
 };
 
 const ContextoDeArrastar = createContext<Contexto | null>(null);
-
-/** Tempo para a mola levar o fantasma de volta antes de sumir. */
-const VOLTA_MS = 260;
-
-/** Mexer em valores animados fora dos hooks (a regra do React Compiler não deixa dentro de useCallback). */
-function posicionar(dx: SharedValue<number>, dy: SharedValue<number>, x: number, y: number) {
-  dx.value = x;
-  dy.value = y;
-}
-
-function levarDeVolta(dx: SharedValue<number>, dy: SharedValue<number>) {
-  dx.value = withSpring(0, mola);
-  dy.value = withSpring(0, mola);
-}
 
 function medirNaJanela(ref: ViewInstance): Promise<Omit<Retangulo, 'id'>> {
   return new Promise((ok) =>
@@ -64,20 +79,14 @@ function medirNaJanela(ref: ViewInstance): Promise<Omit<Retangulo, 'id'>> {
 export function AreaDeArrastar({ children }: { children: ReactNode }) {
   const area = useRef<ViewInstance>(null);
   const zonas = useRef(new Map<string, ViewInstance>());
-  const medidas = useRef<Retangulo[]>([]);
   const [sobre, setSobre] = useState<string | null>(null);
   const [fantasma, setFantasma] = useState<Fantasma | null>(null);
-  const reduzir = useReducedMotion();
+  const mostrarAtual = useRef<(() => void) | null>(null);
   const dx = useSharedValue(0);
   const dy = useSharedValue(0);
-  const volta = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  useEffect(
-    () => () => {
-      if (volta.current) clearTimeout(volta.current);
-    },
-    [],
-  );
+  const dono = useSharedValue('');
+  const voltando = useSharedValue(false);
+  const medidas = useSharedValue<Retangulo[]>([]);
 
   const registrar = useCallback((id: string, ref: ViewInstance | null) => {
     if (ref) zonas.current.set(id, ref);
@@ -85,54 +94,42 @@ export function AreaDeArrastar({ children }: { children: ReactNode }) {
   }, []);
 
   const medir = useCallback(async () => {
-    medidas.current = await Promise.all(
+    const lista = await Promise.all(
       [...zonas.current.entries()].map(async ([id, ref]) => ({ id, ...(await medirNaJanela(ref)) })),
     );
-  }, []);
-
-  const zonaEm = useCallback((x: number, y: number) => {
-    const z = medidas.current.find((r) => x >= r.x && x <= r.x + r.largura && y >= r.y && y <= r.y + r.altura);
-    return z?.id ?? null;
-  }, []);
+    medidas.set(lista);
+  }, [medidas]);
 
   const iniciarFantasma = useCallback(
-    (conteudo: ReactNode, origem: ViewInstance | null) => {
-      if (!origem || !area.current) return;
-      if (volta.current) clearTimeout(volta.current);
-      posicionar(dx, dy, 0, 0);
-      const daArea = area.current;
-      void Promise.all([medirNaJanela(origem), medirNaJanela(daArea)]).then(([o, a]) =>
-        setFantasma({ conteudo, x: o.x - a.x, y: o.y - a.y, largura: o.largura, altura: o.altura }),
-      );
-    },
-    [dx, dy],
-  );
-
-  const moverFantasma = useCallback((x: number, y: number) => posicionar(dx, dy, x, y), [dx, dy]);
-
-  const encerrarFantasma = useCallback(
-    (voltar: boolean, depois: () => void) => {
-      if (!voltar || reduzir) {
-        setFantasma(null);
-        depois();
-        return;
+    (conteudo: ReactNode, origem: ViewInstance | null, continuar: boolean, mostrarOriginal: () => void) => {
+      if (!continuar) {
+        // Outra ficha ainda voltava: ela reaparece no lugar, e o fantasma passa para esta.
+        mostrarAtual.current?.();
+        if (origem && area.current) {
+          const daArea = area.current;
+          void Promise.all([medirNaJanela(origem), medirNaJanela(daArea)]).then(([o, a]) =>
+            setFantasma({ conteudo, x: o.x - a.x, y: o.y - a.y, largura: o.largura, altura: o.altura }),
+          );
+        }
       }
-      levarDeVolta(dx, dy);
-      volta.current = setTimeout(() => {
-        setFantasma(null);
-        depois();
-      }, VOLTA_MS);
+      mostrarAtual.current = mostrarOriginal;
     },
-    [dx, dy, reduzir],
+    [],
   );
+
+  const encerrarFantasma = useCallback(() => {
+    setFantasma(null);
+    mostrarAtual.current?.();
+    mostrarAtual.current = null;
+  }, []);
 
   const voando = useAnimatedStyle(() => ({
-    transform: [{ translateX: dx.value }, { translateY: dy.value }, { scale: 1.06 }],
+    transform: [{ translateX: dx.get() }, { translateY: dy.get() }, { scale: 1.06 }],
   }));
 
   const valor = useMemo(
-    () => ({ registrar, medir, zonaEm, sobre, setSobre, iniciarFantasma, moverFantasma, encerrarFantasma }),
-    [registrar, medir, zonaEm, sobre, iniciarFantasma, moverFantasma, encerrarFantasma],
+    () => ({ registrar, medir, sobre, setSobre, iniciarFantasma, encerrarFantasma, dx, dy, dono, voltando, medidas }),
+    [registrar, medir, sobre, iniciarFantasma, encerrarFantasma, dx, dy, dono, voltando, medidas],
   );
 
   return (
@@ -215,57 +212,102 @@ export function Arrastavel({
   rotulo: string;
   style?: StyleProp<ViewStyle>;
 }) {
-  const { medir, zonaEm, setSobre, iniciarFantasma, moverFantasma, encerrarFantasma } = useArrastar();
+  const { medir, setSobre, iniciarFantasma, encerrarFantasma, dx, dy, dono, voltando, medidas } = useArrastar();
   const ref = useRef<ViewInstance>(null);
+  const eu = useId();
+  const reduzir = useReducedMotion();
   const escondida = useSharedValue(0);
-  const ultimaZona = useRef<string | null>(null);
+  const zonaAtual = useSharedValue<string | null>(null);
+  const inicioX = useSharedValue(0);
+  const inicioY = useSharedValue(0);
+
+  function mostrarOriginal() {
+    escondida.set(0);
+  }
+
+  function comecar(continuar: boolean) {
+    haptico.selecao();
+    iniciarFantasma(children, ref.current, continuar, mostrarOriginal);
+  }
+
+  function soltar(zona: string | null, contar: boolean) {
+    if (zona !== null) encerrarFantasma();
+    if (contar) onSoltar(zona);
+  }
 
   const pan = usePanGesture({
-    runOnJS: true,
     enabled: !desabilitado,
     minDistance: 6,
     // Mede as zonas assim que o dedo encosta, antes de o arraste começar: as medidas já
     // estão prontas no primeiro movimento, mesmo se a tela rolou desde o último arraste.
     onBegin: () => {
-      void medir();
+      scheduleOnRN(medir);
     },
     onActivate: () => {
-      ultimaZona.current = null;
-      haptico.selecao();
-      iniciarFantasma(children, ref.current);
-      escondida.value = 1;
+      const continuar = voltando.get() && dono.get() === eu;
+      cancelAnimation(dx);
+      cancelAnimation(dy);
+      inicioX.set(origemDoArraste(continuar, dx.get()));
+      inicioY.set(origemDoArraste(continuar, dy.get()));
+      dx.set(inicioX.get());
+      dy.set(inicioY.get());
+      voltando.set(false);
+      dono.set(eu);
+      zonaAtual.set(null);
+      escondida.set(1);
+      scheduleOnRN(comecar, continuar);
     },
     onUpdate: (e) => {
-      moverFantasma(e.translationX, e.translationY);
-      const z = zonaEm(e.absoluteX, e.absoluteY);
-      if (z !== ultimaZona.current) {
-        ultimaZona.current = z;
-        setSobre(z);
+      dx.set(inicioX.get() + e.translationX);
+      dy.set(inicioY.get() + e.translationY);
+      const z = zonaNoPonto(medidas.get(), e.absoluteX, e.absoluteY);
+      if (z !== zonaAtual.get()) {
+        zonaAtual.set(z);
+        scheduleOnRN(setSobre, z);
       }
     },
     onDeactivate: (e) => {
-      setSobre(null);
-      const z = e.canceled ? null : zonaEm(e.absoluteX, e.absoluteY);
+      scheduleOnRN(setSobre, null);
+      // Um arraste cancelado (a rolagem tomou o gesto) nunca conta como soltura: a ficha volta.
+      const z = e.canceled ? null : zonaNoPonto(medidas.get(), e.absoluteX, e.absoluteY);
+      if (z === null) {
+        if (reduzir) {
+          dx.set(0);
+          dy.set(0);
+          scheduleOnRN(encerrarFantasma);
+        } else {
+          voltando.set(true);
+          dy.set(withSpring(0, { ...molaDeGesto, velocity: e.velocityY }));
+          dx.set(
+            withSpring(0, { ...molaDeGesto, velocity: e.velocityX }, (terminou) => {
+              // Interrompida (a ficha foi pega de novo), a volta não termina aqui.
+              if (!terminou) return;
+              voltando.set(false);
+              scheduleOnRN(encerrarFantasma);
+            }),
+          );
+        }
+      }
       // Numa zona, a tela já desenha a ficha no destino; fora dela (ou cancelado), ela volta.
-      encerrarFantasma(z === null, () => {
-        escondida.value = 0;
-      });
-      if (!e.canceled) onSoltar(z);
+      scheduleOnRN(soltar, z, !e.canceled);
     },
   });
 
   const toque = useTapGesture({
-    runOnJS: true,
     enabled: !desabilitado,
     onActivate: () => {
-      haptico.leve();
-      onToque();
+      scheduleOnRN(tocou);
     },
   });
 
+  function tocou() {
+    haptico.leve();
+    onToque();
+  }
+
   const gesto = useExclusiveGestures(pan, toque);
 
-  const animado = useAnimatedStyle(() => ({ opacity: escondida.value ? 0 : 1 }));
+  const animado = useAnimatedStyle(() => ({ opacity: escondida.get() ? 0 : 1 }));
 
   return (
     <GestureDetector gesture={gesto}>

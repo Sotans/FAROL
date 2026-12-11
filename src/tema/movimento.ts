@@ -26,6 +26,15 @@ export const duracao = {
   comemoracao: 700,
 } as const;
 
+/** Resposta ao encostar o dedo num botão ou numa alternativa: encolhe um pouco, rápido. */
+export const toque = { escala: 0.97, ms: 120 } as const;
+
+/**
+ * Mola de quem acabou de ser solto pelo dedo (ficha voltando, marcador da régua encaixando):
+ * na forma da Apple, com um quique leve, porque o gesto trouxe impulso. Some a `velocity` do dedo.
+ */
+export const molaDeGesto = { dampingRatio: 0.8, duration: 400 } as const;
+
 /** Mola leve (quique de cerca de 0,2): conquistas e a luz da sequência. */
 export const mola = { damping: 14, stiffness: 220 } as const;
 
