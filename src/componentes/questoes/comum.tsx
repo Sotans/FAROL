@@ -1,16 +1,10 @@
-import { useContext, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View, type StyleProp, type ViewStyle } from 'react-native';
 
-import { useSharedValue } from 'react-native-reanimated';
-
-import { Degrau } from '@/componentes/Degrau';
 import type { RespostaInterativa } from '@/licao/interativas';
 import type { QuestaoInterativa } from '@/licao/tipos';
 import { haptico } from '@/servicos/haptico';
-import { escurecer } from '@/tema/degrau';
-import { alvoMinimo, cor, fonte, raio, tamanho } from '@/tema/tokens';
-
-import { ToqueDaFicha } from './toqueDaFicha';
+import { cor, fonte, raio, tamanho } from '@/tema/tokens';
 
 /**
  * Peças comuns das questões interativas. As cores seguem o doc 11: seleção em maré,
@@ -28,50 +22,6 @@ export type PropsDaQuestao<Q extends QuestaoInterativa> = {
   travada: boolean;
   onMudar: (r: RespostaInterativa) => void;
 };
-
-export type EstadoDaFicha = 'normal' | 'selecionada' | 'certa' | 'errada';
-
-const visualDaFicha: Record<EstadoDaFicha, { fundo: string; borda: string; texto: string }> = {
-  normal: { fundo: cor.superficie, borda: cor.linhaForte, texto: cor.texto },
-  selecionada: { fundo: cor.selecionadaFundo, borda: cor.mare, texto: cor.texto },
-  certa: { fundo: cor.acertoFundo, borda: cor.acerto, texto: cor.acerto },
-  errada: { fundo: cor.atencaoFundo, borda: cor.atencao, texto: cor.atencao },
-};
-
-/** A peça que se arrasta ou se toca (números, blocos de frase, itens a classificar). */
-export function Ficha({
-  texto,
-  estado = 'normal',
-  pequena = false,
-}: {
-  texto: string;
-  estado?: EstadoDaFicha;
-  pequena?: boolean;
-}) {
-  const v = visualDaFicha[estado];
-  const doToque = useContext(ToqueDaFicha);
-  const parada = useSharedValue(0);
-  return (
-    <Degrau
-      corDoDegrau={escurecer(v.borda, 0.35)}
-      raio={raio.md}
-      y={doToque ?? parada}
-      style={[
-        estilos.ficha,
-        pequena ? estilos.fichaPequena : null,
-        { backgroundColor: v.fundo, borderColor: v.borda },
-      ]}>
-      <Text style={[estilos.fichaTexto, pequena ? estilos.fichaTextoPequeno : null, { color: v.texto }]}>{texto}</Text>
-    </Degrau>
-  );
-}
-
-/** O estado da ficha a partir do tom da questão: conferida, ela fica verde ou coral. */
-export function estadoPeloTom(tom: Tom, selecionada = false): EstadoDaFicha {
-  if (tom === 'certo') return 'certa';
-  if (tom === 'errado') return 'errada';
-  return selecionada ? 'selecionada' : 'normal';
-}
 
 /** Duas opções lado a lado, como "Direta / Inversa" ou "Certo / Errado". */
 export function Alternador<T extends string>({
@@ -135,19 +85,6 @@ export function Quadro({
 }
 
 export const estilos = StyleSheet.create({
-  ficha: {
-    minHeight: alvoMinimo,
-    minWidth: alvoMinimo,
-    paddingHorizontal: 14,
-    paddingVertical: 8,
-    borderRadius: raio.md,
-    borderWidth: 2,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  fichaPequena: { minHeight: 40, paddingHorizontal: 10, paddingVertical: 6 },
-  fichaTexto: { fontFamily: fonte.textoSemi, fontSize: tamanho.md, textAlign: 'center' },
-  fichaTextoPequeno: { fontSize: tamanho.sm },
   alternador: { flexDirection: 'row', gap: 4, padding: 4, borderRadius: raio.md, backgroundColor: cor.superficie },
   alternadorBotao: {
     flex: 1,

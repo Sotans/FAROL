@@ -5,7 +5,8 @@ import type { QuestaoDeClassificar, QuestaoDeMontarFrase, QuestaoDeProporcao } f
 import { haptico } from '@/servicos/haptico';
 import { cor, fonte, raio, tamanho } from '@/tema/tokens';
 import { AreaDeArrastar, Arrastavel, ZonaDeSoltura } from './Arrastar';
-import { Alternador, Ficha, estadoPeloTom, estilos as comum, type PropsDaQuestao } from './comum';
+import { Alternador, estilos as comum, type PropsDaQuestao } from './comum';
+import { Ficha, estadoPeloTom } from './Ficha';
 
 /**
  * As questões de montar: arrastar fichas para vagas, para a linha da frase ou para colunas.
