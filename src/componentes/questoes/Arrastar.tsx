@@ -11,6 +11,7 @@ import Animated, {
 
 import { haptico } from '@/servicos/haptico';
 import { mola } from '@/tema/movimento';
+import { zonaNoPonto, type Retangulo } from './gestos';
 
 /**
  * Arrastar e soltar das questões: fichas (Arrastavel) que a pessoa leva com o dedo até uma
@@ -24,7 +25,6 @@ import { mola } from '@/tema/movimento';
  * As zonas são medidas na janela quando o dedo encosta; ao soltar, vale a zona sob o dedo.
  */
 
-type Retangulo = { id: string; x: number; y: number; largura: number; altura: number };
 type Fantasma = { conteudo: ReactNode; x: number; y: number; largura: number; altura: number };
 
 type Contexto = {
@@ -90,10 +90,7 @@ export function AreaDeArrastar({ children }: { children: ReactNode }) {
     );
   }, []);
 
-  const zonaEm = useCallback((x: number, y: number) => {
-    const z = medidas.current.find((r) => x >= r.x && x <= r.x + r.largura && y >= r.y && y <= r.y + r.altura);
-    return z?.id ?? null;
-  }, []);
+  const zonaEm = useCallback((x: number, y: number) => zonaNoPonto(medidas.current, x, y), []);
 
   const iniciarFantasma = useCallback(
     (conteudo: ReactNode, origem: ViewInstance | null) => {

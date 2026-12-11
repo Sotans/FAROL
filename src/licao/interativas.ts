@@ -62,6 +62,7 @@ export function respostaInicial(q: QuestaoInterativa): RespostaInterativa {
 
 /** Arredonda para o passo da régua, dentro dos limites. */
 export function arredondar(q: Pick<QuestaoDeRegua, 'min' | 'max' | 'passo'>, valor: number): number {
+  'worklet';
   const v = Math.round((valor - q.min) / q.passo) * q.passo + q.min;
   return Math.min(q.max, Math.max(q.min, Number(v.toFixed(6))));
 }
