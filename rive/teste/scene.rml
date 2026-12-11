@@ -1,0 +1,77 @@
+<Rive version="1" kind="fragment">
+    <!-- Arquivo de teste do runtime: uma luz que acende em 1 s, o número de dias vindo do app
+         e o trigger "terminou" quando a luz termina de acender. -->
+    <Artboard defaultStateMachineId="0:7" viewModelId="0:40" styleId="0:5" width="300" height="300" name="Teste" id="0:2">
+        <LayoutComponentStyle name="Artboard Style" id="0:5"/>
+
+        <StateMachine name="Maquina" id="0:7">
+            <StateMachineLayer name="Camada" id="0:8">
+                <AnyState x="200" y="-120"/>
+                <ExitState x="400" y="-120"/>
+                <EntryState x="0" y="0">
+                    <StateTransition stateToId="0:12"/>
+                </EntryState>
+                <AnimationState x="160" y="0" animationId="0:30" id="0:12">
+                    <StateTransition stateToId="0:13" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+                <AnimationState x="320" y="0" animationId="0:31" id="0:13">
+                    <StateMachineFireTrigger viewModelPathIds="0:40-0:42" occursValue="atStart"/>
+                </AnimationState>
+            </StateMachineLayer>
+        </StateMachine>
+
+        <Shape x="150" y="120" name="Luz" id="0:20">
+            <Ellipse width="120" height="120" name="Circulo"/>
+            <Fill name="Fill">
+                <SolidColor colorValue="FFFFC94D" name="Cor" id="0:21"/>
+            </Fill>
+        </Shape>
+
+        <Text x="150" y="240" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Dias" id="0:24">
+            <TextStylePaint fontSize="40" fontAssetId="0:60" name="Numero" id="0:25">
+                <Fill name="Fill">
+                    <SolidColor colorValue="FFFFC94D" name="Cor"/>
+                </Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:25" text="0" name="Valor" id="0:26">
+                <DataBindContext sourcePathIds="0:40-0:41" propertyKey="268" converterId="0:50"/>
+            </TextValueRun>
+        </Text>
+
+        <LinearAnimation duration="60" name="Acender" id="0:30">
+            <KeyedObject objectId="0:20">
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="0.4" frame="0" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="60"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="0.4" frame="0" interpolationType="cubic">
+                        <CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/>
+                    </KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="60"/>
+                </KeyedProperty>
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0.2" frame="0" interpolationType="linear"/>
+                    <KeyFrameDouble value="1" frame="30"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <LinearAnimation duration="1" name="Aceso" id="0:31"/>
+    </Artboard>
+
+    <DataConverterToString decimals="0" round="true" name="Como texto" id="0:50"/>
+
+    <ViewModel defaultInstanceId="0:43" name="Teste" id="0:40">
+        <ViewModelPropertyNumber name="dias" id="0:41"/>
+        <ViewModelPropertyTrigger name="terminou" id="0:42"/>
+        <ViewModelInstance exports="true" name="Padrao" id="0:43">
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:41"/>
+            <ViewModelInstanceTrigger viewModelPropertyId="0:42"/>
+        </ViewModelInstance>
+    </ViewModel>
+
+    <FontAsset file="Nunito.ttf" name="Nunito" id="0:60"/>
+</Rive>

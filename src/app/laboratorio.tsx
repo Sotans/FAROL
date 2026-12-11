@@ -85,6 +85,11 @@ export default function Laboratorio() {
           valor="Todos os desenhos do app"
           onPress={() => router.push('/icones')}
         />
+        <Item
+          titulo="Animações Rive"
+          valor="Cada arquivo .riv tocando, com os dados do app"
+          onPress={() => router.push('/animacoes')}
+        />
         <Item titulo="Conta e nuvem" valor={contaTexto} onPress={() => router.push('/conta')} />
         <Item
           titulo="Reiniciar demonstração"

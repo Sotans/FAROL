@@ -45,3 +45,6 @@ yarn-error.*
 .env.*
 *.log
 !.env.example
+
+# Rive: saída de build da CLI
+rive/*/build/
