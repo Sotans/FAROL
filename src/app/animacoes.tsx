@@ -4,11 +4,13 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Botao } from '@/componentes/Botao';
+import { IlustracaoDoFarol } from '@/componentes/Ilustracoes';
 import { AnimacaoRive } from '@/componentes/rive/AnimacaoRive';
 import { IconeFechar } from '@/icones';
 import { cor, fonte, raio, tamanho } from '@/tema/tokens';
 
 /* eslint-disable @typescript-eslint/no-require-imports */
+const OFENSIVA = require('../../assets/rive/ofensiva.riv') as number;
 const TESTE = require('../../assets/rive/teste.riv') as number;
 /** Um arquivo que não é `.riv`: mostra a reserva no lugar da animação. */
 const INVALIDO = require('../../assets/favicon.png') as number;
@@ -19,6 +21,9 @@ const INVALIDO = require('../../assets/favicon.png') as number;
  * aparelho e na web, com os dados do app, antes de ir para a tela de verdade.
  */
 export default function Animacoes() {
+  const [diasDeOfensiva, setDiasDeOfensiva] = useState(383);
+  const [acendeu, setAcendeu] = useState(0);
+  const [rodadaDaOfensiva, setRodadaDaOfensiva] = useState(0);
   const [dias, setDias] = useState(7);
   const [vezes, setVezes] = useState(0);
   const [rodada, setRodada] = useState(0);
@@ -36,6 +41,21 @@ export default function Animacoes() {
         <Text style={estilos.titulo}>Animações Rive</Text>
       </View>
       <ScrollView contentContainerStyle={estilos.corpo}>
+        <Secao titulo="Acender a ofensiva" detalhe={`Terminou ${acendeu} ${acendeu === 1 ? 'vez' : 'vezes'}`}>
+          <AnimacaoRive
+            key={rodadaDaOfensiva}
+            arquivo={OFENSIVA}
+            numeros={{ dias: diasDeOfensiva }}
+            aoTerminar={() => setAcendeu((v) => v + 1)}
+            rotulo={`Farol aceso, ${rotuloDaOfensiva(diasDeOfensiva)}`}
+            reserva={<ReservaDaOfensiva dias={diasDeOfensiva} />}
+            style={[estilos.palco, estilos.palcoDoFarol]}
+          />
+          <View style={estilos.botoes}>
+            <Botao rotulo="Mais um dia" variante="secundario" onPress={() => setDiasDeOfensiva((d) => d + 1)} />
+            <Botao rotulo="Tocar de novo" variante="secundario" onPress={() => setRodadaDaOfensiva((r) => r + 1)} />
+          </View>
+        </Secao>
         <Secao titulo="Teste do runtime" detalhe={`Terminou ${vezes} ${vezes === 1 ? 'vez' : 'vezes'}`}>
           <AnimacaoRive
             key={rodada}
@@ -74,6 +94,20 @@ function Secao({ titulo, detalhe, children }: { titulo: string; detalhe: string;
   );
 }
 
+function rotuloDaOfensiva(dias: number) {
+  return `${dias} ${dias === 1 ? 'dia' : 'dias'} de ofensiva`;
+}
+
+/** Sem animação (reduzir movimento ou falha): o farol aceso parado e o número. */
+function ReservaDaOfensiva({ dias }: { dias: number }) {
+  return (
+    <View style={estilos.reserva}>
+      <IlustracaoDoFarol estado="aceso" altura={220} decorativa />
+      <Text style={estilos.reservaTexto}>{rotuloDaOfensiva(dias)}</Text>
+    </View>
+  );
+}
+
 function Reserva({ texto }: { texto: string }) {
   return (
     <View style={estilos.reserva}>
@@ -92,7 +126,9 @@ const estilos = StyleSheet.create({
   secaoTitulo: { fontFamily: fonte.textoSemi, fontSize: tamanho.sm, color: cor.textoSuave },
   detalhe: { fontFamily: fonte.texto, fontSize: tamanho.xs, color: cor.textoSuave },
   palco: { width: '100%', aspectRatio: 1, backgroundColor: cor.superficie, borderRadius: raio.md, overflow: 'hidden' },
+  /** Mesma proporção da prancheta do `.riv` (360 × 520). */
+  palcoDoFarol: { aspectRatio: 360 / 520, backgroundColor: cor.fundo },
   botoes: { gap: 10 },
-  reserva: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  reserva: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 12 },
   reservaTexto: { fontFamily: fonte.titulo, fontSize: tamanho.lg, color: cor.luz },
 });
