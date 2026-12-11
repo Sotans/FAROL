@@ -1,10 +1,16 @@
-import type { ReactNode } from 'react';
+import { useContext, type ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View, type StyleProp, type ViewStyle } from 'react-native';
 
+import { useSharedValue } from 'react-native-reanimated';
+
+import { Degrau } from '@/componentes/Degrau';
 import type { RespostaInterativa } from '@/licao/interativas';
 import type { QuestaoInterativa } from '@/licao/tipos';
 import { haptico } from '@/servicos/haptico';
+import { escurecer } from '@/tema/degrau';
 import { alvoMinimo, cor, fonte, raio, tamanho } from '@/tema/tokens';
+
+import { ToqueDaFicha } from './toqueDaFicha';
 
 /**
  * Peças comuns das questões interativas. As cores seguem o doc 11: seleção em maré,
@@ -43,15 +49,20 @@ export function Ficha({
   pequena?: boolean;
 }) {
   const v = visualDaFicha[estado];
+  const doToque = useContext(ToqueDaFicha);
+  const parada = useSharedValue(0);
   return (
-    <View
+    <Degrau
+      corDoDegrau={escurecer(v.borda, 0.35)}
+      raio={raio.md}
+      y={doToque ?? parada}
       style={[
         estilos.ficha,
         pequena ? estilos.fichaPequena : null,
         { backgroundColor: v.fundo, borderColor: v.borda },
       ]}>
       <Text style={[estilos.fichaTexto, pequena ? estilos.fichaTextoPequeno : null, { color: v.texto }]}>{texto}</Text>
-    </View>
+    </Degrau>
   );
 }
 
@@ -131,7 +142,6 @@ export const estilos = StyleSheet.create({
     paddingVertical: 8,
     borderRadius: raio.md,
     borderWidth: 2,
-    borderBottomWidth: 4,
     alignItems: 'center',
     justifyContent: 'center',
   },
