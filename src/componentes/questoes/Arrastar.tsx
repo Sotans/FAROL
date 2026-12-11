@@ -21,9 +21,11 @@ import Animated, {
 } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
 
+import { moverDegrau } from '@/componentes/Degrau';
 import { haptico } from '@/servicos/haptico';
 import { molaDeGesto } from '@/tema/movimento';
 import { origemDoArraste, zonaNoPonto, type Retangulo } from './gestos';
+import { ToqueDaFicha } from './toqueDaFicha';
 
 /**
  * Arrastar e soltar das questões: fichas (Arrastavel) que a pessoa leva com o dedo até uma
@@ -220,6 +222,8 @@ export function Arrastavel({
   const zonaAtual = useSharedValue<string | null>(null);
   const inicioX = useSharedValue(0);
   const inicioY = useSharedValue(0);
+  // A face da ficha (degrau): afunda quando o dedo encosta, volta quando sai ou o arraste começa.
+  const face = useSharedValue(0);
 
   function mostrarOriginal() {
     escondida.set(0);
@@ -241,7 +245,11 @@ export function Arrastavel({
     // Mede as zonas assim que o dedo encosta, antes de o arraste começar: as medidas já
     // estão prontas no primeiro movimento, mesmo se a tela rolou desde o último arraste.
     onBegin: () => {
+      moverDegrau(face, true, reduzir);
       scheduleOnRN(medir);
+    },
+    onFinalize: () => {
+      moverDegrau(face, false, reduzir);
     },
     onActivate: () => {
       const continuar = voltando.get() && dono.get() === eu;
@@ -254,6 +262,8 @@ export function Arrastavel({
       voltando.set(false);
       dono.set(eu);
       zonaAtual.set(null);
+      // A original some e quem se move é o fantasma: a face já fica no lugar para quando ela voltar.
+      face.set(0);
       escondida.set(1);
       scheduleOnRN(comecar, continuar);
     },
@@ -321,7 +331,7 @@ export function Arrastavel({
         accessibilityState={{ disabled: desabilitado }}
         accessibilityActions={[{ name: 'activate' }]}
         onAccessibilityAction={() => !desabilitado && onToque()}>
-        {children}
+        <ToqueDaFicha.Provider value={face}>{children}</ToqueDaFicha.Provider>
       </Animated.View>
     </GestureDetector>
   );

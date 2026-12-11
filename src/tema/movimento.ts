@@ -30,6 +30,12 @@ export const duracao = {
 export const toque = { escala: 0.97, ms: 120 } as const;
 
 /**
+ * Degrau dos botões, opções e fichas (como uma tecla): a borda de baixo, mais escura, onde a face
+ * afunda ao toque. Desce rápido; volta em `toque.ms`.
+ */
+export const degrau = { altura: 4, descerMs: 60 } as const;
+
+/**
  * Mola de quem acabou de ser solto pelo dedo (ficha voltando, marcador da régua encaixando):
  * na forma da Apple, com um quique leve, porque o gesto trouxe impulso. Some a `velocity` do dedo.
  */
