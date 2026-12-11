@@ -2,19 +2,69 @@
     <!-- O farol que acende a ofensiva. Desenhado à mão (caminho B3 do desenho
          docs/superpowers/specs/2026-12-11-farol-ofensiva-design.md). O primeiro declarado fica na frente.
          Coordenadas do farol relativas ao nó "Farol" (x=180); a lâmpada fica em (0, 113). -->
-    <Artboard defaultStateMachineId="0:7" styleId="0:5" width="360" height="520" name="Ofensiva" id="0:2">
+    <Artboard defaultStateMachineId="0:7" viewModelId="0:40" styleId="0:5" width="360" height="520" name="Ofensiva" id="0:2">
         <LayoutComponentStyle name="Artboard Style" id="0:5"/>
 
         <StateMachine name="Maquina" id="0:7">
+            <!-- Sequência: acende uma vez, avisa o app (terminou) e fica aceso em loop -->
             <StateMachineLayer name="Sequencia" id="0:8">
                 <AnyState x="200" y="-120"/>
                 <ExitState x="400" y="-120"/>
                 <EntryState x="0" y="0">
                     <StateTransition stateToId="0:12"/>
                 </EntryState>
-                <AnimationState x="160" y="0" animationId="0:30" id="0:12"/>
+                <AnimationState x="160" y="0" animationId="0:30" id="0:12">
+                    <StateTransition stateToId="0:13" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+                <AnimationState x="320" y="0" animationId="0:31" id="0:13">
+                    <StateMachineFireTrigger viewModelPathIds="0:40-0:42" occursValue="atStart"/>
+                </AnimationState>
+            </StateMachineLayer>
+            <!-- Ambiente: o mar balança e as estrelas piscam o tempo todo -->
+            <StateMachineLayer name="Ambiente" id="0:9">
+                <AnyState x="200" y="-120"/>
+                <ExitState x="400" y="-120"/>
+                <EntryState x="0" y="0">
+                    <StateTransition stateToId="0:14"/>
+                </EntryState>
+                <AnimationState x="160" y="0" animationId="0:32" id="0:14"/>
             </StateMachineLayer>
         </StateMachine>
+
+        <!-- O número: o de ontem (dias - 1) sai, o de hoje (dias) entra -->
+        <Text x="180" y="448" sizingValue="autoWidth" originX="0.5" originY="0.5" opacity="0" name="Hoje" id="0:60">
+            <TextStylePaint fontSize="72" fontAssetId="0:90" name="Numero hoje" id="0:61">
+                <Fill name="F"><SolidColor colorValue="FFFFC857" name="C"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:61" text="1" name="Valor">
+                <DataBindContext sourcePathIds="0:40-0:41" propertyKey="268" converterId="0:50"/>
+            </TextValueRun>
+        </Text>
+        <Text x="180" y="448" sizingValue="autoWidth" originX="0.5" originY="0.5" name="Ontem" id="0:62">
+            <TextStylePaint fontSize="72" fontAssetId="0:90" name="Numero ontem" id="0:63">
+                <Fill name="F"><SolidColor colorValue="FF4A5675" name="C"/></Fill>
+            </TextStylePaint>
+            <TextValueRun styleId="0:63" text="0" name="Valor">
+                <DataBindContext sourcePathIds="0:40-0:41" propertyKey="268" converterId="0:52"/>
+            </TextValueRun>
+        </Text>
+        <!-- "dia" ou "dias": a opacidade de cada texto vem do número; o nó entra animado -->
+        <Node x="180" y="500" opacity="0" name="Rotulo" id="0:64">
+            <Text sizingValue="autoWidth" originX="0.5" originY="0.5" name="Plural" id="0:65">
+                <TextStylePaint fontSize="22" fontAssetId="0:90" name="Rotulo" id="0:66">
+                    <Fill name="F"><SolidColor colorValue="FFFFE2A3" name="C"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:66" text="dias de ofensiva" name="Texto"/>
+                <DataBindContext sourcePathIds="0:40-0:41" propertyKey="18" converterId="0:53"/>
+            </Text>
+            <Text sizingValue="autoWidth" originX="0.5" originY="0.5" name="Singular" id="0:67">
+                <TextStylePaint fontSize="22" fontAssetId="0:90" name="Rotulo singular" id="0:68">
+                    <Fill name="F"><SolidColor colorValue="FFFFE2A3" name="C"/></Fill>
+                </TextStylePaint>
+                <TextValueRun styleId="0:68" text="dia de ofensiva" name="Texto"/>
+                <DataBindContext sourcePathIds="0:40-0:41" propertyKey="18" converterId="0:54"/>
+            </Text>
+        </Node>
 
         <Node x="180" y="0" name="Farol" id="0:100">
             <!-- Efeitos da luz, na frente de tudo -->
@@ -267,6 +317,279 @@
             <Shape x="150" y="262" name="Estrela 8" id="0:197"><Star width="6" height="6" points="4" innerRadius="0.35" name="P"/><Fill name="F"><SolidColor colorValue="FFC7D0E6" name="C"/></Fill></Shape>
         </Node>
 
-        <LinearAnimation duration="60" name="Acender" id="0:30"/>
+        <!-- Acender (3,5 s): porta e janelas de baixo para cima, a cúpula encolhe e quica, a lâmpada
+             liga num flash com brilho, onda e faíscas, a torre clareia, os feixes abrem e varrem,
+             o número troca. Easing de saída (0.23 1 0.32 1); varredura em ease-in-out. -->
+        <LinearAnimation fps="60" duration="210" name="Acender" id="0:30">
+            <!-- Porta e janelas acendem de baixo para cima -->
+            <KeyedObject objectId="0:123">
+                <KeyedProperty property="colorValue">
+                    <KeyFrameColor value="FF1B2440" frame="14" interpolationType="linear"/>
+                    <KeyFrameColor value="FFFFC857" frame="22"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:125">
+                <KeyedProperty property="colorValue">
+                    <KeyFrameColor value="FF1B2440" frame="26" interpolationType="linear"/>
+                    <KeyFrameColor value="FFFFC857" frame="34"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:127">
+                <KeyedProperty property="colorValue">
+                    <KeyFrameColor value="FF1B2440" frame="38" interpolationType="linear"/>
+                    <KeyFrameColor value="FFFFC857" frame="46"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- A cúpula encolhe (antecipação) e quica quando a luz acende -->
+            <KeyedObject objectId="0:150">
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="1" frame="46" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.8" frame="62" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.16" frame="72" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.95" frame="82" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="92"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="1" frame="46" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.1" frame="62" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.92" frame="72" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="86"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Flash: lâmpada, brilho dela e vidro aquecido -->
+            <KeyedObject objectId="0:144">
+                <KeyedProperty property="colorValue">
+                    <KeyFrameColor value="FF4A5675" frame="62" interpolationType="linear"/>
+                    <KeyFrameColor value="FFFFF3D1" frame="66" interpolationType="linear"/>
+                    <KeyFrameColor value="FFFFD978" frame="84"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:142">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0" frame="62" interpolationType="linear"/>
+                    <KeyFrameDouble value="1" frame="66"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:147">
+                <KeyedProperty property="colorValue">
+                    <KeyFrameColor value="FF1B2440" frame="62" interpolationType="linear"/>
+                    <KeyFrameColor value="FF6B5530" frame="72"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Brilho em volta: abre além do tamanho e assenta -->
+            <KeyedObject objectId="0:160">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0" frame="62" interpolationType="linear"/>
+                    <KeyFrameDouble value="1" frame="70"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="0.3" frame="62" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.2" frame="78" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="100"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="0.3" frame="62" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.2" frame="78" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="100"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Onda de choque: aparece no flash, cresce e some -->
+            <KeyedObject objectId="0:310">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="hold"/>
+                    <KeyFrameDouble value="1" frame="64" interpolationType="linear"/>
+                    <KeyFrameDouble value="0" frame="100"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="0.3" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="3.4" frame="100"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="0.3" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="3.4" frame="100"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Faíscas: saem da lâmpada em todas as direções -->
+            <KeyedObject objectId="0:300">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="hold"/>
+                    <KeyFrameDouble value="1" frame="64" interpolationType="linear"/>
+                    <KeyFrameDouble value="1" frame="84" interpolationType="linear"/>
+                    <KeyFrameDouble value="0" frame="112"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:301">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-78" frame="110"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-62" frame="110"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:302">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="86" frame="110"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-54" frame="110"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:303">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-104" frame="110"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="14" frame="110"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:304">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="100" frame="110"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="28" frame="110"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:305">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-38" frame="110"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-98" frame="110"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:306">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="48" frame="110"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-92" frame="110"/></KeyedProperty>
+            </KeyedObject>
+
+            <!-- A torre clareia e as listras ganham cor -->
+            <KeyedObject objectId="0:132">
+                <KeyedProperty property="colorValue">
+                    <KeyFrameColor value="FF9AA8C2" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameColor>
+                    <KeyFrameColor value="FFF2F4F8" frame="92"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:130">
+                <KeyedProperty property="colorValue">
+                    <KeyFrameColor value="FF2D4FC4" frame="64" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameColor>
+                    <KeyFrameColor value="FF3A63E8" frame="92"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Feixes: abrem a partir da lâmpada e varrem uma vez -->
+            <KeyedObject objectId="0:170">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0" frame="76" interpolationType="linear"/>
+                    <KeyFrameDouble value="1" frame="92"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="0.1" frame="76" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="100" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-1" frame="160" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="210"/>
+                </KeyedProperty>
+            </KeyedObject>
+
+            <!-- Número: o de ontem sobe e some, o de hoje cai grande e quica -->
+            <KeyedObject objectId="0:62">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble value="448" frame="96" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="414" frame="116"/>
+                </KeyedProperty>
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="1" frame="96" interpolationType="linear"/>
+                    <KeyFrameDouble value="0" frame="112"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:60">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0" frame="104" interpolationType="linear"/>
+                    <KeyFrameDouble value="1" frame="110"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="1.6" frame="104" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.9" frame="118" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.05" frame="128" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="138"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="1.6" frame="104" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.9" frame="118" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.05" frame="128" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="138"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:64">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0" frame="124" interpolationType="linear"/>
+                    <KeyFrameDouble value="1" frame="142"/>
+                </KeyedProperty>
+                <KeyedProperty property="y">
+                    <KeyFrameDouble value="510" frame="124" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="500" frame="146"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <!-- Aceso (loop de 4 s): os feixes varrem devagar e o brilho respira -->
+        <LinearAnimation fps="60" duration="240" loopValue="loop" name="Aceso" id="0:31">
+            <KeyedObject objectId="0:170">
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-1" frame="120" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="240"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:160">
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.1" frame="120" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="240"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.1" frame="120" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="240"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <!-- Ambiente (loop de 3 s): as ondas balançam em sentidos opostos, as estrelas piscam -->
+        <LinearAnimation fps="60" duration="180" loopValue="loop" name="Ambiente" id="0:32">
+            <KeyedObject objectId="0:110">
+                <KeyedProperty property="x">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-14" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="180"/>
+                </KeyedProperty>
+                <KeyedProperty property="y">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="3" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="180"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:113">
+                <KeyedProperty property="x">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="12" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="180"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:190"><KeyedProperty property="opacity"><KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="0.25" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="1" frame="180"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:191"><KeyedProperty property="opacity"><KeyFrameDouble value="0.25" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="1" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="0.25" frame="180"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:192"><KeyedProperty property="opacity"><KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="0.25" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="1" frame="180"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:193"><KeyedProperty property="opacity"><KeyFrameDouble value="0.25" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="1" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="0.25" frame="180"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:194"><KeyedProperty property="opacity"><KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="0.25" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="1" frame="180"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:195"><KeyedProperty property="opacity"><KeyFrameDouble value="0.25" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="1" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="0.25" frame="180"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:196"><KeyedProperty property="opacity"><KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="0.25" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="1" frame="180"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:197"><KeyedProperty property="opacity"><KeyFrameDouble value="0.25" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="1" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble><KeyFrameDouble value="0.25" frame="180"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
     </Artboard>
+
+    <!-- Conversores: número em texto, o de ontem (dias - 1) e "dia"/"dias" -->
+    <DataConverterToString decimals="0" round="true" name="Como texto" id="0:50"/>
+    <DataConverterOperationValue operationType="subtract" operationValue="1" name="Menos um" id="0:51"/>
+    <DataConverterGroup name="Ontem como texto" id="0:52">
+        <DataConverterGroupItem converterId="0:51"/>
+        <DataConverterGroupItem converterId="0:50"/>
+    </DataConverterGroup>
+    <DataConverterRangeMapper minInput="1" maxInput="2" minOutput="0" maxOutput="1" clampLower="true" clampUpper="true" name="Plural visivel" id="0:53"/>
+    <DataConverterRangeMapper minInput="1" maxInput="2" minOutput="1" maxOutput="0" clampLower="true" clampUpper="true" name="Singular visivel" id="0:54"/>
+
+    <ViewModel defaultInstanceId="0:43" name="Ofensiva" id="0:40">
+        <ViewModelPropertyNumber name="dias" id="0:41"/>
+        <ViewModelPropertyTrigger name="terminou" id="0:42"/>
+        <ViewModelInstance exports="true" name="Padrao" id="0:43">
+            <ViewModelInstanceNumber propertyValue="1" viewModelPropertyId="0:41"/>
+            <ViewModelInstanceTrigger viewModelPropertyId="0:42"/>
+        </ViewModelInstance>
+    </ViewModel>
+
+    <FontAsset file="Nunito.ttf" name="Nunito" id="0:90"/>
 </Rive>
