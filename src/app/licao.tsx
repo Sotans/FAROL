@@ -13,12 +13,14 @@ import { Chip } from '@/componentes/Chip';
 import { FolhaFeedback } from '@/componentes/FolhaFeedback';
 import { Exercicio, type Situacao } from '@/componentes/Exercicio';
 import type { EstadoOpcao } from '@/componentes/Opcao';
+import { AvatarDoGuia, Personagem } from '@/componentes/Personagem';
+import { carreiraPorId, carreiras } from '@/carreiras/dados';
 import { useProgresso } from '@/estado/progresso';
 import { quebrarEnunciado } from '@/licao/enunciado';
 import { questoesDeDemonstracao } from '@/conteudo/demonstracao';
 import { todosOsModulos } from '@/conteudo/materias';
 import { montarBoasVindas, montarFarol, montarLicao, montarRevisaoRapida } from '@/licao/montar';
-import { alinhamentoDaResposta, ehDeEscolha, ehInterativa, rotuloTipo } from '@/licao/tipos';
+import { alinhamentoDaResposta, ehDeEscolha, ehInterativa, rotuloTipo, type Questao } from '@/licao/tipos';
 import { useLicao } from '@/licao/useLicao';
 import { vencidas } from '@/revisao/agenda';
 import { haptico } from '@/servicos/haptico';
@@ -26,7 +28,7 @@ import { IconeFechar, IconeLanterna } from '@/icones';
 import { alvoMinimo, cor, fonte, limites, raio, tamanho } from '@/tema/tokens';
 
 export default function Licao() {
-  const { modo } = useLocalSearchParams<{ modo?: string }>();
+  const { modo, de } = useLocalSearchParams<{ modo?: string; de?: string }>();
   const boasVindas = modo === 'boas-vindas';
   const revisaoRapida = modo === 'revisao';
   // Laboratório: os tipos novos de questão, sem contar para a trilha, a meta ou a revisão.
@@ -41,17 +43,25 @@ export default function Licao() {
     revisoes,
     modoDeErro,
     celebracaoDeSequencia,
+    carreira,
+    tomDoGuia,
+    cabeloDoGuia,
+    corDoCabeloDoGuia,
   } = useProgresso();
+  // PROVA (descartável): o guia ao lado do enunciado.
+  const c = carreiraPorId(carreira) ?? carreiras[0];
+  const aparencia = { carreira: c, tom: tomDoGuia, cabelo: cabeloDoGuia, corDoCabelo: corDoCabeloDoGuia };
   // Fixados na abertura: `concluidas` muda ao concluir, antes de a tela sair.
   const [farol] = useState(() => !boasVindas && !revisaoRapida && !demonstracao && concluidas === indiceDoFarol);
-  const [questoes] = useState(() => {
+  const [questoes] = useState(() => pularAte(montar(), Number(de ?? 0)));
+  function montar() {
     const agora = new Date();
     if (demonstracao) return questoesDeDemonstracao;
     if (boasVindas) return montarBoasVindas(modulo);
     if (revisaoRapida) return montarRevisaoRapida(todosOsModulos, vencidas(revisoes, agora));
     if (farol) return montarFarol(modulo, agora.getTime());
     return montarLicao(modulo, concluidas, agora.getTime(), vencidas(revisoes, agora));
-  });
+  }
   const licao = useLicao(questoes, modoDeErro, { isolada: demonstracao });
   const { questao: q, fase, selecionada, removidas } = licao;
   const deEscolha = ehDeEscolha(q);
@@ -153,7 +163,19 @@ export default function Licao() {
             </Text>
           </Pressable>
         </View>
-        <Text style={estilos.enunciado}>{quebrarEnunciado(q.enunciado)}</Text>
+        <View style={estilos.linhaDoGuia}>
+          {questaoCheia(q) ? (
+            <AvatarDoGuia {...aparencia} tamanho={52} expressao={expressaoDoGuia(fase)} />
+          ) : (
+            <Personagem {...aparencia} tamanho={84} expressao={expressaoDoGuia(fase)} />
+          )}
+          <View style={[estilos.balao, questaoCheia(q) ? estilos.balaoCheio : null]}>
+            <View style={estilos.rabicho} />
+            <Text style={[estilos.enunciado, questaoCheia(q) ? estilos.enunciadoCheio : null]}>
+              {quebrarEnunciado(q.enunciado)}
+            </Text>
+          </View>
+        </View>
 
         {licao.dicaAberta ? (
           <Animated.View entering={FadeInDown} style={estilos.caixaDica}>
@@ -290,6 +312,31 @@ const estilos = StyleSheet.create({
   corpo: { flexGrow: 1, paddingHorizontal: 16, paddingTop: 16, paddingBottom: 24, gap: 22 },
   areaDeResposta: { flexGrow: 1, justifyContent: 'center', paddingVertical: 8 },
   respostaNoTopo: { justifyContent: 'flex-start' },
+  linhaDoGuia: { flexDirection: 'row', alignItems: 'flex-start', gap: 10 },
+  balao: {
+    flex: 1,
+    backgroundColor: cor.superficie,
+    borderColor: cor.linhaForte,
+    borderWidth: 2,
+    borderRadius: raio.lg,
+    paddingHorizontal: 14,
+    paddingVertical: 12,
+    marginTop: 8,
+  },
+  balaoCheio: { marginTop: 0, paddingVertical: 10 },
+  rabicho: {
+    position: 'absolute',
+    left: -9,
+    top: 18,
+    width: 14,
+    height: 14,
+    backgroundColor: cor.superficie,
+    borderLeftWidth: 2,
+    borderBottomWidth: 2,
+    borderColor: cor.linhaForte,
+    transform: [{ rotate: '45deg' }],
+  },
+  enunciadoCheio: { fontSize: tamanho.md, lineHeight: 24 },
   enunciado: { fontFamily: fonte.textoSemi, fontSize: tamanho.lg + 1, lineHeight: 31, color: cor.texto },
   caixaDica: {
     flexDirection: 'row',
@@ -322,3 +369,22 @@ const estilos = StyleSheet.create({
     paddingTop: 8,
   },
 });
+
+// ---------- PROVA (descartável) ----------
+
+function pularAte<T>(lista: T[], de: number): T[] {
+  return de > 0 && de < lista.length ? lista.slice(de) : lista;
+}
+
+/** Cheia: arrastar, montar, régua e as de escolha com quadro (caso, lei, passos). */
+function questaoCheia(q: Questao): boolean {
+  if (!ehDeEscolha(q)) return true;
+  const comQuadro = q as { contexto?: unknown; texto?: unknown; passos?: unknown };
+  return Boolean(comQuadro.contexto || comQuadro.texto || comQuadro.passos);
+}
+
+function expressaoDoGuia(fase: string) {
+  if (fase === 'acerto') return 'comemorando' as const;
+  if (fase === 'erro') return 'incentivando' as const;
+  return 'feliz' as const;
+}
