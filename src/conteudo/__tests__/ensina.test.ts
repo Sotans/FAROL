@@ -1,4 +1,4 @@
-import { ensina, oQueEnsina } from '../testes/ensina';
+import { ensina, oQueEnsina, todoTexto } from '../testes/ensina';
 
 const JUIZ_REVOGA = /(judiciário|juiz)[^.]*revog/i;
 const base = { nivel: 2, explicacao: 'Explicação.', dica: 'Dica.' };
@@ -90,5 +90,21 @@ describe('ensina', () => {
       correta: 0,
     };
     expect(ensina(q, JUIZ_REVOGA)).toBe(false);
+  });
+});
+
+describe('todoTexto', () => {
+  it('lê os itens de classificar e os pares de ligar', () => {
+    const q = {
+      ...base,
+      tipo: 'classificar',
+      enunciado: 'Arraste.',
+      colunas: ['Prévio', 'Posterior'],
+      itens: [{ texto: 'Estável após 24 meses', coluna: 0 }],
+      pares: [['Servidor', 'dois anos']],
+    };
+    expect(todoTexto(q)).toEqual(
+      expect.arrayContaining(['Arraste.', 'Prévio', 'Estável após 24 meses', 'Servidor', 'dois anos']),
+    );
   });
 });

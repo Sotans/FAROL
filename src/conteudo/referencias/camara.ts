@@ -93,8 +93,9 @@ export function dispositivosDaPagina(html: string): Record<string, string> {
     } else if ((m = linha.match(INCISO))) {
       inciso = [artigo, paragrafo, m[1]].filter(Boolean).join('.');
       guardar(inciso, m[2]);
-    } else if ((m = linha.match(ALINEA)) && (inciso || paragrafo)) {
-      guardar(`${inciso || `${artigo}.${paragrafo}`}.${m[1]}`, m[2]);
+    } else if ((m = linha.match(ALINEA))) {
+      if (inciso || paragrafo) guardar(`${inciso || `${artigo}.${paragrafo}`}.${m[1]}`, m[2]);
+      else console.warn(`atenção: alínea ${m[1]}) do ${artigo} sem inciso nem parágrafo acima; ficou de fora`);
     }
   }
   return saida;
