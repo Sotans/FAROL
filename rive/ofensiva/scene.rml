@@ -1,0 +1,272 @@
+<Rive version="1" kind="fragment">
+    <!-- O farol que acende a ofensiva. Desenhado à mão (caminho B3 do desenho
+         docs/superpowers/specs/2026-12-11-farol-ofensiva-design.md). O primeiro declarado fica na frente.
+         Coordenadas do farol relativas ao nó "Farol" (x=180); a lâmpada fica em (0, 113). -->
+    <Artboard defaultStateMachineId="0:7" styleId="0:5" width="360" height="520" name="Ofensiva" id="0:2">
+        <LayoutComponentStyle name="Artboard Style" id="0:5"/>
+
+        <StateMachine name="Maquina" id="0:7">
+            <StateMachineLayer name="Sequencia" id="0:8">
+                <AnyState x="200" y="-120"/>
+                <ExitState x="400" y="-120"/>
+                <EntryState x="0" y="0">
+                    <StateTransition stateToId="0:12"/>
+                </EntryState>
+                <AnimationState x="160" y="0" animationId="0:30" id="0:12"/>
+            </StateMachineLayer>
+        </StateMachine>
+
+        <Node x="180" y="0" name="Farol" id="0:100">
+            <!-- Efeitos da luz, na frente de tudo -->
+            <Node x="0" y="113" opacity="0" name="Faiscas" id="0:300">
+                <Shape name="Faisca 1" id="0:301"><Ellipse width="7" height="7" name="P"/><Fill name="F"><SolidColor colorValue="FFFFE2A3" name="C"/></Fill></Shape>
+                <Shape name="Faisca 2" id="0:302"><Ellipse width="5" height="5" name="P"/><Fill name="F"><SolidColor colorValue="FFFFC857" name="C"/></Fill></Shape>
+                <Shape name="Faisca 3" id="0:303"><Ellipse width="6" height="6" name="P"/><Fill name="F"><SolidColor colorValue="FFFFE2A3" name="C"/></Fill></Shape>
+                <Shape name="Faisca 4" id="0:304"><Ellipse width="5" height="5" name="P"/><Fill name="F"><SolidColor colorValue="FFFFC857" name="C"/></Fill></Shape>
+                <Shape name="Faisca 5" id="0:305"><Ellipse width="7" height="7" name="P"/><Fill name="F"><SolidColor colorValue="FFFFE2A3" name="C"/></Fill></Shape>
+                <Shape name="Faisca 6" id="0:306"><Ellipse width="5" height="5" name="P"/><Fill name="F"><SolidColor colorValue="FFFFC857" name="C"/></Fill></Shape>
+            </Node>
+            <Shape x="0" y="113" opacity="0" name="Onda de choque" id="0:310">
+                <Ellipse width="80" height="80" name="P"/>
+                <Stroke thickness="4" name="S"><SolidColor colorValue="FFFFC857" name="C"/></Stroke>
+            </Shape>
+
+            <!-- Mar e rocha -->
+            <Node x="0" y="0" name="Ondas frente" id="0:110">
+                <Shape name="Mar frente" id="0:111">
+                    <PointsPath isClosed="true" name="P">
+                        <StraightVertex x="215" y="410"/>
+                        <StraightVertex x="-215" y="410"/>
+                        <CubicMirroredVertex x="-215" y="364" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="-180" y="372" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="-145" y="364" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="-110" y="372" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="-75" y="364" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="-40" y="372" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="-5" y="364" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="30" y="372" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="65" y="364" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="100" y="372" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="135" y="364" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="170" y="372" rotation="0" distance="12"/>
+                        <CubicMirroredVertex x="215" y="364" rotation="0" distance="12"/>
+                    </PointsPath>
+                    <Fill name="F">
+                        <LinearGradient startX="0" startY="364" endX="0" endY="410" name="G">
+                            <GradientStop colorValue="FF2A4384" position="0"/>
+                            <GradientStop colorValue="FF0F1B2D" position="1"/>
+                        </LinearGradient>
+                    </Fill>
+                </Shape>
+            </Node>
+            <Shape x="0" y="348" name="Rocha" id="0:112">
+                <Ellipse width="180" height="28" name="P"/>
+                <Fill name="F"><SolidColor colorValue="FF1E2A4F" name="C"/></Fill>
+            </Shape>
+            <Node x="0" y="0" name="Ondas fundo" id="0:113">
+                <Shape name="Mar fundo" id="0:114">
+                    <PointsPath isClosed="true" name="P">
+                        <StraightVertex x="215" y="410"/>
+                        <StraightVertex x="-215" y="410"/>
+                        <CubicMirroredVertex x="-215" y="350" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="-185" y="344" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="-155" y="350" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="-125" y="344" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="-95" y="350" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="-65" y="344" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="-35" y="350" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="-5" y="344" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="25" y="350" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="55" y="344" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="85" y="350" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="115" y="344" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="145" y="350" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="175" y="344" rotation="0" distance="10"/>
+                        <CubicMirroredVertex x="215" y="350" rotation="0" distance="10"/>
+                    </PointsPath>
+                    <Fill name="F"><SolidColor colorValue="FF1B2C5A" name="C"/></Fill>
+                </Shape>
+            </Node>
+
+            <!-- Torre -->
+            <Node x="0" y="0" name="Torre" id="0:120">
+                <Shape x="0" y="324" name="Porta" id="0:122">
+                    <Rectangle width="18" height="26" linkCornerRadius="false" cornerRadiusTL="9" cornerRadiusTR="9" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF1B2440" name="C" id="0:123"/></Fill>
+                </Shape>
+                <Shape x="0" y="246" name="Janela baixo" id="0:124">
+                    <Rectangle width="12" height="18" linkCornerRadius="false" cornerRadiusTL="6" cornerRadiusTR="6" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF1B2440" name="C" id="0:125"/></Fill>
+                </Shape>
+                <Shape x="0" y="188" name="Janela cima" id="0:126">
+                    <Rectangle width="12" height="18" linkCornerRadius="false" cornerRadiusTL="6" cornerRadiusTR="6" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF1B2440" name="C" id="0:127"/></Fill>
+                </Shape>
+                <Shape name="Sombra" id="0:128">
+                    <Rectangle x="40" y="250" width="40" height="200" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="33000000" name="C"/></Fill>
+                    <ClippingShape sourceId="0:131" name="Recorte"/>
+                </Shape>
+                <Shape name="Listras" id="0:129">
+                    <Rectangle x="0" y="214" width="130" height="26" name="P"/>
+                    <Rectangle x="0" y="274" width="130" height="28" name="P2"/>
+                    <Fill name="F"><SolidColor colorValue="FF2D4FC4" name="C" id="0:130"/></Fill>
+                    <ClippingShape sourceId="0:131" name="Recorte"/>
+                </Shape>
+                <Shape name="Corpo" id="0:131">
+                    <PointsPath isClosed="true" name="P">
+                        <StraightVertex x="-34" y="158"/>
+                        <StraightVertex x="34" y="158"/>
+                        <StraightVertex x="54" y="340"/>
+                        <StraightVertex x="-54" y="340"/>
+                    </PointsPath>
+                    <Fill name="F"><SolidColor colorValue="FF9AA8C2" name="C" id="0:132"/></Fill>
+                </Shape>
+            </Node>
+
+            <!-- Varanda -->
+            <Node x="0" y="0" name="Varanda" id="0:133">
+                <Shape name="Grade" id="0:134">
+                    <Rectangle x="0" y="132" width="98" height="3" name="Trilho"/>
+                    <Rectangle x="-46" y="141" width="3" height="18" name="Poste 1"/>
+                    <Rectangle x="-31" y="141" width="3" height="18" name="Poste 2"/>
+                    <Rectangle x="-15" y="141" width="3" height="18" name="Poste 3"/>
+                    <Rectangle x="0" y="141" width="3" height="18" name="Poste 4"/>
+                    <Rectangle x="15" y="141" width="3" height="18" name="Poste 5"/>
+                    <Rectangle x="31" y="141" width="3" height="18" name="Poste 6"/>
+                    <Rectangle x="46" y="141" width="3" height="18" name="Poste 7"/>
+                    <Fill name="F"><SolidColor colorValue="FF6E7FA8" name="C"/></Fill>
+                </Shape>
+                <Shape x="0" y="155" name="Piso" id="0:135">
+                    <Rectangle width="110" height="10" cornerRadiusTL="3" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF2D4FC4" name="C"/></Fill>
+                </Shape>
+            </Node>
+
+            <!-- Lanterna -->
+            <Node x="0" y="0" name="Lanterna" id="0:140">
+                <Shape name="Grades da lanterna" id="0:141">
+                    <Rectangle x="-23" y="112" width="3" height="40" name="P1"/>
+                    <Rectangle x="-9" y="112" width="3" height="40" name="P2"/>
+                    <Rectangle x="9" y="112" width="3" height="40" name="P3"/>
+                    <Rectangle x="23" y="112" width="3" height="40" name="P4"/>
+                    <Fill name="F"><SolidColor colorValue="FF2D4FC4" name="C"/></Fill>
+                </Shape>
+                <Shape x="0" y="113" opacity="0" name="Brilho da lampada" id="0:142">
+                    <Ellipse width="44" height="44" name="P"/>
+                    <Fill name="F">
+                        <RadialGradient startX="0" startY="0" endX="22" endY="0" name="G">
+                            <GradientStop colorValue="FFFFF3D1" position="0"/>
+                            <GradientStop colorValue="00FFC857" position="1"/>
+                        </RadialGradient>
+                    </Fill>
+                </Shape>
+                <Shape x="0" y="114" name="Lampada" id="0:143">
+                    <Ellipse width="16" height="22" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF4A5675" name="C" id="0:144"/></Fill>
+                </Shape>
+                <Shape x="0" y="135" name="Base da lanterna" id="0:145">
+                    <Rectangle width="58" height="6" cornerRadiusTL="2" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF24439E" name="C"/></Fill>
+                </Shape>
+                <Shape x="0" y="112" name="Vidro" id="0:146">
+                    <Rectangle width="48" height="40" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF1B2440" name="C" id="0:147"/></Fill>
+                </Shape>
+            </Node>
+
+            <!-- Cúpula: o nó fica na base dela, para encolher e quicar a partir daí -->
+            <Node x="0" y="94" name="Cupula" id="0:150">
+                <Shape x="0" y="-40" name="Esfera" id="0:151">
+                    <Ellipse width="12" height="12" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF2D4FC4" name="C"/></Fill>
+                </Shape>
+                <Shape x="0" y="-33" name="Haste" id="0:152">
+                    <Rectangle width="3" height="8" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF24439E" name="C"/></Fill>
+                </Shape>
+                <Shape x="0" y="2" name="Aba" id="0:153">
+                    <Rectangle width="84" height="7" cornerRadiusTL="3" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF24439E" name="C"/></Fill>
+                </Shape>
+                <Shape x="-12" y="-17" name="Reflexo" id="0:154">
+                    <Ellipse width="10" height="16" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="886F8DF0" name="C"/></Fill>
+                    <ClippingShape sourceId="0:156" name="Recorte"/>
+                </Shape>
+                <Shape name="Domo" id="0:155">
+                    <Ellipse width="76" height="60" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF2F55D4" name="C"/></Fill>
+                    <ClippingShape sourceId="0:156" name="Recorte"/>
+                </Shape>
+                <Shape name="Metade de cima" id="0:156">
+                    <Rectangle x="0" y="-20" width="90" height="40" name="P"/>
+                </Shape>
+            </Node>
+
+            <!-- Brilho em volta da lanterna, atrás do farol -->
+            <Shape x="0" y="113" opacity="0" name="Brilho" id="0:160">
+                <Ellipse width="230" height="230" name="P"/>
+                <Fill name="F">
+                    <RadialGradient startX="0" startY="0" endX="115" endY="0" name="G">
+                        <GradientStop colorValue="88FFC857" position="0"/>
+                        <GradientStop colorValue="00FFC857" position="1"/>
+                    </RadialGradient>
+                </Fill>
+            </Shape>
+
+            <!-- Feixes: o forte vira para o outro lado ao inverter a escala X do nó -->
+            <Node x="0" y="113" opacity="0" name="Feixes" id="0:170">
+                <Shape name="Feixe forte" id="0:171">
+                    <PointsPath isClosed="true" name="P">
+                        <StraightVertex x="10" y="-7"/>
+                        <StraightVertex x="250" y="-52"/>
+                        <StraightVertex x="250" y="52"/>
+                        <StraightVertex x="10" y="7"/>
+                    </PointsPath>
+                    <Fill name="F">
+                        <LinearGradient startX="10" startY="0" endX="250" endY="0" name="G">
+                            <GradientStop colorValue="CCFFC857" position="0"/>
+                            <GradientStop colorValue="00FFC857" position="1"/>
+                        </LinearGradient>
+                    </Fill>
+                </Shape>
+                <Shape name="Feixe fraco" id="0:172">
+                    <PointsPath isClosed="true" isClockwise="false" name="P">
+                        <StraightVertex x="-10" y="-7"/>
+                        <StraightVertex x="-250" y="-52"/>
+                        <StraightVertex x="-250" y="52"/>
+                        <StraightVertex x="-10" y="7"/>
+                    </PointsPath>
+                    <Fill name="F">
+                        <LinearGradient startX="-10" startY="0" endX="-250" endY="0" name="G">
+                            <GradientStop colorValue="66FFC857" position="0"/>
+                            <GradientStop colorValue="00FFC857" position="1"/>
+                        </LinearGradient>
+                    </Fill>
+                </Shape>
+            </Node>
+
+            <!-- Céu: lua e estrelas -->
+            <Shape x="-118" y="70" name="Lua" id="0:180">
+                <Ellipse width="28" height="28" name="Disco"/>
+                <Ellipse x="8" y="-5" width="28" height="28" name="Mordida"/>
+                <Fill fillRule="evenOdd" name="F"><SolidColor colorValue="FF8792B0" name="C"/></Fill>
+                <ClippingShape sourceId="0:181" name="Recorte"/>
+            </Shape>
+            <Shape x="-118" y="70" name="Disco da lua" id="0:181">
+                <Ellipse width="28" height="28" name="P"/>
+            </Shape>
+            <Shape x="-140" y="22" name="Estrela 1" id="0:190"><Star width="10" height="10" points="4" innerRadius="0.35" name="P"/><Fill name="F"><SolidColor colorValue="FFC7D0E6" name="C"/></Fill></Shape>
+            <Shape x="-60" y="44" name="Estrela 2" id="0:191"><Star width="7" height="7" points="4" innerRadius="0.35" name="P"/><Fill name="F"><SolidColor colorValue="FFC7D0E6" name="C"/></Fill></Shape>
+            <Shape x="70" y="30" name="Estrela 3" id="0:192"><Star width="9" height="9" points="4" innerRadius="0.35" name="P"/><Fill name="F"><SolidColor colorValue="FFC7D0E6" name="C"/></Fill></Shape>
+            <Shape x="140" y="84" name="Estrela 4" id="0:193"><Star width="11" height="11" points="4" innerRadius="0.35" name="P"/><Fill name="F"><SolidColor colorValue="FFC7D0E6" name="C"/></Fill></Shape>
+            <Shape x="118" y="190" name="Estrela 5" id="0:194"><Star width="7" height="7" points="4" innerRadius="0.35" name="P"/><Fill name="F"><SolidColor colorValue="FFC7D0E6" name="C"/></Fill></Shape>
+            <Shape x="-132" y="168" name="Estrela 6" id="0:195"><Star width="8" height="8" points="4" innerRadius="0.35" name="P"/><Fill name="F"><SolidColor colorValue="FFC7D0E6" name="C"/></Fill></Shape>
+            <Shape x="-150" y="250" name="Estrela 7" id="0:196"><Star width="6" height="6" points="4" innerRadius="0.35" name="P"/><Fill name="F"><SolidColor colorValue="FFC7D0E6" name="C"/></Fill></Shape>
+            <Shape x="150" y="262" name="Estrela 8" id="0:197"><Star width="6" height="6" points="4" innerRadius="0.35" name="P"/><Fill name="F"><SolidColor colorValue="FFC7D0E6" name="C"/></Fill></Shape>
+        </Node>
+
+        <LinearAnimation duration="60" name="Acender" id="0:30"/>
+    </Artboard>
+</Rive>
