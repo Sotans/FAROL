@@ -3,7 +3,7 @@ import path from 'path';
 
 import { conferirQuestao, type Referencias } from '../conferencia';
 import { carregarRascunho } from '../rascunho';
-import { ensina } from '../testes/ensina';
+import { ensina, todoTexto } from '../testes/ensina';
 import constituicao from '../referencias/constituicao.json';
 import lei14133 from '../referencias/lei-14133.json';
 import lei5172 from '../referencias/lei-5172.json';
@@ -37,13 +37,6 @@ const todas = (r: Rascunho): [string, Questao][] => [
   ...r.partes.flatMap((p, i) => p.questoes.map((q, j): [string, Questao] => [`${r.id} p${i + 1}-${j + 1}`, q])),
   ...r.farol.map((q, j): [string, Questao] => [`${r.id} farol-${j + 1}`, q]),
 ];
-
-/** Junta todo o texto que a pessoa lê numa questão. */
-function textos(q: Questao): string[] {
-  return Object.values(q).flatMap((v) =>
-    typeof v === 'string' ? [v] : Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : [],
-  );
-}
 
 describe('rascunhos de Direito Administrativo', () => {
   it('existe o rascunho da Lei 8.112', () => {
@@ -117,7 +110,7 @@ describe('rascunhos de Direito Administrativo', () => {
 
   it.each(arquivos)('%s: nenhuma questão liga a estabilidade a 24 meses ou a dois anos', (arquivo) => {
     const erradas = todas(ler(arquivo)).flatMap(([onde, q]) =>
-      textos(q)
+      todoTexto(q)
         .filter((t) => /estáve|estabilidade/i.test(t) && /24|vinte e quatro|dois anos|2 \(dois\)/i.test(t))
         .map((t) => `${onde}: ${t}`),
     );
@@ -126,7 +119,7 @@ describe('rascunhos de Direito Administrativo', () => {
 
   it.each(arquivos)('%s: nenhuma questão cobra o valor da dispensa, que um decreto atualiza todo ano', (arquivo) => {
     const comValor = todas(ler(arquivo)).flatMap(([onde, q]) =>
-      textos(q)
+      todoTexto(q)
         .filter((t) => /100\.000|50\.000|cem mil|cinquenta mil/i.test(t))
         .map((t) => `${onde}: ${t}`),
     );

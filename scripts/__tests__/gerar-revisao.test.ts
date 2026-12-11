@@ -1,5 +1,5 @@
 import { execFileSync } from 'child_process';
-import { mkdtempSync, readFileSync, writeFileSync } from 'fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'fs';
 import { tmpdir } from 'os';
 import { join } from 'path';
 
@@ -45,19 +45,33 @@ const modulo = {
           correcoes: ['anula as contas', 'aprecia as contas'],
           correcao: 1,
         },
+        {
+          ...base,
+          tipo: 'multipla',
+          enunciado: 'Qual é o [artigo] certo?',
+          opcoes: ['art. 5º | caput', 'art. *37*'],
+          correta: 1,
+        },
       ],
     },
   ],
   farol: [],
 };
 
+const pasta = mkdtempSync(join(tmpdir(), 'revisao-'));
+
+afterAll(() => {
+  // roda depois da limpeza do describe: a pasta temporária não pode sobrar
+  expect(existsSync(pasta)).toBe(false);
+});
+
 describe('gerar-revisao.js', () => {
-  const pasta = mkdtempSync(join(tmpdir(), 'revisao-'));
   const entrada = join(pasta, 'm.json');
   const saida = join(pasta, 'm.md');
   writeFileSync(entrada, JSON.stringify(modulo));
   execFileSync('node', [join(__dirname, '..', 'gerar-revisao.js'), entrada, saida]);
   const md = readFileSync(saida, 'utf8');
+  afterAll(() => rmSync(pasta, { recursive: true, force: true }));
 
   it('mostra o texto da lacuna e a palavra certa', () => {
     expect(md).toContain('a lei não ___ da apreciação');
@@ -76,5 +90,11 @@ describe('gerar-revisao.js', () => {
   it('mostra o trecho errado e a correção certa', () => {
     expect(md).toContain('**[julga as contas]**');
     expect(md).toContain('- Correção: **aprecia as contas**');
+  });
+
+  it('escapa os símbolos do markdown no conteúdo', () => {
+    expect(md).toContain('Qual é o \\[artigo\\] certo?');
+    expect(md).toContain('- art. 5º \\| caput');
+    expect(md).toContain('- **art. \\*37\\*** ✓');
   });
 });

@@ -38,6 +38,14 @@ export function oQueEnsina(q: Questao): string[] {
   return saida;
 }
 
+/** Todo o texto que a pessoa lê numa questão, inclusive alternativas erradas, itens de classificar e pares. */
+export function todoTexto(v: unknown): string[] {
+  if (typeof v === 'string') return [v];
+  if (Array.isArray(v)) return v.flatMap(todoTexto);
+  if (v && typeof v === 'object') return Object.values(v).flatMap(todoTexto);
+  return [];
+}
+
 const NEGACAO = /\b(não|nunca|nem)\b/i;
 
 /**

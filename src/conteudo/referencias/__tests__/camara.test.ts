@@ -59,6 +59,26 @@ describe('dispositivosDaPagina', () => {
     expect(textoSemNotas(e['art5.p2.b'])).toBe('segunda hipótese.');
   });
 
+  it('avisa quando acha alínea sem inciso nem parágrafo acima', () => {
+    const aviso = jest.spyOn(console, 'warn').mockImplementation(() => {});
+    try {
+      dispositivosDaPagina([p('Art. 9º São hipóteses:'), p('a) primeira hipótese;')].join(''));
+      expect(aviso).toHaveBeenCalledWith(expect.stringContaining('art9'));
+    } finally {
+      aviso.mockRestore();
+    }
+  });
+
+  it('não avisa quando a alínea tem inciso acima', () => {
+    const aviso = jest.spyOn(console, 'warn').mockImplementation(() => {});
+    try {
+      dispositivosDaPagina([p('Art. 9º São hipóteses:'), p('I - casos:'), p('a) primeira hipótese;')].join(''));
+      expect(aviso).not.toHaveBeenCalled();
+    } finally {
+      aviso.mockRestore();
+    }
+  });
+
   it('artigo e parágrafo com letra viram chaves próprias', () => {
     expect(textoSemNotas(d['art17B.caput'])).toBe('O Ministério Público poderá celebrar acordo:');
     expect(textoSemNotas(d['art17B.p3'])).toBe('Para fins de apuração do valor do dano.');
