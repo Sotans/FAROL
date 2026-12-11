@@ -10,9 +10,10 @@ import Animated, {
 } from 'react-native-reanimated';
 
 import { IconeFechar } from '@/icones';
-import { curva, toque } from '@/tema/movimento';
+import { escurecer } from '@/tema/degrau';
 import { alvoMinimo, cor, fonte, raio, tamanho } from '@/tema/tokens';
 import { IconeVistoDesenhado } from './animados/IconesAnimados';
+import { Degrau, useDegrau } from './Degrau';
 
 export type EstadoOpcao = 'normal' | 'selecionada' | 'correta' | 'errada' | 'removida';
 
@@ -37,12 +38,7 @@ export function Opcao({ texto, estado, onPress, desabilitado = false }: Props) {
   const reduzir = useReducedMotion();
   const deslocamento = useSharedValue(0);
   const escala = useSharedValue(1);
-  const apertada = useSharedValue(1);
-
-  function encostar(alvo: number) {
-    if (reduzir) return;
-    apertada.set(withTiming(alvo, { duration: toque.ms, easing: curva.saida }));
-  }
+  const { y, afundar, soltar } = useDegrau();
 
   useEffect(() => {
     if (reduzir) return;
@@ -59,35 +55,34 @@ export function Opcao({ texto, estado, onPress, desabilitado = false }: Props) {
   }, [estado, reduzir, deslocamento, escala]);
 
   const animado = useAnimatedStyle(() => ({
-    transform: [{ translateX: deslocamento.value }, { scale: escala.value * apertada.value }],
+    transform: [{ translateX: deslocamento.value }, { scale: escala.value }],
   }));
 
   return (
-    <Animated.View style={animado}>
+    // Removida: o conjunto inteiro fica apagado (a face translúcida mostraria o degrau por trás).
+    <Animated.View style={[animado, { opacity: estado === 'removida' ? 0.45 : 1 }]}>
       <Pressable
         accessibilityRole="button"
         accessibilityState={{ disabled: desabilitado, selected: estado === 'selecionada' }}
         disabled={desabilitado}
         onPress={onPress}
-        onPressIn={() => encostar(toque.escala)}
-        onPressOut={() => encostar(1)}
-        style={[
-          estilos.base,
-          {
-            backgroundColor: v.fundo,
-            borderColor: v.borda,
-            opacity: estado === 'removida' ? 0.45 : 1,
-          },
-        ]}>
-        <View style={estilos.linha}>
-          {/* Removida: além de apagada, riscada e com ✕, para a mensagem não depender só da cor. */}
-          <Text style={[estilos.texto, { color: v.texto }, estado === 'removida' ? estilos.riscado : null]}>
-            {texto}
-          </Text>
-          {estado === 'correta' ? <IconeVistoDesenhado tamanho={18} cor={cor.acerto} /> : null}
-          {estado === 'errada' ? <IconeFechar tamanho={18} cor={cor.atencao} /> : null}
-          {estado === 'removida' ? <IconeFechar tamanho={16} cor={cor.textoSuave} /> : null}
-        </View>
+        onPressIn={afundar}
+        onPressOut={soltar}>
+        <Degrau
+          corDoDegrau={escurecer(v.borda, 0.35)}
+          raio={raio.md + 2}
+          y={y}
+          style={[estilos.base, { backgroundColor: v.fundo, borderColor: v.borda }]}>
+          <View style={estilos.linha}>
+            {/* Removida: além de apagada, riscada e com ✕, para a mensagem não depender só da cor. */}
+            <Text style={[estilos.texto, { color: v.texto }, estado === 'removida' ? estilos.riscado : null]}>
+              {texto}
+            </Text>
+            {estado === 'correta' ? <IconeVistoDesenhado tamanho={18} cor={cor.acerto} /> : null}
+            {estado === 'errada' ? <IconeFechar tamanho={18} cor={cor.atencao} /> : null}
+            {estado === 'removida' ? <IconeFechar tamanho={16} cor={cor.textoSuave} /> : null}
+          </View>
+        </Degrau>
       </Pressable>
     </Animated.View>
   );
@@ -99,7 +94,6 @@ const estilos = StyleSheet.create({
     minHeight: alvoMinimo + 14,
     borderRadius: raio.md + 2,
     borderWidth: 2,
-    borderBottomWidth: 4,
     paddingHorizontal: 14,
     paddingVertical: 16,
     justifyContent: 'center',
