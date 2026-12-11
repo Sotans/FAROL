@@ -5,11 +5,14 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Botao } from '@/componentes/Botao';
 import { IlustracaoDoFarol } from '@/componentes/Ilustracoes';
+import { Personagem } from '@/componentes/Personagem';
+import { carreiras } from '@/carreiras/dados';
 import { AnimacaoRive } from '@/componentes/rive/AnimacaoRive';
 import { IconeFechar } from '@/icones';
 import { cor, fonte, raio, tamanho } from '@/tema/tokens';
 
 /* eslint-disable @typescript-eslint/no-require-imports */
+const GUIA = require('../../assets/rive/guia.riv') as number;
 const OFENSIVA = require('../../assets/rive/ofensiva.riv') as number;
 const TESTE = require('../../assets/rive/teste.riv') as number;
 /** Um arquivo que não é `.riv`: mostra a reserva no lugar da animação. */
@@ -21,6 +24,8 @@ const INVALIDO = require('../../assets/favicon.png') as number;
  * aparelho e na web, com os dados do app, antes de ir para a tela de verdade.
  */
 export default function Animacoes() {
+  const [reacao, setReacao] = useState<0 | 1 | 2>(0);
+  const [rodadaDoGuia, setRodadaDoGuia] = useState(0);
   const [diasDeOfensiva, setDiasDeOfensiva] = useState(383);
   const [acendeu, setAcendeu] = useState(0);
   const [rodadaDaOfensiva, setRodadaDaOfensiva] = useState(0);
@@ -41,6 +46,55 @@ export default function Animacoes() {
         <Text style={estilos.titulo}>Animações Rive</Text>
       </View>
       <ScrollView contentContainerStyle={estilos.corpo}>
+        <Secao titulo="Guia na faixa do resultado (prova)" detalhe="Toque em Acertou ou Errou">
+          <View style={estilos.cenaDoGuia}>
+            {reacao ? (
+              <AnimacaoRive
+                key={rodadaDoGuia}
+                arquivo={GUIA}
+                numeros={{ reacao }}
+                rotulo={reacao === 1 ? 'Seu guia comemora com você' : 'Seu guia incentiva você'}
+                reserva={
+                  <Personagem
+                    carreira={carreiras[0]}
+                    expressao={reacao === 1 ? 'comemorando' : 'incentivando'}
+                    tamanho={110}
+                  />
+                }
+                style={estilos.guia}
+              />
+            ) : (
+              <View style={estilos.guia} />
+            )}
+            <View style={[estilos.faixa, reacao === 2 ? estilos.faixaErro : estilos.faixaAcerto]}>
+              <Text style={[estilos.faixaTexto, { color: reacao === 2 ? cor.atencao : cor.acerto }]}>
+                {reacao === 2
+                  ? 'Quase. Vamos olhar com calma.'
+                  : reacao === 1
+                    ? 'Isso! Muito bem.'
+                    : 'Escolha um resultado'}
+              </Text>
+            </View>
+          </View>
+          <View style={estilos.botoes}>
+            <Botao
+              rotulo="Acertou"
+              variante="secundario"
+              onPress={() => {
+                setReacao(1);
+                setRodadaDoGuia((r) => r + 1);
+              }}
+            />
+            <Botao
+              rotulo="Errou"
+              variante="secundario"
+              onPress={() => {
+                setReacao(2);
+                setRodadaDoGuia((r) => r + 1);
+              }}
+            />
+          </View>
+        </Secao>
         <Secao titulo="Acender a ofensiva" detalhe={`Terminou ${acendeu} ${acendeu === 1 ? 'vez' : 'vezes'}`}>
           <AnimacaoRive
             key={rodadaDaOfensiva}
@@ -126,6 +180,13 @@ const estilos = StyleSheet.create({
   secaoTitulo: { fontFamily: fonte.textoSemi, fontSize: tamanho.sm, color: cor.textoSuave },
   detalhe: { fontFamily: fonte.texto, fontSize: tamanho.xs, color: cor.textoSuave },
   palco: { width: '100%', aspectRatio: 1, backgroundColor: cor.superficie, borderRadius: raio.md, overflow: 'hidden' },
+  cenaDoGuia: { backgroundColor: cor.fundo, borderRadius: raio.md, overflow: 'hidden', paddingTop: 16 },
+  /** Mesma proporção da prancheta do guia (240 × 220), encostado na faixa. */
+  guia: { width: 200, aspectRatio: 240 / 220, marginLeft: 8, alignItems: 'center', justifyContent: 'flex-end' },
+  faixa: { paddingHorizontal: 16, paddingVertical: 20, borderTopWidth: 2 },
+  faixaAcerto: { backgroundColor: cor.acertoFundo, borderTopColor: cor.acerto },
+  faixaErro: { backgroundColor: cor.atencaoFundo, borderTopColor: cor.atencao },
+  faixaTexto: { fontFamily: fonte.titulo, fontSize: tamanho.md },
   /** Mesma proporção da prancheta do `.riv` (360 × 520). */
   palcoDoFarol: { aspectRatio: 360 / 520, backgroundColor: cor.fundo },
   botoes: { gap: 10 },

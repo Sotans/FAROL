@@ -1,0 +1,631 @@
+<Rive version="1" kind="fragment">
+    <!-- O guia (Administrativo), observador na faixa do resultado. Espia da borda de baixo:
+         comemora junto no acerto (reacao = 1) e incentiva no erro (reacao = 2).
+         Personalidade: animado e acolhedor. Mesmo traço do farol da ofensiva.
+         O primeiro declarado fica na frente. "Guia" tem a origem no meio da borda de baixo. -->
+    <Artboard defaultStateMachineId="0:7" viewModelId="0:40" styleId="0:5" width="240" height="220" name="Guia" id="0:2">
+        <LayoutComponentStyle name="Artboard Style" id="0:5"/>
+
+        <StateMachine name="Maquina" id="0:7">
+            <!-- Reação: escondido até o app dizer o resultado; depois reage e fica em loop -->
+            <StateMachineLayer name="Reacao" id="0:8">
+                <AnyState x="200" y="-120"/>
+                <ExitState x="400" y="-120"/>
+                <EntryState x="0" y="0">
+                    <StateTransition stateToId="0:10"/>
+                </EntryState>
+                <AnimationState x="160" y="0" animationId="0:30" id="0:10">
+                    <StateTransition stateToId="0:11">
+                        <TransitionViewModelCondition opValue="equal">
+                            <TransitionPropertyViewModelComparator>
+                                <BindablePropertyNumber>
+                                    <DataBindContext sourcePathIds="0:40-0:41" propertyKey="636"/>
+                                </BindablePropertyNumber>
+                            </TransitionPropertyViewModelComparator>
+                            <TransitionValueNumberComparator value="1"/>
+                        </TransitionViewModelCondition>
+                    </StateTransition>
+                    <StateTransition stateToId="0:13">
+                        <TransitionViewModelCondition opValue="equal">
+                            <TransitionPropertyViewModelComparator>
+                                <BindablePropertyNumber>
+                                    <DataBindContext sourcePathIds="0:40-0:41" propertyKey="636"/>
+                                </BindablePropertyNumber>
+                            </TransitionPropertyViewModelComparator>
+                            <TransitionValueNumberComparator value="2"/>
+                        </TransitionViewModelCondition>
+                    </StateTransition>
+                </AnimationState>
+                <AnimationState x="320" y="-80" animationId="0:31" id="0:11">
+                    <StateTransition stateToId="0:12" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+                <AnimationState x="480" y="-80" animationId="0:32" id="0:12">
+                    <StateMachineFireTrigger viewModelPathIds="0:40-0:42" occursValue="atStart"/>
+                </AnimationState>
+                <AnimationState x="320" y="80" animationId="0:33" id="0:13">
+                    <StateTransition stateToId="0:14" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100"/>
+                </AnimationState>
+                <AnimationState x="480" y="80" animationId="0:34" id="0:14">
+                    <StateMachineFireTrigger viewModelPathIds="0:40-0:42" occursValue="atStart"/>
+                </AnimationState>
+            </StateMachineLayer>
+            <!-- Vida: respira, pisca e a chama da lanterna tremula o tempo todo -->
+            <StateMachineLayer name="Vida" id="0:9">
+                <AnyState x="200" y="-120"/>
+                <ExitState x="400" y="-120"/>
+                <EntryState x="0" y="0">
+                    <StateTransition stateToId="0:15"/>
+                </EntryState>
+                <AnimationState x="160" y="0" animationId="0:35" id="0:15"/>
+            </StateMachineLayer>
+        </StateMachine>
+
+        <Node x="120" y="220" scaleX="0.85" scaleY="0.85" name="Tamanho" id="0:99">
+        <Node x="0" y="180" name="Guia" id="0:100">
+
+            <!-- Braço esquerdo (da tela): o joinha de incentivo -->
+            <Node x="-52" y="-50" rotation="-0.15" name="Braco esquerdo" id="0:110">
+                <Node x="0" y="52" rotation="0.15" name="Mao esquerda" id="0:111">
+                    <Shape x="0" y="-13" opacity="0" name="Polegar" id="0:112">
+                        <Rectangle width="8" height="16" cornerRadiusTL="4" name="P"/>
+                        <Fill name="F"><SolidColor colorValue="FFD9A27A" name="C"/></Fill>
+                    </Shape>
+                    <Shape name="Mao" id="0:113">
+                        <Ellipse width="21" height="20" name="P"/>
+                        <Fill name="F"><SolidColor colorValue="FFD9A27A" name="C"/></Fill>
+                    </Shape>
+                </Node>
+                <Shape name="Manga esquerda" id="0:114">
+                    <Rectangle y="26" width="24" height="56" cornerRadiusTL="12" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF2552C4" name="C"/></Fill>
+                </Shape>
+            </Node>
+
+            <!-- Braço direito (da tela) com a lanterna do farol -->
+            <Node x="52" y="-50" rotation="0.35" name="Braco direito" id="0:120">
+                <Node x="0" y="60" rotation="-0.35" name="Lanterna" id="0:130">
+                    <Node x="0" y="22" opacity="0" name="Faiscas" id="0:140">
+                        <Shape name="Faisca 1" id="0:141"><Ellipse width="7" height="7" name="P"/><Fill name="F"><SolidColor colorValue="FFFFE2A3" name="C"/></Fill></Shape>
+                        <Shape name="Faisca 2" id="0:142"><Ellipse width="5" height="5" name="P"/><Fill name="F"><SolidColor colorValue="FFFFC857" name="C"/></Fill></Shape>
+                        <Shape name="Faisca 3" id="0:143"><Ellipse width="6" height="6" name="P"/><Fill name="F"><SolidColor colorValue="FFFFE2A3" name="C"/></Fill></Shape>
+                        <Shape name="Faisca 4" id="0:144"><Ellipse width="5" height="5" name="P"/><Fill name="F"><SolidColor colorValue="FFFFC857" name="C"/></Fill></Shape>
+                        <Shape name="Faisca 5" id="0:145"><Ellipse width="7" height="7" name="P"/><Fill name="F"><SolidColor colorValue="FFFFF3D1" name="C"/></Fill></Shape>
+                        <Shape name="Faisca 6" id="0:146"><Ellipse width="5" height="5" name="P"/><Fill name="F"><SolidColor colorValue="FFFFC857" name="C"/></Fill></Shape>
+                    </Node>
+                    <Shape name="Alca" id="0:131">
+                        <PointsPath isClosed="false" name="P">
+                            <StraightVertex x="-8" y="7"/>
+                            <CubicMirroredVertex x="0" y="-3" rotation="0" distance="6"/>
+                            <StraightVertex x="8" y="7"/>
+                        </PointsPath>
+                        <Stroke thickness="2.5" cap="round" name="S"><SolidColor colorValue="FF4A5675" name="C"/></Stroke>
+                    </Shape>
+                    <Shape x="0" y="9" name="Tampa" id="0:132">
+                        <Rectangle width="24" height="6" cornerRadiusTL="2" name="P"/>
+                        <Fill name="F"><SolidColor colorValue="FF2D4FC4" name="C"/></Fill>
+                    </Shape>
+                    <Shape x="0" y="36" name="Base" id="0:133">
+                        <Rectangle width="24" height="6" cornerRadiusTL="2" name="P"/>
+                        <Fill name="F"><SolidColor colorValue="FF2D4FC4" name="C"/></Fill>
+                    </Shape>
+                    <Shape x="0" y="23" name="Chama" id="0:134">
+                        <Ellipse width="7" height="11" name="P"/>
+                        <Fill name="F"><SolidColor colorValue="FFFFF3D1" name="C"/></Fill>
+                    </Shape>
+                    <Shape x="0" y="23" name="Vidro" id="0:135">
+                        <Rectangle width="18" height="21" cornerRadiusTL="3" name="P"/>
+                        <Fill name="F"><SolidColor colorValue="FFFFD978" name="C"/></Fill>
+                    </Shape>
+                    <Shape x="0" y="23" opacity="0.6" name="Brilho" id="0:136">
+                        <Ellipse width="76" height="76" name="P"/>
+                        <Fill name="F">
+                            <RadialGradient startX="0" startY="0" endX="38" endY="0" name="G">
+                                <GradientStop colorValue="AAFFE2A3" position="0"/>
+                                <GradientStop colorValue="00FFC857" position="1"/>
+                            </RadialGradient>
+                        </Fill>
+                    </Shape>
+                </Node>
+                <Shape x="0" y="52" name="Mao direita" id="0:121">
+                    <Ellipse width="21" height="20" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FFD9A27A" name="C"/></Fill>
+                </Shape>
+                <Shape name="Manga direita" id="0:122">
+                    <Rectangle y="26" width="24" height="56" cornerRadiusTL="12" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF2552C4" name="C"/></Fill>
+                </Shape>
+            </Node>
+
+            <!-- Cabeça: o nó fica no pescoço, para inclinar e acenar em volta dele -->
+            <Node x="0" y="-84" name="Cabeca" id="0:150">
+                <Shape name="Franja" id="0:151">
+                    <PointsPath isClosed="true" name="P">
+                        <StraightVertex x="-46" y="-38"/>
+                        <CubicMirroredVertex x="-30" y="-80" rotation="-0.7" distance="16"/>
+                        <CubicMirroredVertex x="8" y="-90" rotation="0" distance="18"/>
+                        <CubicMirroredVertex x="40" y="-70" rotation="1" distance="12"/>
+                        <StraightVertex x="46" y="-42"/>
+                        <CubicMirroredVertex x="26" y="-58" rotation="3.6" distance="8"/>
+                        <CubicMirroredVertex x="2" y="-60" rotation="3.0" distance="10"/>
+                        <CubicMirroredVertex x="-22" y="-56" rotation="2.9" distance="8"/>
+                    </PointsPath>
+                    <Fill name="F"><SolidColor colorValue="FF2B2F3A" name="C"/></Fill>
+                </Shape>
+                <Shape x="-14" y="-84" name="Brilho do cabelo" id="0:152">
+                    <Ellipse width="16" height="6" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF4A5266" name="C"/></Fill>
+                </Shape>
+
+                <Node x="0" y="-52" name="Sobrancelhas" id="0:160">
+                    <Shape x="-16" y="0" name="Sobrancelha esquerda" id="0:161">
+                        <PointsPath isClosed="false" name="P">
+                            <StraightVertex x="-7" y="1"/>
+                            <StraightVertex x="7" y="-1"/>
+                        </PointsPath>
+                        <Stroke thickness="3.2" cap="round" name="S"><SolidColor colorValue="FF1B2333" name="C"/></Stroke>
+                    </Shape>
+                    <Shape x="16" y="0" name="Sobrancelha direita" id="0:162">
+                        <PointsPath isClosed="false" name="P">
+                            <StraightVertex x="-7" y="-1"/>
+                            <StraightVertex x="7" y="1"/>
+                        </PointsPath>
+                        <Stroke thickness="3.2" cap="round" name="S"><SolidColor colorValue="FF1B2333" name="C"/></Stroke>
+                    </Shape>
+                </Node>
+
+                <Node x="0" y="-36" name="Olhos" id="0:170">
+                    <Node name="Olhos abertos" id="0:171">
+                        <Shape x="-14" y="-3" name="Reflexo esquerdo" id="0:172"><Ellipse width="4" height="4" name="P"/><Fill name="F"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill></Shape>
+                        <Shape x="18" y="-3" name="Reflexo direito" id="0:173"><Ellipse width="4" height="4" name="P"/><Fill name="F"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill></Shape>
+                        <Shape x="-16" y="0" name="Olho esquerdo" id="0:174"><Ellipse width="11" height="14" name="P"/><Fill name="F"><SolidColor colorValue="FF1B2333" name="C"/></Fill></Shape>
+                        <Shape x="16" y="0" name="Olho direito" id="0:175"><Ellipse width="11" height="14" name="P"/><Fill name="F"><SolidColor colorValue="FF1B2333" name="C"/></Fill></Shape>
+                    </Node>
+                    <Node opacity="0" name="Olhos felizes" id="0:176">
+                        <Shape x="-16" y="0" name="Feliz esquerdo" id="0:177">
+                            <PointsPath isClosed="false" name="P">
+                                <StraightVertex x="-7" y="3"/>
+                                <CubicMirroredVertex x="0" y="-4" rotation="0" distance="4"/>
+                                <StraightVertex x="7" y="3"/>
+                            </PointsPath>
+                            <Stroke thickness="3.4" cap="round" join="round" name="S"><SolidColor colorValue="FF1B2333" name="C"/></Stroke>
+                        </Shape>
+                        <Shape x="16" y="0" name="Feliz direito" id="0:178">
+                            <PointsPath isClosed="false" name="P">
+                                <StraightVertex x="-7" y="3"/>
+                                <CubicMirroredVertex x="0" y="-4" rotation="0" distance="4"/>
+                                <StraightVertex x="7" y="3"/>
+                            </PointsPath>
+                            <Stroke thickness="3.4" cap="round" join="round" name="S"><SolidColor colorValue="FF1B2333" name="C"/></Stroke>
+                        </Shape>
+                    </Node>
+                </Node>
+
+                <Node x="0" y="-13" name="Boca" id="0:180">
+                    <Shape name="Sorriso" id="0:181">
+                        <PointsPath isClosed="false" name="P">
+                            <StraightVertex x="-10" y="-1"/>
+                            <CubicMirroredVertex x="0" y="5" rotation="0" distance="6"/>
+                            <StraightVertex x="10" y="-1"/>
+                        </PointsPath>
+                        <Stroke thickness="3" cap="round" name="S"><SolidColor colorValue="FF1B2333" name="C"/></Stroke>
+                    </Shape>
+                    <Shape opacity="0" name="Sorriso suave" id="0:182">
+                        <PointsPath isClosed="false" name="P">
+                            <StraightVertex x="-7" y="0"/>
+                            <CubicMirroredVertex x="0" y="4" rotation="0" distance="4"/>
+                            <StraightVertex x="7" y="0"/>
+                        </PointsPath>
+                        <Stroke thickness="3" cap="round" name="S"><SolidColor colorValue="FF1B2333" name="C"/></Stroke>
+                    </Shape>
+                    <Node y="-3" opacity="0" name="Boca aberta" id="0:183">
+                        <Shape x="0" y="8" name="Lingua" id="0:184">
+                            <Ellipse width="11" height="5" name="P"/>
+                            <Fill name="F"><SolidColor colorValue="FFE8846F" name="C"/></Fill>
+                        </Shape>
+                        <Shape name="Abertura" id="0:185">
+                            <PointsPath isClosed="true" name="P">
+                                <StraightVertex x="-13" y="0"/>
+                                <StraightVertex x="13" y="0"/>
+                                <CubicMirroredVertex x="0" y="13" rotation="3.14159" distance="10"/>
+                            </PointsPath>
+                            <Fill name="F"><SolidColor colorValue="FF6E2A2E" name="C"/></Fill>
+                        </Shape>
+                    </Node>
+                </Node>
+
+                <Shape x="0" y="-25" name="Nariz" id="0:190">
+                    <Ellipse width="8" height="6" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FFC28A63" name="C"/></Fill>
+                </Shape>
+                <Shape x="-26" y="-20" opacity="0.55" name="Rubor esquerdo" id="0:191">
+                    <Ellipse width="14" height="8" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FFE8846F" name="C"/></Fill>
+                </Shape>
+                <Shape x="26" y="-20" opacity="0.55" name="Rubor direito" id="0:192">
+                    <Ellipse width="14" height="8" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FFE8846F" name="C"/></Fill>
+                </Shape>
+                <Shape x="0" y="-40" name="Rosto" id="0:193">
+                    <Ellipse width="84" height="90" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FFD9A27A" name="C"/></Fill>
+                </Shape>
+                <Shape x="-42" y="-36" name="Orelha esquerda" id="0:194">
+                    <Ellipse width="14" height="20" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FFC28A63" name="C"/></Fill>
+                </Shape>
+                <Shape x="42" y="-36" name="Orelha direita" id="0:195">
+                    <Ellipse width="14" height="20" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FFC28A63" name="C"/></Fill>
+                </Shape>
+                <Shape x="0" y="-60" name="Cabelo de tras" id="0:196">
+                    <Ellipse width="94" height="66" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF2B2F3A" name="C"/></Fill>
+                </Shape>
+            </Node>
+
+            <Shape x="0" y="-80" name="Pescoco" id="0:197">
+                <Rectangle width="22" height="20" name="P"/>
+                <Fill name="F"><SolidColor colorValue="FFC28A63" name="C"/></Fill>
+            </Shape>
+
+            <!-- Corpo: camisa azul, gola e o crachá no cordão com a luz do FAROL -->
+            <Node name="Corpo" id="0:200">
+                <Shape x="0" y="-22" name="Luz do cracha" id="0:201">
+                    <Ellipse width="6" height="6" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FFFFC857" name="C"/></Fill>
+                </Shape>
+                <Shape x="0" y="-33" name="Faixa do cracha" id="0:202">
+                    <Rectangle width="18" height="5" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF1B3A78" name="C"/></Fill>
+                </Shape>
+                <Shape x="0" y="-25" name="Cracha" id="0:203">
+                    <Rectangle width="18" height="22" cornerRadiusTL="3" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FFF2F4F8" name="C"/></Fill>
+                </Shape>
+                <Shape name="Cordao" id="0:204">
+                    <PointsPath isClosed="false" name="P">
+                        <StraightVertex x="-12" y="-68"/>
+                        <StraightVertex x="0" y="-36"/>
+                        <StraightVertex x="12" y="-68"/>
+                    </PointsPath>
+                    <Stroke thickness="2" cap="round" join="round" name="S"><SolidColor colorValue="FFF2F4F8" name="C"/></Stroke>
+                </Shape>
+                <Shape name="Gola" id="0:205">
+                    <PointsPath isClosed="false" name="P">
+                        <StraightVertex x="-15" y="-70"/>
+                        <StraightVertex x="0" y="-54"/>
+                        <StraightVertex x="15" y="-70"/>
+                    </PointsPath>
+                    <Stroke thickness="4" cap="round" join="round" name="S"><SolidColor colorValue="FF1B3F93" name="C"/></Stroke>
+                </Shape>
+                <Shape x="46" y="-14" name="Sombra do corpo" id="0:206">
+                    <Rectangle width="40" height="120" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF2250BD" name="C"/></Fill>
+                    <ClippingShape sourceId="0:207" name="Recorte"/>
+                </Shape>
+                <Shape x="0" y="-14" name="Tronco" id="0:207">
+                    <Rectangle width="128" height="120" cornerRadiusTL="40" name="P"/>
+                    <Fill name="F"><SolidColor colorValue="FF2B5FD9" name="C"/></Fill>
+                </Shape>
+            </Node>
+        </Node>
+        </Node>
+
+        <!-- Escondido: abaixo da borda, esperando o resultado -->
+        <LinearAnimation fps="60" duration="1" name="Escondido" id="0:30">
+            <KeyedObject objectId="0:100">
+                <KeyedProperty property="y"><KeyFrameDouble value="180" frame="0"/></KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <!-- Comemora (acerto): pula para fora da borda, olhos fechados de alegria, ergue a lanterna,
+             faíscas, e dá dois pulinhos de comemoração -->
+        <LinearAnimation fps="60" duration="110" name="Comemora" id="0:31">
+            <KeyedObject objectId="0:100">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble value="180" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-10" frame="16" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="4" frame="25" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="34" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="50" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-16" frame="60" interpolationType="cubic"><CubicEaseInterpolator x1="0.55" y1="0" x2="0.77" y2="0.45"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="70" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-10" frame="78" interpolationType="cubic"><CubicEaseInterpolator x1="0.55" y1="0" x2="0.77" y2="0.45"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="86"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.06" frame="16" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.94" frame="25" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="34" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.95" frame="50" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.04" frame="60" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.96" frame="70" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="80"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:150">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0" frame="20" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-0.09" frame="42" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.07" frame="66" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="90"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <!-- Rosto: olhos de alegria, boca aberta, sobrancelhas erguidas -->
+            <KeyedObject objectId="0:171">
+                <KeyedProperty property="opacity"><KeyFrameDouble value="1" frame="0"/><KeyFrameDouble value="0" frame="18"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:176">
+                <KeyedProperty property="opacity"><KeyFrameDouble value="0" frame="0"/><KeyFrameDouble value="1" frame="18"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:181">
+                <KeyedProperty property="opacity"><KeyFrameDouble value="1" frame="0"/><KeyFrameDouble value="0" frame="18"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:183">
+                <KeyedProperty property="opacity"><KeyFrameDouble value="0" frame="0"/><KeyFrameDouble value="1" frame="18"/></KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="0.5" frame="18" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="28"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:160">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble value="-52" frame="16" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-56" frame="26"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <!-- Ergue a lanterna acima da cabeça; a lanterna fica sempre de pé -->
+            <KeyedObject objectId="0:120">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0.35" frame="14" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-2.95" frame="30" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-2.65" frame="40" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-2.75" frame="50"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:130">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="-0.35" frame="14" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="2.95" frame="30" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="2.65" frame="40" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="2.75" frame="50"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <!-- O outro braço sobe junto, num "êee" -->
+            <KeyedObject objectId="0:110">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="-0.15" frame="18" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="2.5" frame="34" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="2.3" frame="44"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <!-- A lanterna brilha e solta faíscas -->
+            <KeyedObject objectId="0:136">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0.6" frame="26" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="34"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="1" frame="26" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.6" frame="36" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.25" frame="54"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="1" frame="26" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.6" frame="36" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.25" frame="54"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:140">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0" frame="30"/>
+                    <KeyFrameDouble value="1" frame="32"/>
+                    <KeyFrameDouble value="1" frame="50" interpolationType="linear"/>
+                    <KeyFrameDouble value="0" frame="74"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:141">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-34" frame="70"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-30" frame="70"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:142">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="4" frame="70"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-46" frame="70"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:143">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="38" frame="70"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-24" frame="70"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:144">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="42" frame="70"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="10" frame="70"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:145">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-40" frame="70"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="8" frame="70"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:146">
+                <KeyedProperty property="x"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="22" frame="70"/></KeyedProperty>
+                <KeyedProperty property="y"><KeyFrameDouble value="0" frame="32" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble><KeyFrameDouble value="-40" frame="70"/></KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <!-- Depois de comemorar (loop de 2 s): a lanterna balança no alto e o brilho respira -->
+        <LinearAnimation fps="60" duration="120" loopValue="loop" name="Comemorando" id="0:32">
+            <KeyedObject objectId="0:120">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="-2.75" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-2.6" frame="60" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-2.75" frame="120"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:130">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="2.75" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="2.6" frame="60" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="2.75" frame="120"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:136">
+                <KeyedProperty property="scaleX">
+                    <KeyFrameDouble value="1.25" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.4" frame="60" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.25" frame="120"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="1.25" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.4" frame="60" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.25" frame="120"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:150">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-0.05" frame="60" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="120"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <!-- Incentiva (erro): sobe com calma, inclina a cabeça com carinho, sobrancelhas de
+             "tudo bem", sorriso suave, joinha, e acena duas vezes que sim -->
+        <LinearAnimation fps="60" duration="100" name="Incentiva" id="0:33">
+            <KeyedObject objectId="0:100">
+                <KeyedProperty property="y">
+                    <KeyFrameDouble value="180" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-4" frame="24" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="34"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:150">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0" frame="22" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.13" frame="40"/>
+                </KeyedProperty>
+                <KeyedProperty property="y">
+                    <KeyFrameDouble value="-84" frame="54" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-80" frame="62" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-84" frame="70" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-80" frame="78" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-84" frame="86"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:161">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0" frame="20" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-0.3" frame="34"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:162">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0" frame="20" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.3" frame="34"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:181">
+                <KeyedProperty property="opacity"><KeyFrameDouble value="1" frame="0"/><KeyFrameDouble value="0" frame="26"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:182">
+                <KeyedProperty property="opacity"><KeyFrameDouble value="0" frame="0"/><KeyFrameDouble value="1" frame="26"/></KeyedProperty>
+            </KeyedObject>
+            <!-- Joinha: o braço sobe e a mão fica de pé -->
+            <KeyedObject objectId="0:110">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="-0.15" frame="22" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="2.15" frame="40" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.95" frame="50"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:111">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0.15" frame="22" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-2.15" frame="40" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-1.95" frame="50"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:112">
+                <KeyedProperty property="opacity"><KeyFrameDouble value="0" frame="0"/><KeyFrameDouble value="1" frame="34"/></KeyedProperty>
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="0.4" frame="34" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.2" frame="42" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="50"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <!-- A lanterna vem para o lado do corpo, de pé, e esquenta um pouco: a luz continua acesa -->
+            <KeyedObject objectId="0:120">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0.35" frame="16" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-1.6" frame="36"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:130">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="-0.35" frame="16" interpolationType="cubic"><CubicEaseInterpolator x1="0.23" y1="1" x2="0.32" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.6" frame="36"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:136">
+                <KeyedProperty property="opacity">
+                    <KeyFrameDouble value="0.6" frame="30" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.9" frame="50"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <!-- Depois de incentivar (loop de 3 s): joinha firme e a cabeça balança de leve -->
+        <LinearAnimation fps="60" duration="180" loopValue="loop" name="Incentivando" id="0:34">
+            <KeyedObject objectId="0:150">
+                <KeyedProperty property="rotation">
+                    <KeyFrameDouble value="0.13" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.07" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.13" frame="180"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:112">
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.08" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="180"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+
+        <!-- Vida (loop de 4 s): o peito respira, os olhos piscam e a chama tremula -->
+        <LinearAnimation fps="60" duration="240" loopValue="loop" name="Vida" id="0:35">
+            <KeyedObject objectId="0:200">
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.025" frame="120" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="240"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:170">
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="1" frame="0"/>
+                    <KeyFrameDouble value="1" frame="150" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.1" frame="154" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="159"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:134">
+                <KeyedProperty property="scaleY">
+                    <KeyFrameDouble value="1" frame="0" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.2" frame="40" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0.9" frame="90" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.15" frame="160" interpolationType="cubic"><CubicEaseInterpolator x1="0.45" y1="0" x2="0.55" y2="1"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="240"/>
+                </KeyedProperty>
+            </KeyedObject>
+        </LinearAnimation>
+    </Artboard>
+
+    <ViewModel defaultInstanceId="0:43" name="Guia" id="0:40">
+        <ViewModelPropertyNumber name="reacao" id="0:41"/>
+        <ViewModelPropertyTrigger name="terminou" id="0:42"/>
+        <ViewModelInstance exports="true" name="Padrao" id="0:43">
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:41"/>
+            <ViewModelInstanceTrigger viewModelPropertyId="0:42"/>
+        </ViewModelInstance>
+    </ViewModel>
+</Rive>
