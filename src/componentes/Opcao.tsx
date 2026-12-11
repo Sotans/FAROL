@@ -10,6 +10,7 @@ import Animated, {
 } from 'react-native-reanimated';
 
 import { IconeFechar } from '@/icones';
+import { curva, toque } from '@/tema/movimento';
 import { alvoMinimo, cor, fonte, raio, tamanho } from '@/tema/tokens';
 import { IconeVistoDesenhado } from './animados/IconesAnimados';
 
@@ -36,6 +37,12 @@ export function Opcao({ texto, estado, onPress, desabilitado = false }: Props) {
   const reduzir = useReducedMotion();
   const deslocamento = useSharedValue(0);
   const escala = useSharedValue(1);
+  const apertada = useSharedValue(1);
+
+  function encostar(alvo: number) {
+    if (reduzir) return;
+    apertada.set(withTiming(alvo, { duration: toque.ms, easing: curva.saida }));
+  }
 
   useEffect(() => {
     if (reduzir) return;
@@ -52,7 +59,7 @@ export function Opcao({ texto, estado, onPress, desabilitado = false }: Props) {
   }, [estado, reduzir, deslocamento, escala]);
 
   const animado = useAnimatedStyle(() => ({
-    transform: [{ translateX: deslocamento.value }, { scale: escala.value }],
+    transform: [{ translateX: deslocamento.value }, { scale: escala.value * apertada.value }],
   }));
 
   return (
@@ -62,6 +69,8 @@ export function Opcao({ texto, estado, onPress, desabilitado = false }: Props) {
         accessibilityState={{ disabled: desabilitado, selected: estado === 'selecionada' }}
         disabled={desabilitado}
         onPress={onPress}
+        onPressIn={() => encostar(toque.escala)}
+        onPressOut={() => encostar(1)}
         style={[
           estilos.base,
           {
