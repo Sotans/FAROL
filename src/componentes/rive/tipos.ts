@@ -18,3 +18,9 @@ export type PropsDaAnimacaoRive = {
 
 /** Nome do trigger de fim no view model dos arquivos `.riv` do FAROL. */
 export const TRIGGER_DE_FIM = 'terminou';
+
+/**
+ * Nome da máquina de estados padrão dos arquivos `.riv` do FAROL. O runtime web só a toca quando
+ * pedida pelo nome (sem nome, toca a primeira timeline); o do celular usa a padrão do arquivo.
+ */
+export const MAQUINA_PADRAO = 'Maquina';

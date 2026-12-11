@@ -5,7 +5,7 @@ import { useReducedMotion } from 'react-native-reanimated';
 import { Fit, Layout, RuntimeLoader, useRive, useViewModelInstanceTrigger } from '@rive-app/react-canvas';
 
 import { usarReserva } from './escolha';
-import { TRIGGER_DE_FIM, type PropsDaAnimacaoRive } from './tipos';
+import { MAQUINA_PADRAO, TRIGGER_DE_FIM, type PropsDaAnimacaoRive } from './tipos';
 
 // O wasm do Rive sai do próprio app, não de um CDN de terceiros.
 RuntimeLoader.setWasmUrl(
@@ -37,6 +37,7 @@ function Tocador({
 }: PropsDaAnimacaoRive & { aoFalhar: () => void }) {
   const { rive, RiveComponent } = useRive({
     src: Asset.fromModule(arquivo).uri,
+    stateMachine: MAQUINA_PADRAO,
     autoplay: true,
     autoBind: true,
     layout: new Layout({ fit: Fit.Contain }),
